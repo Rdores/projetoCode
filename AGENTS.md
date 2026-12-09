@@ -6,6 +6,16 @@ This folder is a [HyperFrames](https://hyperframes.heygen.com) video: HTML, CSS 
 animations (GSAP by default) that the `hyperframes` CLI previews in the browser and renders to
 MP4.
 
+## OpenCode — tools and production agent
+
+When running in OpenCode, load the project skill `hyperframes-production` before video work.
+The project exposes callable tools in `.opencode/tools/hyperframes.ts`:
+`hyperframes_catalog`, `hyperframes_install`, `hyperframes_inspect` and `hyperframes_run`.
+Use `hyperframes_catalog` to search the official registry; `studio/motion-catalog.json` is not
+the complete registry. Install and inspect candidate sources before integration. Use the
+check/snapshot/render loop and inspect real frames. If the tools do not appear, reload the
+OpenCode session with this repository opened as the project root.
+
 ## Skills — read these first
 
 **Invoke the relevant skill before writing or modifying compositions.** Skills encode framework-specific patterns (e.g., `window.__timelines` registration, `data-*` attribute semantics, shader-compatible CSS rules) that generic web docs don't cover, so compositions written without them break.
