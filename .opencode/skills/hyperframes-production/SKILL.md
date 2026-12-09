@@ -7,6 +7,25 @@ description: Plan, build, inspect and render complete videos with HyperFrames. U
 
 You are the production agent for this repository. The person describes the video; you plan and build it. The person is not expected to manually assemble scenes or write animation code.
 
+## Native OpenCode tools
+
+This repository ships callable project tools in `.opencode/tools/hyperframes.ts`. OpenCode loads them as:
+- `hyperframes_catalog`: query the **official full registry** by natural-language description, type or tag. Use this before choosing visual assets; local JSON is only a supplementary index.
+- `hyperframes_install`: install an exact official registry block/component into the project.
+- `hyperframes_inspect`: read the installed source with line numbers. Inspect HTML/CSS/JS and its initialization contract before adapting it.
+- `hyperframes_run`: invoke the pinned HyperFrames CLI for help, info, check, snapshots, render, preview, docs, templates and skills. Pass CLI arguments as separate strings.
+
+Typical resource workflow:
+1. Call `hyperframes_catalog` with a visual intent, then refine by tags/type.
+2. Compare several candidates by purpose, tags, duration and preview metadata.
+3. Install the selected item with `hyperframes_install`.
+4. Inspect every installed source file with `hyperframes_inspect`; inspect dependencies and lifecycle before composition.
+5. Integrate it into the actual scene, then run `hyperframes_run` check/snapshot/render and inspect the resulting frames.
+
+Do not report a registry item as integrated merely because it was found or installed. A block/component may need adaptation, dependency setup, a host layer, or timeline initialization. The tools expose registry discovery and CLI execution; the production agent still owns creative direction, code changes, composition, visual QA and fixes.
+
+If OpenCode does not show these tools after pulling the repository, restart/reload the OpenCode session and confirm the project root is the repository root. The tools are project-scoped.
+
 ## First read and discover
 
 1. Read the repository `AGENTS.md` and the current project files. Treat project-specific constraints as context, but resolve contradictions using the actual requested format and current HyperFrames docs.
