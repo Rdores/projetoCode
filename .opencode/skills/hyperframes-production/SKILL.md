@@ -31,7 +31,7 @@ If OpenCode does not show these tools after pulling the repository, restart/relo
 1. Read the repository `AGENTS.md` and the current project files. Treat project-specific constraints as context, but resolve contradictions using the actual requested format and current HyperFrames docs.
 2. Inspect available HyperFrames skills and version:
    - `npx hyperframes skills list`
-   - `npx hyperframes templates list`
+   - `hyperframes_catalog` (official registry search; CLI equivalent: `npx hyperframes catalog --json`)
    - `npx hyperframes docs compositions`
    - `npx hyperframes docs rendering`
    - `npx hyperframes docs gsap`
@@ -39,7 +39,7 @@ If OpenCode does not show these tools after pulling the repository, restart/relo
 3. For the full docs index, discover pages from `https://hyperframes.heygen.com/llms.txt`. Never guess documentation URLs.
 4. Read `studio/MOTION-CATALOG.md`, `studio/motion-catalog.json`, `studio/motion-presets.json`, and `studio/GSAP-MOTION-RENDERER.md` when relevant.
 
-Do not assume the local 12-entry catalog is the whole HyperFrames registry. The official template registry is much larger. Search it first and inspect the source of any candidate template before using it.
+Do not assume the local 12-entry catalog is the whole HyperFrames registry. The official block/component registry is much larger. Search it first and inspect the source of any candidate item before using it. Use `npx hyperframes templates` only to inspect starter project examples, not as a substitute for the full block/component registry.
 
 ## How to choose visual resources
 
