@@ -1,0 +1,10 @@
+# Didática e retenção do Miolonário
+Público leigo, sem pré-requisitos técnicos. Explicar com rigor e linguagem cotidiana. Duração determinada pela explicação, não por limite editorial arbitrário de 60s; respeitar limites da plataforma de destino. Não acelerar fala para comprimir conceitos.
+## Método
+Gancho com pergunta concreta e consequência pessoal; entregar resposta parcial cedo, abrir a próxima dúvida naturalmente, resolver a promessa central antes do encerramento. Curiosidade e vontade de aprender mais, não medo artificial, clickbait ou informação deliberadamente omitida.
+Partir de situações familiares; exemplo concreto antes de abstração; definir termos no momento de uso; uma ideia nova por bloco; explicitar causa e consequência; analogias com limites; números com unidade, data, denominador e fonte. Separar fatos de hipóteses e evitar conclusões inevitáveis em cenários incertos. Teste: uma pessoa sem formação consegue recontar a explicação?
+Animação explica relações, não apenas decora. Sincronizar imagem e fala, destacar o elemento relevante, retirar distrações, segmentar conceitos em batidas compreensíveis, usar voz conversacional. Legendas acessíveis sem competir com gráficos. Não confundir velocidade de cortes com retenção.
+Base científica: Mayer (2021), Evidence-Based Principles for How to Design Effective Instructional Videos, https://doi.org/10.1016/j.jarmac.2021.03.007 ; Brame (2016), Effective Educational Videos, https://pmc.ncbi.nlm.nih.gov/articles/PMC5132380/ . Aplicação a redes sociais é decisão editorial, não garantia de viralização.
+## Encerramento
+Narração padrão de vídeos curtos: “Se você quer ficar mais inteligente a cada dia, siga o Miolonário.” Para YouTube longo adaptar para inscreva-se.
+CTA comercial exclusivamente visual, sem voz: “Quer criar vídeos com IA pelo celular usando ferramentas gratuitas? Conheça o Estúdio de Bolso IA. Link na bio.” Ajustar destino conforme plataforma. Curso pago; não sugerir que o curso é gratuito. Exibir em área segura, com contraste e tempo suficiente de leitura; não competir com legendas. Personagem Miolonário opcional.
