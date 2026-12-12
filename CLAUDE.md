@@ -136,8 +136,7 @@ Estas regras complementam o contrato HyperFrames acima e valem para toda sessão
 - **Animação:** `gsap` e `lottie-web` estão em `package.json` e disponíveis também via
   `node_modules/`; carregar via `<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js">`
   (ou `lottie.min.js` de `lottie-web`) quando a composição precisar de câmera/vetores.
-- **Nuvem, sem chaves:** nenhuma API paga é necessária; voz, transcrição, busca de mídia e render
-  usam apenas ferramentas locais e fontes abertas.
+- **Narração Gemini:** requer GEMINI_API_KEY; transcrição e render continuam locais. Cotas e preços devem ser conferidos.
 
 ## b) Autonomia de Mídia (DuckDuckGo + YTDL)
 
@@ -194,3 +193,7 @@ Estas regras complementam o contrato HyperFrames acima e valem para toda sessão
   Usar `id`s estáveis e `data-var-text` para textos editáveis no Studio.
 - Validar sempre com `npm run check` e inspecionar `npx hyperframes snapshot --at <segundos>`
   nos instantes das legendas antes de renderizar.
+
+## Narração oficial (obrigatório)
+
+Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
