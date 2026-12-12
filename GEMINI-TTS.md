@@ -59,3 +59,31 @@ Candidatas são hipóteses de casting, não idades ou gêneros garantidos pelo f
 Exemplo de style adolescente: "Brazilian Portuguese, youthful teenage character, casual conversational delivery, spontaneous reactions, light vocal register, natural pauses, no announcer voice." Exemplo idoso: "Brazilian Portuguese, mature older character, warm conversational delivery, measured cadence, clear articulation, no caricature."
 
 Manter ficha por personagem no projeto do episódio (character-id, voice, style-base, idade aparente, sample aprovado). Preservar voz e estilo-base entre cenas e episódios; variar intenção emocional por fala sem trocar identidade vocal. Para diálogos, gerar cada turno separadamente com a voz correspondente, manter arquivos identificados, medir durações reais, montar pausas e reações, sincronizar apenas o personagem que fala. Não narrar nomes de personagens nem instruções de atuação. Validar audição, coerência idade/voz, inteligibilidade, continuidade, volume e ausência de fala durante silêncio. Registrar limitações e resultados no relatório técnico e artístico. Economizar cotas testando poucas candidatas por vez.
+
+## Casting feminino e masculino
+Selecionar timbre conforme personagem e audição em português. Candidatas femininas para experimentar: Leda (juvenil), Kore (firme), Aoede (leve), Despina (suave), Achernar (delicada), Gacrux (madura), Sulafat (calorosa). Candidatos masculinos: Puck (animado), Charon (informativo), Orus (firme), Fenrir (enérgico), Algenib (rouco), Sadaltager (informativo). São hipóteses perceptivas de casting, não classificação oficial garantida; idade e adequação devem ser verificadas por audição. Não usar uma única voz para todas as mulheres ou homens.
+
+## Direção de atuação emocional
+Preservar identidade vocal e variar interpretação por fala usando speech_metadata.style. Combinar idioma, ficha vocal, contexto, emoção, intensidade, ritmo, articulação e pausas. Intensidade 1–5 é convenção interna de direção, não parâmetro nativo da API.
+
+| Emoção/ação | Exemplo de direção em style |
+|---|---|
+| Raiva contida | restrained anger, tense delivery, clipped words, controlled volume |
+| Grito de raiva | shout angrily, explosive emphasis, urgent delivery, intelligible words |
+| Briga/discussão | confrontational, frustrated, escalating intensity, sharp emphasis |
+| Medo | frightened, trembling voice, hesitant breathing, urgent pauses |
+| Pânico | panicked, rapid uneven delivery, desperate urgency |
+| Tristeza | subdued, sorrowful, slower cadence, fragile delivery |
+| Choro | tearful, voice breaking naturally, restrained sobs if supported |
+| Alegria | joyful, smiling voice, lively cadence |
+| Gargalhada | genuine amused laughter if supported, playful delivery |
+| Surpresa | startled, sudden rise in energy, brief pause |
+| Sussurro | intimate whisper, quiet breathy delivery, clear articulation |
+| Sarcasmo | dry irony, deliberate emphasis, subtle amused tone |
+| Desprezo | cold dismissive delivery, restrained emphasis |
+| Confusão | puzzled, hesitant, questioning intonation |
+| Desespero | desperate, pleading, escalating urgency |
+| Alívio | relieved, relaxed cadence, gentle exhale if supported |
+| Suspense | low intensity, measured delivery, deliberate pauses |
+
+Exemplo: personagem adolescente feminina, Leda candidata, fala "EU NÃO ACREDITO QUE VOCÊ FEZ ISSO!" com style "Brazilian Portuguese, youthful feminine teenage character, furious and betrayed, shout the opening words, then lower intensity into hurt disbelief, natural acting, clear articulation." Não colocar instruções de atuação no texto falado. Não depender de maiúsculas para produzir grito. Não aumentar ganho artificialmente como substituto de atuação; evitar clipping. Para mudanças bruscas, gerar trechos separados se necessário, preservar voz e montar com pausas naturais. Tags de risada, suspiro e choro não são garantidas: testar suporte e rejeitar leitura literal. Escutar e aprovar cada atuação antes de animar. Sincronizar expressão facial, postura, gesto e reação dos demais personagens com a emoção e áudio reais. Se a emoção não for convincente, ajustar style ou casting; não afirmar sucesso sem audição. Exemplos acima são direções propostas, ainda não validadas neste projeto.
