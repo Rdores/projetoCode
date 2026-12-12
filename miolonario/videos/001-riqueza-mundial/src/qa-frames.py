@@ -1,11 +1,12 @@
 """Extract original-size QA frames and generate contact sheets from the final MP4."""
 
 import argparse
+import re
 import subprocess
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
 
 EPISODE = Path(__file__).resolve().parent.parent
@@ -14,14 +15,14 @@ BEATS = (
     (22, "Cobertura"), (28.9, "População"), (34.5, "O resultado"), (36.35, "Recém-nascido"),
     (38.8, "A ficha emperra"), (43.6, "O imóvel"), (45.4, "O saldo"), (51, "Liquidez"),
     (59.75, "Os bens"), (70, "A rua à venda"), (75.4, "A parte entregue"), (80, "A família"),
-    (84, "Saúde e escola"), (89.5, "A largada"), (95.4, "Os caminhos"), (99.9, "Ganhos e perdas"),
+    (84, "Saúde e escola"), (86.2, "A largada"), (95.4, "Os caminhos"), (99.9, "Ganhos e perdas"),
     (109.25, "Duas cidades"), (119.5, "A ponte"), (122.3, "A pergunta"), (124.53, "O professor"),
     (129.0, "O giz escreve"), (132.9, "CTA final"),
 )
 CLOSES = (
     (36.35, "Bebê e ficha", (215, 375, 635, 700)),
     (43.6, "Bia e celular", (97, 491, 248, 770)),
-    (75.4, "Mão e ficha", (375, 654, 590, 837)),
+    (75.4, "Mão e ficha", (346, 654, 590, 837)),
     (123.5, "Professor · antes", (290, 420, 487, 712)),
     (123.62, "Professor · piscada", (290, 420, 487, 712)),
     (124.53, "Professor · gesto", (257, 425, 489, 717)),
@@ -40,11 +41,12 @@ def extract(movie, folder, at):
 def contact(image_groups, destination, width, height, columns=5):
     sheet = Image.new("RGB", (columns * width, ((len(image_groups) + columns - 1) // columns) * (height + 30)), "#172e32")
     draw = ImageDraw.Draw(sheet)
+    font = ImageFont.truetype("DejaVuSans.ttf", 14)
     for i, (image, label) in enumerate(image_groups):
         x, y = i % columns * width, i // columns * (height + 30)
         image.thumbnail((width - 6, height - 4), Image.Resampling.LANCZOS)
         sheet.paste(image, (x + (width - image.width) // 2, y + (height - image.height) // 2))
-        draw.text((x + 7, y + height + 5), label, "#fff2d5", font_size=15)
+        draw.text((x + 7, y + height + 5), label, "#fff2d5", font=font)
     sheet.save(destination, quality=89, optimize=True)
 
 
@@ -61,6 +63,21 @@ def audit_frames(movie):
     print(f"{len(frame_pixels)} quadros decodificados; nenhum quadro uniforme.")
 
 
+def cuts(movie, raw, destination):
+    html = (EPISODE / "index.html").read_text()
+    starts = re.findall(r'id="plano-[^"]+".*?data-start="([\d.]+)"', html)
+    frames = [round(float(start) * 30) for start in starts[1:]]
+    images = []
+    for frame in frames:
+        before = extract(movie, raw, (frame - 1.5) / 30)
+        after = extract(movie, raw, (frame + .5) / 30)
+        pair = Image.new("RGB", (1440, 1280))
+        pair.paste(before, (0, 0))
+        pair.paste(after, (720, 0))
+        images.append((pair, f"{frame / 30:06.2f}s  antes / depois"))
+    contact(images, destination, 243, 211, columns=4)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("mp4", type=Path)
@@ -75,6 +92,7 @@ def main():
     contact(images[15:], qa / "mp4-ato-3-e-encerramento.jpg", 216, 384)
     details = [(extract(args.mp4, raw, at).crop(box), f"{at:06.2f}s  {label}") for at, label, box in CLOSES]
     contact(details, qa / "mp4-closes.jpg", 238, 288, columns=3)
+    cuts(args.mp4, raw, qa / "mp4-cortes.jpg")
 
 
 if __name__ == "__main__":

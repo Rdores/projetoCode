@@ -4,6 +4,7 @@
 - **Projeto HyperFrames:** [`index.html`](index.html) e `compositions/`.
 - **Edição pelo código:** `src/first-act.mjs`, `src/second-act.mjs`, `src/third-act.mjs` e `src/classroom.mjs` são as fontes das cenas; `assets/motion.js` executa a atuação e as curvas. Depois de editar, rode `node src/build.mjs` nesta pasta. O compilador usa WAV, SRT e JSON originais de `audio/`.
 - **Fontes e ressalvas:** [`FONTES.md`](FONTES.md). **Direção:** [`SPEC.md`](SPEC.md). **Validação:** [`LEARNINGS.md`](LEARNINGS.md).
+- **Evidência visual:** [elenco e poses](qa/elenco-e-poses.jpg), [atos 1–2](qa/mp4-atos-1-e-2.jpg), [ato 3 e encerramento](qa/mp4-ato-3-e-encerramento.jpg), [closes](qa/mp4-closes.jpg) e [pares antes/depois dos cortes](qa/mp4-cortes.jpg), extraídos do MP4.
 
 ## Ver, conferir e renderizar
 

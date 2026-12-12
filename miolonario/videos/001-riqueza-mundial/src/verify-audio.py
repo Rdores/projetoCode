@@ -44,6 +44,24 @@ def verify(export, source, position, gain, start, end):
     }
 
 
+def check_all_voice(export, source, position, offset_ms):
+    start = round((position + offset_ms / 1000) * RATE)
+    filtered = export[start:start + len(source)]
+    if len(filtered) != len(source):
+        raise SystemExit("Arquivo exportado não contém toda a janela de voz.")
+    similarities = []
+    for left in range(0, len(source), RATE // 2):
+        original = source[left:left + RATE // 2]
+        if np.sqrt(np.mean(original ** 2)) < .04:
+            continue
+        reference = filtered[left:left + len(original)]
+        similarity = float(np.corrcoef(reference, original)[0, 1])
+        if not np.isfinite(similarity) or similarity < .90:
+            raise SystemExit(f"Queda de integridade da fala em {position + left / RATE:.3f} s.")
+        similarities.append(similarity)
+    return {"windows": len(similarities), "min_similarity": round(min(similarities), 5)}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("export", type=Path)
@@ -55,7 +73,13 @@ def main():
                       (85.78, 89.44), (114.70, 119.93), (120.71, 122.92)]
     results = [verify(export, narration, 0, 1, start, end) for start, end in sample_windows]
     results.append(verify(export, ending, OUTRO, .82, .11, 3.65))
-    print(json.dumps(results, indent=2))
+    print(json.dumps({
+        "anchors": results,
+        "full_voice": {
+            "narration": check_all_voice(export, narration, 0, results[0]["offset_ms"]),
+            "ending": check_all_voice(export, ending, OUTRO, results[-1]["offset_ms"]),
+        },
+    }, indent=2))
     if any(abs(row["offset_ms"]) > 20 or row["similarity"] < .96 for row in results):
         raise SystemExit("Desalinhamento ou interferência excessiva em uma janela de voz.")
 
