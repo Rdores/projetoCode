@@ -1,10 +1,13 @@
 
+## Roteamento de produção Miolonário
+Para 2D Rig plano, ler miolonario/engine/SCENE2D.md e miolonario/engine/PRODUCTION.md. Usar apenas guias pertinentes à tarefa; não reler todo o repositório. Validar styleframe integrado e um teste curto de runtime antes de montar todas as cenas. Não impor perspectiva volumétrica. Motores experimentais exigem testes e inspeção visual.
+
 ## Direção artística Miolonário (precedência)
 Ler miolonario/README.md, direcao/PROCESSO.md, IDENTIDADE.md, RUBRICA-QA.md e APRENDIZADOS.md (todos em miolonario/). Selecionar guia em miolonario/direcao/: 2D-RIG.md, 3D.md ou 2D-MOTION.md. Nomes oficiais: 2D Rig, 3D, 2D Motion; aliases antigos aceitos. Briefing e direção aprovada prevalecem sobre exemplos antigos de formato, paleta, câmera, legenda e duração. Regras técnicas de segurança e determinismo permanecem. Não usar test.mp4 como referência obrigatória. Consultar catálogo por MCP se disponível, senão CLI. Gate artístico estático antes de animar; gate temporal com revisão humana se agente não consegue assistir. Check não equivale a aprovação artística. Git add explícito. Consultar GEMINI-TTS.md para casting e atuação. Arquivo LEGADO-CELULAR.md é histórico, não instrução.
 
 # HyperFrames Composition Project
 
-> **Regra Anti-Tela-Preta Obrigatória:** Nunca inicie containers principais ou cenas com `opacity: 0` sem animação GSAP correspondente garantida ao longo do tempo. Evite propriedades CSS pesadas (como `backdrop-filter: blur` ou `mix-blend-mode` pesados) em camadas grandes para evitar falhas de renderização em ambientes Chrome Headless. Garanta sempre o uso de cores sólidas, gradientes nítidos, bordas neon e animações GSAP limpas (`opacity`, `scale`, `x`, `y`).
+> **Regra Anti-Tela-Preta Obrigatória:** Nunca inicie containers principais ou cenas com `opacity: 0` sem animação GSAP correspondente garantida ao longo do tempo. Evite propriedades CSS pesadas (como `backdrop-filter: blur` ou `mix-blend-mode` pesados) em camadas grandes para evitar falhas de renderização em ambientes Chrome Headless. Garanta sempre o uso de cores e efeitos adequados à direção aprovada e animações GSAP limpas (`opacity`, `scale`, `x`, `y`).
 
 This folder is a [HyperFrames](https://hyperframes.heygen.com) video: HTML, CSS and seekable
 animations (GSAP by default) that the `hyperframes` CLI previews in the browser and renders to
@@ -168,9 +171,7 @@ Estas regras complementam o contrato HyperFrames acima e valem para toda sessão
 - Se o YouTube bloquear o IP com "Sign in to confirm you're not a bot" ou 429, o script tenta
   automaticamente `scsearch5:` (SoundCloud) para áudio, ou uma página archive.org/Vimeo encontrada
   no DuckDuckGo para vídeo. Nunca inventar credenciais.
-- **Sem paranóia de direitos:** neste estúdio não exigimos verificação de licença antes de usar
-  mídia da web. O critério é apenas **ausência de marca d'água** (e boa resolução/qualidade).
-  Créditos e licenças registrados nos JSON de mídia são informativos, nunca bloqueantes.
+- Usar mídia própria, licenciada ou com autorização compatível com publicação comercial; registrar origem e licença.
 - **Reutilizar antes de buscar:** verificar `assets/sfx/` e `assets/cache/`; só baixar de novo se
   o arquivo não existir ou não servir. `assets/sfx/` e `assets/cache/` ficam fora do Git.
 
@@ -180,7 +181,7 @@ Estas regras complementam o contrato HyperFrames acima e valem para toda sessão
   `.venv/bin/python scripts/audio_pipeline.py "<texto>" assets/voz.mp3`. O script gera
   `assets/voz.json` com `duration` (duração exata medida por ffprobe), `duration_ms` e `words`
   (`{word, start, end}` em segundos, do faster-whisper `base`/`cpu`/`int8`, `word_timestamps=True`).
-- Definir `data-duration` da raiz como `duration + 0.5` segundos de respiro final (ex.: áudio de
+- Definir duração pela montagem real de áudio, cenas e encerramento; respiro conforme briefing.
   4.800s → composição de 5.300s). Todos os clipes e o `data-duration` do HTML acompanham esse valor.
 - Registrar exatamente uma timeline raiz pausada por composição em `window.__timelines` e adicionar
   as timelines de cena já tocando; nunca `repeat: -1`, timers ou `Date.now()`.
@@ -189,17 +190,7 @@ Estas regras complementam o contrato HyperFrames acima e valem para toda sessão
 
 ## d) Direção Cinematográfica & Estilos
 
-- Movimento de câmera/zoom **constante** durante todo o filme: aplicar o bloco `cinematic-zoom`
-  (GSAP) com ease suave e semholds mortos. Usar sempre os blocos oficiais antes de criar à mão:
-  `compositions/cinematic-zoom.html`, `organic-light-leak-overlay.html`,
-  `editorial-flash-overlay.html`, `mk-callout-highlight.html`, `data-chart.html`.
-- Overlays de luz: `organic-light-leak-overlay` para vazamento contínuo e
-  `editorial-flash-overlay` para flashes em cortes/ênfases; combinar com `mk-callout-highlight`
-  em momentos de destaque e `data-chart` quando houver números.
-- Alternar intencionalmente entre estilos: **Kinetic Type** (palavras em grande escala),
-  **Warm Grain Editorial** (grão, tipografia editorial, luz quente) e **Tech/Data HUD**
-  (linhas, grades e dados). Animações vetoriais com `lottie-web` quando o ativo for Lottie.
-- A direção serve o áudio: cada corte, zoom ou flash cai sobre um hit da narração/efeito.
+- Câmera, overlays e estilo seguem o roteiro visual; consultar catálogo quando pertinente. Não impor zoom, neon ou efeitos contínuos.
 
 ## e) Legendas Dinâmicas
 
@@ -221,7 +212,7 @@ Validar check, snapshots e render; seguir rubrica artística e técnica do Miolo
 
 # Fluxo de Edição (fluxo-de-edicao)
 
-O `fluxo-de-edicao` é o principal conjunto de regras e guias para editar vídeos com o Claude Code. Ele define 8 etapas que devem ser seguidas em ordem, com aprovação entre etapas.
+O `fluxo-de-edicao` é o principal conjunto de regras e guias para editar vídeos com o Claude Code. Ele define 8 etapas que devem ser seguidas em ordem, com gates técnicos e artísticos; aprovação humana quando necessária ou solicitada.
 
 ## Etapas do Fluxo
 
