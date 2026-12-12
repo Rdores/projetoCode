@@ -1,0 +1,36 @@
+name: Miolonario HyperFrames render
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/miolonario-render.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: |
+          mkdir -p output
+          npx --yes hyperframes@0.10.15 catalog --json > output/catalog.json
+          npx --yes hyperframes@0.10.15 render --help
+      - run: |
+          cd miolonario/videos/character-motion-test
+          npx --yes hyperframes@0.10.15 check . --at 0,1,2,3,4,4.9
+          npx --yes hyperframes@0.10.15 render . --strict-all
+      - run: |
+          find miolonario/videos/character-motion-test -name '*.mp4' -exec cp {} output/ \;
+          test -n "$(find output -name '*.mp4' -print -quit)"
+          for f in output/*.mp4; do ffprobe -v error -show_format -show_streams -of json "$f" > "$f.json"; ffmpeg -v error -ss 2 -i "$f" -frames:v 1 "$f.png"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hyperframes-test
+          path: output/

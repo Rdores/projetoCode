@@ -1,0 +1,32 @@
+name: Miolonario assets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/miolonario-assets.yml'
+      - 'miolonario/assets/sfx/generate.py'
+      - 'miolonario/personagens/miolonario/miolonario-rig.svg'
+permissions:
+  contents: read
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy cairosvg
+      - run: |
+          python miolonario/assets/sfx/generate.py
+          mkdir -p output
+          cp miolonario/assets/sfx/*.wav output/
+          python -m cairosvg miolonario/personagens/miolonario/miolonario-rig.svg -o output/miolonario-rig.png
+          cp miolonario/personagens/miolonario/miolonario-rig.svg output/
+          ls -lh output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: miolonario-assets
+          path: output/
+          if-no-files-found: error
