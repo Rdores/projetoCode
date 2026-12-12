@@ -39,3 +39,7 @@ Transforma o bruto em algo que o Claude consegue ler: o inventário, a sincronia
   - anote o arquivo, o início e o fim (incluindo as expressões, para o trecho inteiro sair do corte), o texto, uma interpretação curta e a etapa a que se refere;
   - abertura sem fechamento: termina na próxima pausa longa (≥1 s), com confiança baixa.
 - **Saídas para o Claude ler:** uma transcrição por frase, com timecode e pausas marcadas (é isso que as etapas leem; o arquivo por palavra é só para os scripts).
+
+## Narração oficial (obrigatório)
+
+Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](../../GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
