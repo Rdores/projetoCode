@@ -1,0 +1,22 @@
+# Miolonário — Enriqueça sua mente
+
+Canal autoral de João. Este workspace pertence ao projeto de produção projetoCode, separado da cópia educacional Estúdio de Bolso IA.
+
+## Identidade editorial
+História, economia, filosofia e geografia. Explicar assuntos complexos com clareza, curiosidade, rigor factual e narrativa audiovisual envolvente. Não inventar fatos, números ou fontes. Identidade visual e voz definitiva ainda serão definidas.
+
+## Formatos
+- Miolonário YouTube: horizontal 16:9, 1280×720, 30 fps; explicações mais longas.
+- Miolonário Shorts: vertical 9:16, 720×1280, 30 fps.
+- Miolonário Reels: vertical 9:16, 720×1280, 30 fps.
+Duração conforme briefing. Shorts e Reels podem compartilhar uma produção quando adequado, sem obrigatoriedade.
+
+## Produção
+1. Escolher tema, pesquisar fontes e definir gancho.
+2. Escrever roteiro falável e aprovar direção narrativa.
+3. Gerar áudio com Gemini 3.8 Flash TTS conforme [manual](../GEMINI-TTS.md). Charon é a referência inicial, não uma voz definitiva.
+4. Medir áudio e transcrever palavras com o pipeline existente.
+5. Planejar cenas, buscar recursos do catálogo HyperFrames, animar e sincronizar.
+6. Validar check, snapshots, áudio e render antes de publicar.
+
+Preservar orientação solicitada mesmo quando regras antigas mencionarem somente vídeo vertical. Não impor duração ou estilo visual sem briefing. Guardar roteiros e pesquisas por episódio em miolonario/videos/<slug>/ quando criados. Não armazenar chaves ou estratégias confidenciais neste repositório público.
