@@ -1,0 +1,111 @@
+{
+  "text": "E se o dinheiro perdesse todo o seu valor?",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese, curious and thoughtful, moderate pace, clear diction, subtle intrigue, no long pauses",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "/workspaces/projetoCode/miolonario/videos/character-motion-test/assets/voz.wav",
+  "duration": 3.23,
+  "duration_ms": 3230,
+  "language": "pt",
+  "words": [
+    {
+      "word": " e",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "word": " se",
+      "start": 0.16,
+      "end": 0.36
+    },
+    {
+      "word": " o",
+      "start": 0.36,
+      "end": 0.5
+    },
+    {
+      "word": " dinheiro",
+      "start": 0.5,
+      "end": 0.84
+    },
+    {
+      "word": " perder",
+      "start": 0.84,
+      "end": 1.44
+    },
+    {
+      "word": "-se",
+      "start": 1.44,
+      "end": 1.78
+    },
+    {
+      "word": " todo",
+      "start": 1.78,
+      "end": 2.26
+    },
+    {
+      "word": " seu",
+      "start": 2.26,
+      "end": 2.62
+    },
+    {
+      "word": " valor.",
+      "start": 2.62,
+      "end": 2.98
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.98,
+      "text": " e se o dinheiro perder-se todo seu valor.",
+      "words": [
+        {
+          "word": " e",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "word": " se",
+          "start": 0.16,
+          "end": 0.36
+        },
+        {
+          "word": " o",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "word": " dinheiro",
+          "start": 0.5,
+          "end": 0.84
+        },
+        {
+          "word": " perder",
+          "start": 0.84,
+          "end": 1.44
+        },
+        {
+          "word": "-se",
+          "start": 1.44,
+          "end": 1.78
+        },
+        {
+          "word": " todo",
+          "start": 1.78,
+          "end": 2.26
+        },
+        {
+          "word": " seu",
+          "start": 2.26,
+          "end": 2.62
+        },
+        {
+          "word": " valor.",
+          "start": 2.62,
+          "end": 2.98
+        }
+      ]
+    }
+  ]
+}

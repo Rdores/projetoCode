@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <title>Character Motion — teste de 5 segundos</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body {
+        width: 1280px; height: 720px; overflow: hidden;
+        background: #f3e2c7;
+        font-family: Inter, "Segoe UI", system-ui, sans-serif;
+      }
+      #stage { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+      .clip { position: absolute; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"
+         data-composition-id="character-motion-test"
+         data-start="0"
+         data-duration="5"
+         data-width="1280"
+         data-height="720"
+         data-fps="30">
+
+      <div id="scene-host" class="clip" data-composition-id="character-scene"
+           data-composition-src="compositions/character-scene.html"
+           data-start="0" data-duration="5" data-track-kind="graphics"
+           data-track-index="0" style="inset:0;"></div>
+
+      <!-- Narração Gemini 3.8 Flash TTS, deslocada para 1,25 s -->
+      <audio id="audio-main" data-start="1.25" data-duration="3.23" data-playback-start="0"
+             data-volume="1" src="assets/voz.wav" preload="metadata" style="display:none;"></audio>
+
+      <script>
+        window.__timelines = window.__timelines || {};
+        window.__timelines["character-motion-test"] = gsap.timeline({ paused: true });
+      </script>
+    </div>
+  </body>
+</html>

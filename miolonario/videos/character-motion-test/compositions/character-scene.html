@@ -1,0 +1,245 @@
+<!-- Cena isolada do protótipo Character Motion -->
+<template id="character-scene-template">
+  <div id="root" data-composition-id="character-scene"
+       data-width="1280" data-height="720" data-duration="5">
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      #root {
+        position: relative; width: 1280px; height: 720px;
+        overflow: hidden; background: #f3e2c7;
+      }
+      .clip { position: absolute; }
+      #scene-clip { inset: 0; }
+      #scene-svg { display: block; width: 1280px; height: 720px; }
+      /* Legendas — animadas apenas em elementos filhos, nunca em .clip */
+      #caption-host {
+        position: absolute; left: 50%; bottom: 26px; top: auto;
+        width: 900px; height: 74px; transform: translateX(-50%);
+        z-index: 20; pointer-events: none;
+      }
+      .caption {
+        left: 0; right: 0; bottom: 0;
+        display: flex; align-items: center; justify-content: center;
+        min-height: 58px; opacity: 0;
+      }
+      .caption-inner {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 10px 26px; border-radius: 18px;
+        background: rgba(38, 28, 32, 0.78);
+        border: 1px solid rgba(255, 226, 178, 0.28);
+        box-shadow: 0 8px 24px rgba(48, 28, 18, 0.25);
+      }
+      .cw {
+        display: inline-block; color: #fff6e6; font-size: 30px;
+        font-weight: 800; letter-spacing: 0.2px; line-height: 1;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.45);
+      }
+    </style>
+      <div class="clip" id="scene-clip" data-start="0" data-duration="5">
+        <svg id="scene-svg" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg" aria-label="Sala ilustrada com personagem articulado">
+          <defs> <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f8ead0"/> <stop offset="1" stop-color="#dfc29a"/>
+            </linearGradient> <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#9fd0e6"/> <stop offset="1" stop-color="#d9edf0"/>
+            </linearGradient> <linearGradient id="sofaGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4b7d72"/> <stop offset="1" stop-color="#2f5b53"/>
+            </linearGradient> <linearGradient id="lampGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff0c2" stop-opacity="0.75"/> <stop offset="1" stop-color="#fff0c2" stop-opacity="0"/>
+            </linearGradient> <radialGradient id="vigGrad" cx="0.5" cy="0.46" r="0.72">
+              <stop offset="0.55" stop-color="#2b1a12" stop-opacity="0"/> <stop offset="1" stop-color="#2b1a12" stop-opacity="0.30"/>
+            </radialGradient> <clipPath id="frameClip"><rect x="0" y="0" width="1280" height="720" rx="0"/></clipPath>
+          </defs> <g clip-path="url(#frameClip)" data-layout-allow-overflow>
+            <!-- CÂMERA: enquadramento contínuo (push-in suave) -->
+            <g id="camera" data-layout-allow-overflow>
+              <!-- ===================== BACKGROUND ===================== -->
+              <g id="scene-bg"> <rect x="0" y="0" width="1280" height="622" fill="url(#wallGrad)"/>
+                <!-- faixas Clareadas na parede -->
+                <g opacity="0.10" fill="#8a6040"> <rect x="70" y="0" width="2" height="500"/>
+                  <rect x="350" y="0" width="2" height="500"/> <rect x="630" y="0" width="2" height="500"/>
+                  <rect x="910" y="0" width="2" height="500"/> <rect x="1190" y="0" width="2" height="500"/>
+                </g>
+                <!-- rodapé / wainscot -->
+                <rect x="0" y="500" width="1280" height="122" fill="#c99a6c"/> <rect x="0" y="496" width="1280" height="10" fill="#8f6142"/>
+                <g fill="none" stroke="#a87650" stroke-width="3" opacity="0.7"> <rect x="40" y="520" width="130" height="82" rx="3"/>
+                  <rect x="210" y="520" width="130" height="82" rx="3"/> <rect x="380" y="520" width="130" height="82" rx="3"/>
+                  <rect x="550" y="520" width="130" height="82" rx="3"/> <rect x="720" y="520" width="130" height="82" rx="3"/>
+                  <rect x="890" y="520" width="130" height="82" rx="3"/> <rect x="1060" y="520" width="130" height="82" rx="3"/>
+                </g>
+                <!-- janela com cortina -->
+                <g id="window"> <rect x="920" y="86" width="258" height="264" rx="10" fill="#f5e9d2" stroke="#a57650" stroke-width="7"/>
+                  <rect x="932" y="98" width="234" height="240" fill="url(#skyGrad)"/> <path d="M 932,266 Q 990,226 1044,258 Q 1090,286 1166,244 L 1166,338 L 932,338 Z" fill="#8fbb8c" opacity="0.85"/>
+                  <path d="M 932,300 Q 1010,268 1074,298 Q 1120,320 1166,296 L 1166,338 L 932,338 Z" fill="#6f9c72"/> <circle cx="1100" cy="146" r="25" fill="#fff3cf" opacity="0.9"/>
+                  <rect x="1043" y="98" width="10" height="240" fill="#f5e9d2"/> <rect x="932" y="214" width="234" height="10" fill="#f5e9d2"/>
+                  <rect x="912" y="346" width="274" height="14" rx="4" fill="#a57650"/> <path d="M 920,90 Q 900,190 928,300 Q 904,330 890,346 L 952,346 Q 940,250 956,92 Z" fill="#e0b98e" stroke="#b98b61" stroke-width="3"/>
+                  <path d="M 1176,90 Q 1196,190 1174,300 Q 1198,330 1210,346 L 1150,346 Q 1162,250 1146,92 Z" fill="#e0b98e" stroke="#b98b61" stroke-width="3"/> </g>
+                <!-- feixe de luz vindo da janela -->
+                <path d="M 940,330 L 1160,330 L 1000,622 L 700,622 Z" fill="url(#lampGrad)" opacity="0.55"/>
+                <!-- quadro na parede -->
+                <g id="picture"> <rect x="120" y="116" width="200" height="158" rx="5" fill="#8b5e3c"/>
+                  <rect x="130" y="126" width="180" height="138" fill="#f4e6c9"/> <circle cx="242" cy="170" r="20" fill="#e7a94f"/>
+                  <path d="M 130,238 Q 178,188 220,228 Q 258,200 310,232 L 310,264 L 130,264 Z" fill="#9bae86"/> <path d="M 130,252 Q 190,224 244,250 Q 276,236 310,252 L 310,264 L 130,264 Z" fill="#698a67"/>
+                </g>
+                <!-- luminária de pé -->
+                <g id="lamp"> <ellipse cx="1084" cy="600" rx="44" ry="10" fill="#7b5136" opacity="0.55"/>
+                  <rect x="1078" y="222" width="10" height="376" fill="#7c5b45"/> <path d="M 1028,222 L 1138,222 L 1120,168 L 1046,168 Z" fill="#f2c98b" stroke="#a8794d" stroke-width="4"/>
+                  <ellipse cx="1083" cy="222" rx="55" ry="10" fill="#fff0c2" opacity="0.85"/> <path d="M 1030,226 L 1136,226 L 1050,470 L 980,470 Z" fill="url(#lampGrad)" opacity="0.6"/>
+                </g> </g>
+              <!-- ===================== MIDGROUND ===================== -->
+              <g id="scene-mid">
+                <!-- piso em perspectiva -->
+                <rect x="0" y="620" width="1280" height="100" fill="#c08a5c"/> <g stroke="#a67046" stroke-width="2" opacity="0.55">
+                  <path d="M 120,620 L 40,720"/> <path d="M 380,620 L 330,720"/>
+                  <path d="M 640,620 L 640,720"/> <path d="M 900,620 L 950,720"/>
+                  <path d="M 1160,620 L 1240,720"/> <path d="M 0,668 L 1280,668"/>
+                </g> <rect x="0" y="620" width="1280" height="5" fill="#8f6142"/>
+                <!-- tapete -->
+                <ellipse cx="540" cy="668" rx="430" ry="44" fill="#a8514b"/> <ellipse cx="540" cy="668" rx="396" ry="34" fill="none" stroke="#d98a72" stroke-width="4" opacity="0.7"/>
+                <ellipse cx="540" cy="668" rx="350" ry="26" fill="none" stroke="#7d3c39" stroke-width="3" opacity="0.5"/>
+                <!-- sofá -->
+                <g id="sofa"> <rect x="176" y="548" width="684" height="58" rx="16" fill="#244a44"/>
+                  <rect x="176" y="430" width="684" height="120" rx="26" fill="url(#sofaGrad)" stroke="#244a44" stroke-width="5"/> <rect x="212" y="452" width="192" height="82" rx="20" fill="#5b8d80" stroke="#2f5b53" stroke-width="4"/>
+                  <rect x="418" y="452" width="192" height="82" rx="20" fill="#568579" stroke="#2f5b53" stroke-width="4"/> <rect x="624" y="452" width="192" height="82" rx="20" fill="#5b8d80" stroke="#2f5b53" stroke-width="4"/>
+                  <rect x="176" y="500" width="684" height="72" rx="18" fill="#3c6e64" stroke="#244a44" stroke-width="5"/> <rect x="226" y="506" width="290" height="54" rx="14" fill="#4d7f73" stroke="#2f5b53" stroke-width="3"/>
+                  <rect x="526" y="506" width="290" height="54" rx="14" fill="#47796e" stroke="#2f5b53" stroke-width="3"/> <rect x="158" y="470" width="54" height="142" rx="22" fill="#396c61" stroke="#244a44" stroke-width="5"/>
+                  <rect x="824" y="470" width="54" height="142" rx="22" fill="#396c61" stroke="#244a44" stroke-width="5"/> <rect x="204" y="606" width="22" height="34" rx="4" fill="#6d4630"/>
+                  <rect x="810" y="606" width="22" height="34" rx="4" fill="#6d4630"/> </g>
+              </g>
+              <!-- ===================== PROPS ===================== -->
+              <g id="props">
+                <!-- mesinha lateral -->
+                <g id="side-table"> <ellipse cx="930" cy="520" rx="86" ry="18" fill="#7c5235"/>
+                  <rect x="852" y="520" width="156" height="16" rx="6" fill="#8b5e3c"/> <rect x="866" y="536" width="12" height="84" fill="#6d4630"/>
+                  <rect x="982" y="536" width="12" height="84" fill="#6d4630"/> <ellipse cx="930" cy="620" rx="74" ry="8" fill="#7b5136" opacity="0.4"/>
+                  <!-- caneca -->
+                  <path d="M 902,486 L 908,516 Q 920,524 932,516 L 938,486 Z" fill="#e8d9bb" stroke="#a57650" stroke-width="3"/> <path d="M 938,492 Q 954,492 952,502 Q 950,512 936,510" fill="none" stroke="#a57650" stroke-width="4"/>
+                  <ellipse cx="920" cy="486" rx="18" ry="5" fill="#8d6144"/> <path d="M 914,480 Q 910,470 916,462" fill="none" stroke="#fff3d8" stroke-width="3" opacity="0.55"/>
+                  <path d="M 926,478 Q 922,468 928,458" fill="none" stroke="#fff3d8" stroke-width="3" opacity="0.45"/> </g>
+                <!-- planta -->
+                <g id="plant"> <path d="M 1144,600 L 1150,534 L 1190,534 L 1196,600 Z" fill="#b4654e" stroke="#8b4b3a" stroke-width="4"/>
+                  <rect x="1142" y="528" width="56" height="12" rx="4" fill="#c4765c"/> <g fill="#5f8f63" stroke="#3f6b48" stroke-width="2">
+                    <path d="M 1170,532 Q 1128,492 1140,452 Q 1168,474 1170,532 Z"/> <path d="M 1170,532 Q 1210,494 1204,456 Q 1176,480 1170,532 Z"/>
+                    <path d="M 1170,532 Q 1150,480 1166,440 Q 1182,482 1170,532 Z"/> <path d="M 1170,532 Q 1194,496 1222,486 Q 1206,520 1170,532 Z"/>
+                  </g> </g>
+              </g>
+              <!-- ===================== ACTOR (Character Engine) ===================== -->
+              <!-- Grupos nomeados: root, pelvis, torso, neck, head,
+                   upperArmL/R, forearmL/R, handL/R, thighL/R, shinL/R, footL/R -->
+              <g id="actor">
+                <!-- perna distante -->
+                <g id="thighR"> <path d="M 512,498 C 552,494 606,512 654,532 L 648,558 C 588,540 544,530 508,526 Z"
+                        fill="#b98532" stroke="#3b2d28" stroke-width="4" stroke-linejoin="round"/> <g id="shinR">
+                    <path d="M 648,532 L 660,634 L 632,638 L 622,546 Z" fill="#a8762b" stroke="#3b2d28" stroke-width="4" stroke-linejoin="round"/>
+                    <g id="footR"> <path d="M 632,632 L 662,632 Q 696,636 704,646 Q 708,656 690,657 L 636,652 Z"
+                            fill="#5b3b2a" stroke="#3b2d28" stroke-width="4"/> <path d="M 690,657 L 704,646" fill="none" stroke="#a57650" stroke-width="2"/>
+                    </g> </g>
+                </g>
+                <!-- braço distante -->
+                
+                <!-- tronco -->
+                <g id="torso"> <path d="M 510,354 C 484,362 478,400 484,442 C 488,476 494,500 500,518 L 592,518 C 598,494 604,462 606,426 C 608,390 600,364 578,354 Z"
+                        fill="#2f6f6a" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/>
+                  <!-- camisa -->
+                  <path d="M 522,352 L 578,352 L 572,508 L 534,508 Z" fill="#f5ead6" stroke="#332b30" stroke-width="3"/> <path d="M 522,352 L 550,378 L 534,392 Z" fill="#ffffff" stroke="#332b30" stroke-width="3"/>
+                  <path d="M 578,352 L 550,378 L 568,392 Z" fill="#f2e2c6" stroke="#332b30" stroke-width="3"/>
+                  <!-- lapelas do cardigã -->
+                  <path d="M 522,352 L 534,392 L 520,430 L 504,374 Z" fill="#2f6f6a" stroke="#332b30" stroke-width="3"/> <path d="M 578,352 L 568,392 L 582,430 L 596,374 Z" fill="#2f6f6a" stroke="#332b30" stroke-width="3"/>
+                  <!-- dobras e botões -->
+                  <path d="M 498,440 Q 508,452 502,470" fill="none" stroke="#1f4b47" stroke-width="3"/> <path d="M 592,438 Q 584,452 590,470" fill="none" stroke="#1f4b47" stroke-width="3"/>
+                  <circle cx="552" cy="410" r="4" fill="#d9b169" stroke="#332b30" stroke-width="2"/> <circle cx="552" cy="444" r="4" fill="#d9b169" stroke="#332b30" stroke-width="2"/>
+                  <!-- bolso -->
+                  <path d="M 500,470 Q 516,476 526,470 L 524,492 Q 512,498 500,492 Z" fill="#285d58" stroke="#332b30" stroke-width="2.5"/> </g><g id="upperArmL" data-layout-ignore> <path d="M 494,358 C 470,368 452,394 446,426 L 468,440 C 478,414 494,392 512,382 Z"
+                        fill="#285d58" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/> <path d="M 446,426 Q 456,432 468,440" fill="none" stroke="#1f4b47" stroke-width="3"/>
+                  <g id="forearmL" data-layout-ignore> <path d="M 446,426 C 438,448 432,470 430,490 L 452,496 C 456,472 462,448 468,438 Z"
+                          fill="#2f6f6a" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/> <path d="M 430,490 L 452,496" stroke="#e8d9bb" stroke-width="5"/>
+                    <g id="handL"> <path d="M 428,488 C 416,488 410,498 413,509 C 416,521 428,526 439,520 C 448,515 451,504 448,495 Z"
+                            fill="#e8b48c" stroke="#332b30" stroke-width="3.5"/> <path d="M 416,505 Q 410,514 414,520" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/>
+                      <path d="M 424,511 Q 420,520 424,525" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/> <path d="M 433,513 Q 432,522 437,525" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/>
+                    </g> </g>
+                </g>
+                <!-- pescoço -->
+                <g id="neck"> <path d="M 530,330 L 570,330 L 572,368 L 528,368 Z" fill="#cf936e" stroke="#332b30" stroke-width="3"/>
+                  <path d="M 530,330 Q 550,348 570,330 L 570,342 Q 550,358 530,342 Z" fill="#e8b48c"/> </g>
+                <!-- cabeça -->
+                <g id="head">
+                  <!-- orelha distante -->
+                  <ellipse cx="498" cy="278" rx="10" ry="14" fill="#d79f77" stroke="#332b30" stroke-width="3"/>
+                  <!-- rosto (três quartos) -->
+                  <path d="M 498,264 C 496,222 520,196 554,196 C 590,196 612,222 611,262 C 612,292 594,322 562,332 C 534,338 508,320 500,294 Z" fill="#e8b48c" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/>
+                  <!-- orelha próxima -->
+                  <path d="M 610,264 Q 624,262 622,278 Q 620,292 608,290 Z" fill="#e8b48c" stroke="#332b30" stroke-width="3"/>
+                  <!-- cabelo -->
+                  <path d="M 496,268 C 486,222 512,188 554,188 C 592,188 618,212 615,250 C 606,232 590,222 568,220 C 544,232 514,240 500,268 Z" fill="#3a2b2c" stroke="#332b30" stroke-width="3" stroke-linejoin="round"/>
+                  <path d="M 500,236 Q 516,214 546,210" fill="none" stroke="#5c4543" stroke-width="4" stroke-linecap="round"/> <path d="M 512,222 Q 536,202 570,206" fill="none" stroke="#5c4543" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M 494,268 Q 490,292 500,306" fill="none" stroke="#3a2b2c" stroke-width="9" stroke-linecap="round"/>
+                  <!-- bochechas -->
+                  <ellipse cx="520" cy="298" rx="11" ry="6" fill="#d98a72" opacity="0.38"/> <ellipse cx="590" cy="296" rx="9" ry="5" fill="#d98a72" opacity="0.30"/>
+                  <!-- sobrancelhas (Expression Engine) -->
+                  <g id="brows"> <path d="M 514,252 Q 528,244 542,251" fill="none" stroke="#3a2b2c" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M 570,250 Q 583,243 596,249" fill="none" stroke="#3a2b2c" stroke-width="4.5" stroke-linecap="round"/> </g>
+                  <!-- olhos e pupilas -->
+                  <g id="eyes"> <ellipse cx="528" cy="274" rx="12" ry="13" fill="#fffaf0" stroke="#332b30" stroke-width="3"/>
+                    <ellipse cx="582" cy="272" rx="10" ry="12" fill="#fffaf0" stroke="#332b30" stroke-width="2.5"/> <g id="pupils">
+                      <circle cx="529" cy="275" r="5.5" fill="#2b3a4a"/> <circle cx="583" cy="273" r="4.8" fill="#2b3a4a"/>
+                      <circle cx="531" cy="273" r="1.7" fill="#ffffff"/> <circle cx="585" cy="271" r="1.4" fill="#ffffff"/>
+                    </g> </g>
+                  <!-- pálpebras (piscadas) -->
+                  <g id="lids"> <path id="lid-near" d="M 515,274 C 515,262 520,258 528,258 C 536,258 541,262 541,274 C 541,286 536,290 528,290 C 520,290 515,286 515,274 Z"
+                          fill="#e8b48c" stroke="#332b30" stroke-width="2.5"/> <path id="lid-far" d="M 571,272 C 571,262 576,258 582,258 C 588,258 593,262 593,272 C 593,282 588,286 582,286 C 576,286 571,282 571,272 Z"
+                          fill="#e8b48c" stroke="#332b30" stroke-width="2"/> </g>
+                  <!-- nariz -->
+                  <path d="M 592,278 Q 608,282 601,292 Q 595,297 590,292" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/>
+                  <!-- boca: visemas sobrepostos, um ativo por vez -->
+                  <g id="mouth"> <path id="mouth-rest" d="M 548,309 Q 562,315 576,308" fill="none" stroke="#332b30" stroke-width="3.5" stroke-linecap="round"/>
+                    <path id="mouth-wide" d="M 546,307 Q 562,323 578,306 Q 562,316 546,307 Z" fill="#7d3c3c" stroke="#332b30" stroke-width="3"/> <ellipse id="mouth-round" cx="562" cy="313" rx="8" ry="11" fill="#7d3c3c" stroke="#332b30" stroke-width="3"/>
+                    <path id="mouth-open" d="M 548,305 Q 562,311 576,305 Q 574,328 562,330 Q 550,327 548,305 Z" fill="#7d3c3c" stroke="#332b30" stroke-width="3"/> </g>
+                </g>
+                <!-- braço próximo -->
+                <g id="upperArmR" data-layout-ignore> <path d="M 596,358 C 618,368 638,392 644,424 L 624,440 C 616,414 602,392 582,382 Z"
+                        fill="#2f6f6a" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/> <path d="M 644,424 Q 634,432 624,440" fill="none" stroke="#1f4b47" stroke-width="3"/>
+                  <g id="forearmR" data-layout-ignore> <path d="M 644,424 C 650,446 650,470 640,490 L 620,484 C 628,464 628,444 624,436 Z"
+                          fill="#285d58" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/> <path d="M 640,490 L 620,484" stroke="#e8d9bb" stroke-width="5"/>
+                    <g id="handR"> <path d="M 628,486 C 616,484 608,492 610,503 C 612,515 624,521 635,516 C 644,512 648,502 644,493 Z"
+                            fill="#e8b48c" stroke="#332b30" stroke-width="3.5"/> <path d="M 612,501 Q 606,510 610,516" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/>
+                      <path d="M 620,508 Q 616,517 620,522" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/> <path d="M 629,510 Q 628,519 633,522" fill="none" stroke="#332b30" stroke-width="3" stroke-linecap="round"/>
+                    </g> </g>
+                </g>
+                <!-- perna próxima -->
+                <g id="thighL"> <path d="M 552,504 C 594,500 648,518 702,540 L 696,566 C 636,548 586,538 548,532 Z"
+                        fill="#d39b3f" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/> <g id="shinL">
+                    <path d="M 702,540 L 710,638 L 680,642 L 672,552 Z" fill="#c08c34" stroke="#332b30" stroke-width="4" stroke-linejoin="round"/>
+                    <g id="footL"> <path d="M 680,636 L 710,636 Q 748,640 758,650 Q 762,660 742,661 L 684,656 Z"
+                            fill="#6b4630" stroke="#332b30" stroke-width="4"/> <path d="M 742,661 L 758,650" fill="none" stroke="#a57650" stroke-width="2"/>
+                    </g> </g>
+                </g>
+                <!-- pélvis (acima das pernas, abaixo do tronco) -->
+                <g id="pelvis"> <path d="M 500,494 Q 546,482 594,494 L 590,522 Q 546,534 502,522 Z"
+                        fill="#c08c34" stroke="#332b30" stroke-width="3.5"/> </g>
+              </g>
+              <!-- ===================== FOREGROUND ===================== -->
+              <g id="foreground"> <path d="M 0,720 Q 26,650 74,616 Q 62,672 96,720 Z" fill="#4f7a55" opacity="0.9"/>
+                <path d="M 0,720 Q 60,664 130,650 Q 96,690 118,720 Z" fill="#3f6b48" opacity="0.9"/> <rect x="0" y="0" width="1280" height="720" fill="url(#vigGrad)" pointer-events="none"/>
+              </g> </g>
+          </g>
+        </svg>
+        <!-- Legendas dinâmicas (blocos de 2–3 palavras) -->
+        <div id="caption-host" data-track-kind="captions">
+          <div class="caption clip" id="cap-0" data-start="1.25" data-duration="0.84">
+            <div class="caption-inner">
+              <span class="cw" id="w0">E</span><span class="cw" id="w1">se</span><span class="cw" id="w2">o</span><span class="cw" id="w3">dinheiro</span>
+            </div>
+          </div>
+          <div class="caption clip" id="cap-1" data-start="2.09" data-duration="1.42">
+            <div class="caption-inner">
+              <span class="cw" id="w4">perdesse</span><span class="cw" id="w5">todo o</span>
+            </div>
+          </div>
+          <div class="caption clip" id="cap-2" data-start="3.51" data-duration="0.72">
+            <div class="caption-inner">
+              <span class="cw" id="w6">seu</span><span class="cw" id="w7">valor?</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    <script src="character-motion.js"></script>
+  </div>
+</template>
