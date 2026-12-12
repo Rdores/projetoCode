@@ -30,7 +30,7 @@ export const classroom = {
           'none', '#bfcd9d', 2.7))
       + part('cta-line-1a', text(101, 267, 'Quer criar vídeos', 47, chalk))
       + part('cta-line-1b', text(102, 320, 'com IA pelo celular?', 45, chalk))
-      + part('cta-line-2', text(104, 378, 'Usando ferramentas gratuitas!', 33, '#d4dfb3'))
+      + part('cta-line-2', text(104, 378, 'Usando ferramentas gratuitas!', 31, '#d4dfb3'))
       + part('cta-line-3a', text(101, 470, 'ESTÚDIO DE', 57, gold))
       + part('cta-line-3b', text(98, 535, 'BOLSO IA', 72, gold))
       + part('cta-line-4', text(104, 592, 'Link na bio.', 34, chalk))

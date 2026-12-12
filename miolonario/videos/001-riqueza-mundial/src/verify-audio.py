@@ -14,10 +14,11 @@ OUTRO = 3695 / 30
 BASE = Path(__file__).resolve().parent.parent
 
 
-def decode(path):
+def decode(path, stereo_mix=False):
+    mix = ["-af", "pan=mono|c0=0.5*c0+0.5*c1"] if stereo_mix else []
     pcm = subprocess.check_output([
         "ffmpeg", "-v", "error", "-i", str(path), "-map", "0:a:0",
-        "-ac", "1", "-ar", str(RATE), "-f", "f32le", "pipe:1",
+        *mix, "-ac", "1", "-ar", str(RATE), "-f", "f32le", "pipe:1",
     ])
     return np.frombuffer(pcm, "<f4")
 
@@ -47,7 +48,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("export", type=Path)
     args = parser.parse_args()
-    export = decode(args.export)
+    export = decode(args.export, stereo_mix=True)
     narration = decode(BASE / "audio/narracao.wav")
     ending = decode(BASE / "audio/encerramento.wav")
     sample_windows = [(0.30, 4.60), (16.64, 19.11), (42, 46.45), (65.58, 70.52),

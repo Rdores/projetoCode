@@ -214,7 +214,7 @@ const soundTracks = sfx.map(([id, effect, start, length, gain]) => {
 mkdirSync(file('compositions'), { recursive: true });
 mkdirSync(file('.hyperframes/artifacts'), { recursive: true });
 write('.hyperframes/artifacts/model-sheet.html', `<!doctype html>
-  <style>body{margin:0} text{font:700 27px sans-serif}</style>
+  <style>html,body{margin:0;overflow:hidden} svg{display:block} text{font:700 27px sans-serif}</style>
   <svg width="1400" height="890" xmlns="http://www.w3.org/2000/svg">${rigSheet()}</svg>`);
 const mounts = timeline.map((scene, i) => {
   const length = frames((timeline[i + 1]?.frame ?? totalFrame) - scene.frame);

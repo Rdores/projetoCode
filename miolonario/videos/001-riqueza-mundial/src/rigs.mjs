@@ -8,9 +8,9 @@ const profiles = {
     hairBack: 'M56 105Q26 98 35 73Q17 51 36 33Q36 12 58 13Q73 -5 96 7Q125 -3 143 18Q171 20 169 48Q181 65 163 86Q168 115 147 125L58 130Z',
     fringe: 'M48 91Q38 54 58 37Q87 12 128 35Q151 43 151 76Q131 66 123 49Q103 75 64 70L62 102Z',
     nose: 'M111 97Q115 106 123 108Q120 115 112 113',
-    detail: (p) => ellipse(63, 119, 5, 7, gold, `stroke="${ink}" stroke-width="2"`)
-      + path('M71 36Q88 22 109 27M112 27Q132 28 140 41', 'none', '#625968', 3)
-      + path('M86 170L106 202L125 169M60 238Q74 230 84 234M126 237H146', 'none', p.shirt, 3),
+    hairDetail: () => ellipse(63, 119, 5, 7, gold, `stroke="${ink}" stroke-width="2"`)
+      + path('M71 36Q88 22 109 27M112 27Q132 28 140 41', 'none', '#625968', 3),
+    clothes: (p) => path('M86 170L106 202L125 169M60 238Q74 230 84 234M126 237H146', 'none', p.shirt, 3),
   },
   vera: {
     skin: '#e8b484', shade: '#a55d48', hair: '#e9dfbb', coat: '#733c4e', edge: '#4e2a40', pants: '#472f45', shirt: '#f3ce8a',
@@ -18,9 +18,9 @@ const profiles = {
     hairBack: 'M48 114Q36 74 53 39Q69 15 98 21Q133 2 158 28Q175 46 155 68L143 125L131 131L135 77L57 112Z',
     fringe: 'M47 105Q40 62 56 40Q76 15 104 28Q123 7 145 20Q174 35 153 60Q126 53 111 47Q93 71 61 79L61 110Z',
     nose: 'M111 93L122 108L109 112',
-    detail: (p) => ellipse(61, 118, 6, 10, gold, `stroke="${ink}" stroke-width="2"`)
-      + path('M64 48Q77 36 98 38M121 36Q137 26 150 39', 'none', '#9c856e', 3)
-      + path('M73 167L98 214L124 169M98 214L108 258', 'none', p.shirt, 4)
+    hairDetail: () => ellipse(61, 118, 6, 10, gold, `stroke="${ink}" stroke-width="2"`)
+      + path('M64 48Q77 36 98 38M121 36Q137 26 150 39', 'none', '#9c856e', 3),
+    clothes: (p) => path('M73 167L98 214L124 169M98 214L108 258', 'none', p.shirt, 4)
       + ellipse(104, 182, 6, 8, gold),
   },
   rui: {
@@ -29,8 +29,8 @@ const profiles = {
     hairBack: '',
     fringe: 'M51 99Q37 72 51 56Q71 36 105 43Q124 34 144 52Q158 68 143 85L132 66Q95 85 63 79L62 104Z',
     nose: 'M108 95Q123 107 118 112L108 113',
-    detail: (p) => path('M65 115Q83 129 98 120Q120 114 139 120Q134 147 106 150Q74 147 65 115Z', p.hair)
-      + path('M50 159Q69 130 100 134Q130 135 147 162L131 181L76 183Z', p.edge, ink)
+    beard: (p) => path('M65 115Q83 129 98 120Q120 114 139 120Q134 147 106 150Q74 147 65 115Z', p.hair),
+    clothes: (p) => path('M55 159Q70 141 101 146Q133 143 146 163L129 181L76 183Z', p.edge, ink)
       + path('M79 166L91 211M122 165L110 201M76 235Q99 225 127 235V252H76Z', 'none', p.shirt, 3),
   },
   sol: {
@@ -39,8 +39,8 @@ const profiles = {
     hairBack: 'M48 40Q85 5 132 34Q157 48 157 78L158 137Q152 157 127 145L70 145Q42 155 41 132Z',
     fringe: 'M44 99L42 64Q46 29 80 25Q109 12 139 36Q162 48 153 83Q129 79 109 55Q95 79 62 80L59 108Z',
     nose: 'M104 100Q111 109 119 106',
-    detail: (p) => ellipse(64, 122, 5, 5, cream) + ellipse(139, 122, 5, 5, cream)
-      + path('M73 174Q102 198 126 169M78 216H129M81 229H126', 'none', p.shirt, 4),
+    hairDetail: () => ellipse(64, 122, 5, 5, cream) + ellipse(139, 122, 5, 5, cream),
+    clothes: (p) => path('M73 174Q102 198 126 169M78 216H129M81 229H126', 'none', p.shirt, 4),
   },
 };
 
@@ -65,7 +65,7 @@ export function actor(name, options = {}) {
   const mouth = expression === 'worried' ? 'M94 128Q107 117 121 125' : 'M92 123Q106 137 122 120';
   const head = joint('head', path(p.hairBack || 'M54 72H144V117H54Z', p.hair, ink)
     + ellipse(56, 101, 10, 14, p.shade, outlined) + path(p.skull, p.skin, ink, 4)
-    + path(p.fringe, p.hair, ink, 4)
+    + path(p.fringe, p.hair, ink, 4) + (p.hairDetail?.() ?? '') + (p.beard?.(p) ?? '')
     + path(expression === 'worried' ? 'M72 84L90 77M117 80L136 86' : 'M72 84Q82 77 91 82M116 82Q126 76 136 83',
       'none', p.hair, 3.5)
     + eye(83, 96, 2) + eye(125, 95, 1)
@@ -91,13 +91,14 @@ export function actor(name, options = {}) {
   const torso = joint('torso', rearArm
     + path('M63 151L82 140H124L145 152Q156 164 149 194L140 254Q105 274 58 252L51 185Q49 160 63 151Z', p.coat, ink, 4)
     + path('M84 130H122L120 156Q105 177 87 155Z', p.shade, ink, 3.5)
-    + frontArm + head + p.detail(p));
+    + p.clothes(p) + frontArm + head);
   return part(tag, shadow(98, 396, 72, 9) + legs + torso);
 }
 
 export function phone(screen = '#ebf2ce') {
   return g(rect(5, 4, 37, 62, ink, 6)
     + rect(8, 10, 31, 48, screen, 3)
+    + rect(17, 6, 13, 2, '#7b9a98', 1)
     + path('M13 27H34M15 31H32M15 37H30', 'none', leaf, 1.4)
     + ellipse(23, 62, 2, 2, cream), 'transform="rotate(-14 24 30)"');
 }
@@ -123,7 +124,6 @@ const original = readFileSync(new URL('../../../personagens/miolonario/miolonari
 export function professor() {
   const inner = original.slice(original.indexOf('<g id="root"'), original.lastIndexOf('</svg>'))
     .replace(/id="([^"]+)"/g, 'data-part="$1"')
-    .replace('<g data-part="pupils"', '<g data-part="pupils"')
     .replace('<g fill="none" stroke-width="7"><path data-part="brows"',
       `<g data-part="prof-lids" opacity="0">
         <rect x="176" y="200" width="67" height="50" rx="19" fill="#e6aa76" stroke="none"/>
@@ -149,7 +149,7 @@ export function rigSheet() {
       place(62 + 208 * i, 112, .91, actor(name, { prop: name === 'bia' ? phone() : '' }))
       + text(151 + 208 * i, 510, name.toUpperCase(), 24, ink, middle)).join('')
     + place(924, 210, 1.05, baby()) + text(1038, 510, 'BEBÊ', 24, ink, middle)
-    + place(1120, 105, .47, professor()) + text(1240, 510, 'MIOLONÁRIO', 24, ink, middle)
+    + place(1132, 116, .42, professor()) + text(1240, 510, 'MIOLONÁRIO', 24, ink, middle)
     + line(64, 548, 1335, 548, '#a97456', 2)
     + place(112, 590, .62, actor('bia', { prop: phone(), expression: 'worried', pose: { head: -11, upper: -13, fore: -83 } }))
     + place(323, 590, .62, actor('vera', { pose: { head: 8, upper: 23, fore: 31, rearUpper: -34, rearFore: -28 } }))

@@ -115,7 +115,7 @@ const people = {
     + path('M-60 940Q360 613 762 636M-30 1048Q365 719 811 773M15 1192Q432 860 780 913', 'none', '#cae3ac', 3, 'opacity=".6"')
     + mark(82, 216, 'O DENOMINADOR')
     + part('count-setup', text(79, 301, 'Quantas pessoas?', 58))
-    + part('population', text(78, 344, '8,2 bilhões', 93) + text(85, 398, 'de habitantes', 43))
+    + part('population', text(84, 344, '8,2 bilhões', 93) + text(85, 398, 'de habitantes', 43))
     + seq(102, (i) => {
       const row = Math.floor(i / 17);
       const col = i % 17;
@@ -146,7 +146,7 @@ const calculation = {
       + line(84, 333, 589, 333, '#8cb6a0', 3))
     + part('formula-bottom', text(82, 404, '÷   8,2 bilhões', 49, '#b6d9b0'))
     + part('result', text(82, 488, '≈ US$', 45, gold)
-      + text(77, 621, '63 mil', 144, gold, 'data-count="" data-suffix=" mil"')
+      + text(84, 621, '63 mil', 144, gold, 'data-count="" data-suffix=" mil"')
       + text(88, 685, 'por pessoa', 44, cream))
     + seq(9, (i) => place(113 + i * 53, 707 + Math.abs(i - 4) * 5, .62,
       part(`chip-${i}`, token(i % 3 === 0 ? '#a7d2a2' : gold))))

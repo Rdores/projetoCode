@@ -43,7 +43,7 @@ const biaHouse = {
         + rect(245, 655, 209, 47, '#c3cba9', 8)
         + line(264, 677, 332, 677, '#758a73', 3)
         + path('M465 741Q434 735 440 707Q448 690 466 689Q499 663 516 691Q548 720 536 768Q517 805 486 829Z', '#b96f4d', ink, 5))
-      + text(80, 218, 'O saldo é outra história', 43, cream)),
+      + text(84, 235, 'O saldo é outra história', 42, cream)),
   moves: [
     ['pose', 'bia/upper', 2.56, -13, .75], ['pose', 'bia/fore', 2.65, -83, .77],
     ['pose', 'bia/head', 2.77, -11, .51], ['blink', 'bia', 2.96],
@@ -67,7 +67,7 @@ const liquidity = {
       + ellipse(68, 18, 24, 14, '#cee0a3', `stroke="${ink}" stroke-width="2"`)
       + path('M45 20L75 7L91 18L62 31Z', '#6da67b')))
     + part('asset-word', text(83, 657, 'Patrimônio', 44) + note(85, 700, 'Valor do bem'))
-    + part('cash-word', text(385, 657, 'Saldo', 44) + note(386, 700, 'Dinheiro na mão'))
+    + part('cash-word', text(385, 657, 'Saldo', 44) + note(386, 700, 'Em conta'))
     + line(84, 720, 598, 720, '#885b52', 3)
     + part('liquidity-note', text(84, 763, 'Liquidez', 33) + text(237, 761, 'Facilidade de virar dinheiro', 21, ink, 'class="body"')),
   moves: [
@@ -92,7 +92,7 @@ const pieces = {
     + place(217, 659, .89, part('asset-d', crate()))
     + part('label-a', rect(81, 620, 125, 36, cream, 5) + text(93, 647, 'Imóveis', 24, ink, 'class="body"'))
     + part('label-b', rect(290, 555, 126, 36, cream, 5) + text(302, 582, 'Empresas', 24, ink, 'class="body"'))
-    + part('label-c', rect(449, 648, 167, 36, cream, 5) + text(460, 675, 'Investimentos', 23, ink, 'class="body"'))
+    + part('label-c', rect(435, 650, 132, 36, cream, 5) + text(444, 676, 'Aplicações', 22, ink, 'class="body"'))
     + part('label-d', rect(208, 755, 156, 36, cream, 5) + text(219, 782, 'Outros bens', 24, ink, 'class="body"')),
   moves: [
     ...['a', 'b', 'c', 'd'].flatMap((letter, i) => [
@@ -127,7 +127,7 @@ const sale = {
       const [x, y, s] = [[244, 578, .55], [489, 603, .62], [91, 708, .96], [575, 749, 1.03], [124, 870, 1.3], [535, 899, 1.4]][i];
       return place(x, y, s, part(`for-sale-${i}`, saleSign()));
     })
-    + mark(83, 217, 'PARA VENDER, ALGUÉM TEM DE COMPRAR')
+    + mark(83, 217, 'VENDER EXIGE COMPRADOR')
     + part('buyers', text(82, 315, 'Cadê o', 75) + text(82, 390, 'comprador?', 75))
     + part('sellers', text(82, 314, 'Muitas casas.', 65) + text(82, 380, 'Poucos compradores.', 48))
     + part('price', path('M83 425H412L451 461L412 499H83Z', '#772f42', ink, 3)
@@ -187,6 +187,9 @@ const family = {
     + place(333, 504, .94, actor('rui', { tag: 'parent', pose: { upper: 15, fore: 33 } }))
     + place(141, 561, .79, actor('bia', { tag: 'bia', pose: { rearUpper: -23, rearFore: -26 } }))
     + place(538, 584, .69, actor('sol', { tag: 'sol', pose: { upper: 20, fore: 32 } }))
+    + shadow(288, 1013, 249, 16)
+    + path('M86 836L125 848L100 1005Q88 1017 64 1003ZM467 853L515 834L554 982Q536 1005 509 991Z', '#935348', ink, 5)
+    + line(103, 858, 78, 990, '#d58c62', 4) + line(494, 861, 533, 978, '#d58c62', 4)
     + path('M25 802Q260 745 532 788L562 838Q326 906 0 853Z', '#935348', ink, 5)
     + path('M27 784Q275 718 537 776L562 820Q327 879 0 836Z', '#e5ab6b', ink, 5)
     + place(84, 732, .82, part('food', bread()))

@@ -4,6 +4,7 @@ import argparse
 import subprocess
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw
 
 
@@ -47,10 +48,24 @@ def contact(image_groups, destination, width, height, columns=5):
     sheet.save(destination, quality=89, optimize=True)
 
 
+def audit_frames(movie):
+    pixels = subprocess.check_output([
+        "ffmpeg", "-nostdin", "-v", "error", "-i", str(movie), "-map", "0:v:0",
+        "-vf", "scale=72:128:flags=area", "-pix_fmt", "gray", "-f", "rawvideo", "pipe:1",
+    ])
+    frame_pixels = np.frombuffer(pixels, dtype=np.uint8).reshape(-1, 72 * 128)
+    # A dropped scene can leave a solid backdrop even if the pixel value is not black.
+    blanks = np.where(np.ptp(frame_pixels, axis=1) < 12)[0]
+    if len(frame_pixels) != 3998 or len(blanks):
+        raise SystemExit(f"Contagem ou cobertura incorreta: {len(frame_pixels)} quadros; vazios: {blanks.tolist()}")
+    print(f"{len(frame_pixels)} quadros decodificados; nenhum quadro uniforme.")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("mp4", type=Path)
     args = parser.parse_args()
+    audit_frames(args.mp4)
     raw = EPISODE / ".hyperframes/artifacts/decoded-final"
     raw.mkdir(parents=True, exist_ok=True)
     qa = EPISODE / "qa"

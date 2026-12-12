@@ -35,7 +35,7 @@ const routes = {
     + place(84, 394, .68, part('business', store()))
     + place(500, 383, .70, part('living', bag()))
     + part('left-label', text(82, 365, 'Abrir um negócio', 26, cream, 'class="body"'))
-    + part('right-label', text(391, 365, 'Pagar o essencial', 26, cream, 'class="body"'))
+    + part('right-label', text(388, 365, 'Contas básicas', 26, cream, 'class="body"'))
     + place(504, 436, .43, part('expense-food', bread()))
     + place(579, 419, 1, part('expense-health', plus(26, cream)))
     + place(606, 458, .32, part('expense-home', house())),
