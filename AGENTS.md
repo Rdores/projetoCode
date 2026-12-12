@@ -383,3 +383,7 @@ git push
 ## Narração oficial (obrigatório)
 
 Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
+
+## Identidade editorial: Miolonário
+
+Este repositório é o estúdio autoral do Miolonário, separado da cópia do curso. Para qualquer produção do canal, ler primeiro [miolonario/README.md](miolonario/README.md). As orientações de formato do canal prevalecem sobre antigas regras exclusivamente verticais: YouTube horizontal, Shorts e Reels verticais, 720p/30 fps por padrão. Consultar também [GEMINI-TTS.md](GEMINI-TTS.md). Não presumir identidade visual ou voz definitiva ainda não aprovada.
