@@ -1,3 +1,7 @@
+
+## Direção artística Miolonário (precedência)
+Ler miolonario/README.md, direcao/PROCESSO.md, IDENTIDADE.md, RUBRICA-QA.md e APRENDIZADOS.md (todos em miolonario/). Selecionar guia em miolonario/direcao/: 2D-RIG.md, 3D.md ou 2D-MOTION.md. Nomes oficiais: 2D Rig, 3D, 2D Motion; aliases antigos aceitos. Briefing e direção aprovada prevalecem sobre exemplos antigos de formato, paleta, câmera, legenda e duração. Regras técnicas de segurança e determinismo permanecem. Não usar test.mp4 como referência obrigatória. Consultar catálogo por MCP se disponível, senão CLI. Gate artístico estático antes de animar; gate temporal com revisão humana se agente não consegue assistir. Check não equivale a aprovação artística. Git add explícito. Consultar GEMINI-TTS.md para casting e atuação. Arquivo LEGADO-CELULAR.md é histórico, não instrução.
+
 # HyperFrames Composition Project
 
 This folder is a [HyperFrames](https://hyperframes.heygen.com) video: HTML, CSS and seekable
