@@ -20,3 +20,8 @@ Duração conforme briefing. Shorts e Reels podem compartilhar uma produção qu
 6. Validar check, snapshots, áudio e render antes de publicar.
 
 Preservar orientação solicitada mesmo quando regras antigas mencionarem somente vídeo vertical. Não impor duração ou estilo visual sem briefing. Guardar roteiros e pesquisas por episódio em miolonario/videos/<slug>/ quando criados. Não armazenar chaves ou estratégias confidenciais neste repositório público.
+
+## Estilos oficiais de produção
+- Motion Editorial: motion design editorial, tipografia, gráficos, mapas e montagem.
+- Cinematic 3D: personagens e cenários tridimensionais com direção cinematográfica.
+- Character Motion: animação 2D de personagens articulados e cenários ilustrados. Ler [manual técnico](CHARACTER-MOTION.md) antes de implementar. Primeiro validar o teste de cinco segundos.
