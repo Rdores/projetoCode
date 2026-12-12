@@ -1,0 +1,7 @@
+# Rubrica de qualidade
+Marcar cada critério aprovado/reprovado/não verificado, com evidência e timestamp. Não compensar falha crítica com média.
+Arte: silhueta legível em miniatura; proporções coerentes; figura/fundo separados; luz, paleta, perspectiva e traço consistentes; nenhum elemento facial fora de sua região; texto legível na resolução final.
+Movimento: poses-chave legíveis; continuidade entre poses; juntas sem frestas ou partes flutuantes; pés e mãos com contato plausível; oclusão correta; piscada cobre olhos sem invadir nariz; emoção facial/corporal combina com áudio; câmera motivada. Amostrar extremos e transições, incluindo frames adjacentes, zoom de detalhes e sequência densa. Para 2D Rig testar cada junta isolada e combinações; comparar silhueta com pose sheet. Opt-outs de lint não substituem inspeção.
+Técnico: check sem erros; avisos explicados e corrigidos quando pertinentes; IDs de composição/timeline iguais, determinismo, áudio presente, duração/fps/resolução via ffprobe, sem recortes ou tela preta não intencional. Revisar MP4 final, não só preview. Separar aviso ambiental de defeito.
+Gate temporal: assistir em velocidade normal e ouvir áudio. Se indisponível, registrar revisão pendente e entregar para avaliação humana, nunca afirmar que assistiu.
+Relatório: referência usada, decisões, defeitos com timestamp, causa, correção, evidência antes/depois, limitações e próximos testes. Aprovação artística, temporal e técnica são independentes.
