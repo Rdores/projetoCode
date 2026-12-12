@@ -1,0 +1,141 @@
+{
+  "text": "Se você quer ficar mais inteligente a cada dia, siga o Miolonário!",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese, same young adult narrator, intelligent, charismatic and curious, warm conversational and engaging tone, friendly subtle humor, clear natural diction, consistent vocal identity, avoid robotic, journalistic or overly theatrical delivery",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "/workspaces/projetoCode/miolonario/videos/001-riqueza-mundial/audio/encerramento.wav",
+  "duration": 3.76,
+  "duration_ms": 3760,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Se",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": " você",
+      "start": 0.18,
+      "end": 0.44
+    },
+    {
+      "word": " quer",
+      "start": 0.44,
+      "end": 0.6
+    },
+    {
+      "word": " ficar",
+      "start": 0.6,
+      "end": 0.88
+    },
+    {
+      "word": " mais",
+      "start": 0.88,
+      "end": 1.2
+    },
+    {
+      "word": " inteligente",
+      "start": 1.2,
+      "end": 1.76
+    },
+    {
+      "word": " a",
+      "start": 1.76,
+      "end": 1.86
+    },
+    {
+      "word": " cada",
+      "start": 1.86,
+      "end": 2.04
+    },
+    {
+      "word": " dia,",
+      "start": 2.04,
+      "end": 2.4
+    },
+    {
+      "word": " siga",
+      "start": 2.72,
+      "end": 3.0
+    },
+    {
+      "word": " o",
+      "start": 3.0,
+      "end": 3.1
+    },
+    {
+      "word": " miolonário.",
+      "start": 3.1,
+      "end": 3.66
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.66,
+      "text": " Se você quer ficar mais inteligente a cada dia, siga o miolonário.",
+      "words": [
+        {
+          "word": " Se",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": " você",
+          "start": 0.18,
+          "end": 0.44
+        },
+        {
+          "word": " quer",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "word": " ficar",
+          "start": 0.6,
+          "end": 0.88
+        },
+        {
+          "word": " mais",
+          "start": 0.88,
+          "end": 1.2
+        },
+        {
+          "word": " inteligente",
+          "start": 1.2,
+          "end": 1.76
+        },
+        {
+          "word": " a",
+          "start": 1.76,
+          "end": 1.86
+        },
+        {
+          "word": " cada",
+          "start": 1.86,
+          "end": 2.04
+        },
+        {
+          "word": " dia,",
+          "start": 2.04,
+          "end": 2.4
+        },
+        {
+          "word": " siga",
+          "start": 2.72,
+          "end": 3.0
+        },
+        {
+          "word": " o",
+          "start": 3.0,
+          "end": 3.1
+        },
+        {
+          "word": " miolonário.",
+          "start": 3.1,
+          "end": 3.66
+        }
+      ]
+    }
+  ]
+}

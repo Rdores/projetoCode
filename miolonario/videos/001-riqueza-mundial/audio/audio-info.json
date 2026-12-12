@@ -1,0 +1,191 @@
+{
+  "episodio": "001-riqueza-mundial",
+  "canal": "Miolonário",
+  "escopo": "apenas áudio oficial (sem vídeo, HTML, SVG, animação, música, SFX ou divulgação falada)",
+  "sintese": {
+    "engine": "gemini-3.8-flash-tts",
+    "modelo": "gemini-3.8-flash-tts",
+    "pipeline": "scripts/audio_pipeline.py -> scripts/gemini_tts.mjs",
+    "formato_api": "interactions.create, v1beta, response_format audio, speech_config Charon",
+    "style_narracao": "Brazilian Portuguese, young adult narrator, intelligent, charismatic and curious, warm conversational and didactic tone, begin with energy and curiosity, build subtle suspense before the numerical revelations, natural short pauses, gentle surprise, subtle humor and reflective moments, clear natural diction, expressive but restrained, avoid robotic, journalistic or overly theatrical delivery",
+    "style_encerramento": "Brazilian Portuguese, same young adult narrator, intelligent, charismatic and curious, warm conversational and engaging tone, friendly subtle humor, clear natural diction, consistent vocal identity, avoid robotic, journalistic or overly theatrical delivery",
+    "direcao_vocal": "Narrador jovem-adulto, inteligente, carismático e curioso; tom conversacional, envolvente e didático; energia e curiosidade na abertura; suspense antes das revelações numéricas; pausas naturais curtas; surpresa, humor sutil e reflexão nos momentos apropriados; sem tom robótico, jornalístico ou excessivamente teatral",
+    "chave_api": "não gravada em arquivo, log ou saída",
+    "voz": "Charon"
+  },
+  "transcricao": {
+    "engine": "faster-whisper",
+    "modelo": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "idioma": "pt",
+    "word_timestamps": true,
+    "vad_filter": false,
+    "observacao": "todos os start/end dos words.json e dos SRT vêm da transcrição real; nenhum timestamp foi estimado ou inventado"
+  },
+  "roteiro": {
+    "arquivo": "roteiro.txt",
+    "politica": "texto original preservado integralmente; divergências da transcrição listadas abaixo",
+    "srt": "o texto dos cues segue o roteiro original; os tempos seguem os segmentos reais do faster-whisper (alinhamento 1:1 por frase)"
+  },
+  "arquivos": {
+    "narracao.wav": {
+      "file": "narracao.wav",
+      "bytes": 5914160,
+      "format_name": "wav",
+      "duration_sec": 123.05,
+      "codec": "pcm_s16le",
+      "codec_long_name": "PCM signed 16-bit little-endian",
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "channel_layout": null,
+      "bits_per_sample": 16,
+      "bits_per_raw_sample": null,
+      "decode_check": {
+        "ok": true,
+        "stderr": ""
+      },
+      "words": 274,
+      "last_word_end_sec": 122.92,
+      "tail_silence_after_speech_sec": 0.13
+    },
+    "narracao.words.json": {
+      "bytes": 53415
+    },
+    "narracao.srt": {
+      "bytes": 2747
+    },
+    "encerramento.wav": {
+      "file": "encerramento.wav",
+      "bytes": 188240,
+      "format_name": "wav",
+      "duration_sec": 3.76,
+      "codec": "pcm_s16le",
+      "codec_long_name": "PCM signed 16-bit little-endian",
+      "sample_rate_hz": 24000,
+      "channels": 1,
+      "channel_layout": null,
+      "bits_per_sample": 16,
+      "bits_per_raw_sample": null,
+      "decode_check": {
+        "ok": true,
+        "stderr": ""
+      },
+      "words": 12,
+      "last_word_end_sec": 3.66,
+      "tail_silence_after_speech_sec": 0.1
+    },
+    "encerramento.words.json": {
+      "bytes": 2790
+    },
+    "encerramento.srt": {
+      "bytes": 101
+    }
+  },
+  "divergencias_transcricao": [
+    {
+      "trecho": "banco UBS",
+      "transcricao": "Banco UBS",
+      "tipo": "variação de caixa",
+      "timecode": "00:00:10,500 --> 00:00:19,140"
+    },
+    {
+      "trecho": "dois mil e vinte e cinco",
+      "transcricao": "2025",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:10,500 --> 00:00:19,140"
+    },
+    {
+      "trecho": "cinquenta e seis",
+      "transcricao": "56",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:10,500 --> 00:00:19,140"
+    },
+    {
+      "trecho": "quinhentos e dezessete trilhões",
+      "transcricao": "517 trilhões",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:10,500 --> 00:00:19,140"
+    },
+    {
+      "trecho": "noventa e dois por cento",
+      "transcricao": "92%",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:19,820 --> 00:00:23,320"
+    },
+    {
+      "trecho": "os aproximadamente oito bilhões",
+      "transcricao": "usar aproximadamente 8 bilhões",
+      "tipo": "divergência lexical (provável erro de reconhecimento do Whisper)",
+      "timecode": "00:00:24,120 --> 00:00:30,120"
+    },
+    {
+      "trecho": "duzentos milhões",
+      "transcricao": "200 milhões",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:24,120 --> 00:00:30,120"
+    },
+    {
+      "trecho": "sessenta e três mil dólares",
+      "transcricao": "63 mil dólares",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:30,640 --> 00:00:36,960"
+    },
+    {
+      "trecho": "Inclusive os recém-nascidos!",
+      "transcricao": "inclusive os recém nascidos.",
+      "tipo": "ortografia/pontuação",
+      "timecode": "00:00:30,640 --> 00:00:36,960"
+    },
+    {
+      "trecho": "você tenha uma casa",
+      "transcricao": "você tem uma casa",
+      "tipo": "divergência lexical (provável erro de reconhecimento do Whisper)",
+      "timecode": "00:00:40,580 --> 00:00:46,480"
+    },
+    {
+      "trecho": "um milhão de reais",
+      "transcricao": "1 milhão de reais",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:40,580 --> 00:00:46,480"
+    },
+    {
+      "trecho": "apenas cem reais",
+      "transcricao": "apenas 100 reais",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:40,580 --> 00:00:46,480"
+    },
+    {
+      "trecho": "não tem um milhão disponível",
+      "transcricao": "não tem 1 milhão disponível",
+      "tipo": "normalização numérica do Whisper",
+      "timecode": "00:00:47,240 --> 00:00:51,940"
+    },
+    {
+      "trecho": "Algumas pessoas abririam empresas. Outras precisariam",
+      "transcricao": "Algumas pessoas abririam empresas, outras precisariam",
+      "tipo": "pontuação",
+      "timecode": "00:01:30,200 --> 00:01:35,820"
+    },
+    {
+      "trecho": "Mas distribuir o que já existe",
+      "transcricao": "Mas distribuiu que já existe",
+      "tipo": "divergência lexical (provável erro de reconhecimento do Whisper)",
+      "timecode": "00:01:54,660 --> 00:01:59,940"
+    },
+    {
+      "arquivo": "encerramento",
+      "trecho": "Miolonário!",
+      "transcricao": "miolonário.",
+      "tipo": "caixa/pontuação",
+      "timecode": "00:00:03,100 --> 00:00:03,660"
+    }
+  ],
+  "validacao": {
+    "ffprobe": "executado em ambos os WAV; campos em arquivos[].wav",
+    "decode_ffmpeg": "ffmpeg -v error -i <arquivo> -f null - em ambos; ver arquivos[].wav.decode_check",
+    "trechos_cortados": true,
+    "observacao_cauda": "a última palavra termina antes do fim do arquivo nos dois áudios; não há fala truncada",
+    "integridade": "decode ffmpeg integral sem erros nos dois WAV; arquivos PCM 16-bit mono 24 kHz íntegros"
+  }
+}

@@ -1,0 +1,2929 @@
+{
+  "text": "E se toda a riqueza do mundo fosse dividida igualmente entre todas as pessoas? Quanto você receberia? E será que a pobreza finalmente acabaria?\n\nSegundo um relatório do banco UBS, em dois mil e vinte e cinco, cinquenta e seis economias concentravam quinhentos e dezessete trilhões de dólares. Isso representa mais de noventa e dois por cento da riqueza mundial.\n\nDividindo só esse valor entre os aproximadamente oito bilhões e duzentos milhões de habitantes do planeta, cada pessoa receberia o equivalente a sessenta e três mil dólares. Inclusive os recém-nascidos!\n\nMas existe um pequeno problema.\n\nImagine que você tenha uma casa de um milhão de reais, mas apenas cem reais na sua conta bancária. Você possui um patrimônio milionário, mas não tem um milhão disponível para gastar.\n\nÉ exatamente isso que acontece com boa parte da riqueza mundial. Ela está em imóveis, empresas, investimentos e outros bens.\n\nPara transformar tudo isso em dinheiro, seria necessário encontrar compradores. Mas se todo mundo tentasse vender ao mesmo tempo, muitos desses bens poderiam perder valor.\n\nEntão, vamos imaginar que cada pessoa receba uma parte desses patrimônios. Milhões de famílias poderiam sair da pobreza, ter melhores condições de vida e finalmente conquistar oportunidades que antes pareciam impossíveis.\n\nMas, com o passar do tempo, as diferenças poderiam voltar a surgir. Algumas pessoas abririam empresas. Outras precisariam gastar com alimentação, saúde e moradia. Algumas teriam sucesso nos investimentos, enquanto outras enfrentariam prejuízos.\n\nMesmo começando com a mesma riqueza, elas continuariam vivendo em países com oportunidades, salários e custos de vida diferentes.\n\nDividir a riqueza poderia transformar bilhões de vidas. Mas distribuir o que já existe é diferente de garantir que todos tenham condições de prosperar.\n\nE você? O que faria com a sua parte?",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese, young adult narrator, intelligent, charismatic and curious, warm conversational and didactic tone, begin with energy and curiosity, build subtle suspense before the numerical revelations, natural short pauses, gentle surprise, subtle humor and reflective moments, clear natural diction, expressive but restrained, avoid robotic, journalistic or overly theatrical delivery",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "/workspaces/projetoCode/miolonario/videos/001-riqueza-mundial/audio/narracao.wav",
+  "duration": 123.05,
+  "duration_ms": 123050,
+  "language": "pt",
+  "words": [
+    {
+      "word": " E",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": " se",
+      "start": 0.08,
+      "end": 0.22
+    },
+    {
+      "word": " toda",
+      "start": 0.22,
+      "end": 0.66
+    },
+    {
+      "word": " a",
+      "start": 0.66,
+      "end": 0.88
+    },
+    {
+      "word": " riqueza",
+      "start": 0.88,
+      "end": 1.26
+    },
+    {
+      "word": " do",
+      "start": 1.26,
+      "end": 1.44
+    },
+    {
+      "word": " mundo",
+      "start": 1.44,
+      "end": 1.74
+    },
+    {
+      "word": " fosse",
+      "start": 1.74,
+      "end": 2.16
+    },
+    {
+      "word": " dividida",
+      "start": 2.16,
+      "end": 2.62
+    },
+    {
+      "word": " igualmente",
+      "start": 2.62,
+      "end": 3.3
+    },
+    {
+      "word": " entre",
+      "start": 3.3,
+      "end": 3.66
+    },
+    {
+      "word": " todas",
+      "start": 3.66,
+      "end": 4.04
+    },
+    {
+      "word": " as",
+      "start": 4.04,
+      "end": 4.28
+    },
+    {
+      "word": " pessoas?",
+      "start": 4.28,
+      "end": 4.66
+    },
+    {
+      "word": " Quanto",
+      "start": 5.44,
+      "end": 5.62
+    },
+    {
+      "word": " você",
+      "start": 5.62,
+      "end": 5.86
+    },
+    {
+      "word": " receberia?",
+      "start": 5.86,
+      "end": 6.48
+    },
+    {
+      "word": " E",
+      "start": 7.06,
+      "end": 7.16
+    },
+    {
+      "word": " será",
+      "start": 7.16,
+      "end": 7.5
+    },
+    {
+      "word": " que",
+      "start": 7.5,
+      "end": 7.68
+    },
+    {
+      "word": " a",
+      "start": 7.68,
+      "end": 7.76
+    },
+    {
+      "word": " pobreza",
+      "start": 7.76,
+      "end": 8.34
+    },
+    {
+      "word": " finalmente",
+      "start": 8.34,
+      "end": 8.96
+    },
+    {
+      "word": " acabaria?",
+      "start": 8.96,
+      "end": 9.46
+    },
+    {
+      "word": " Segundo",
+      "start": 10.5,
+      "end": 10.9
+    },
+    {
+      "word": " um",
+      "start": 10.9,
+      "end": 11.02
+    },
+    {
+      "word": " relatório",
+      "start": 11.02,
+      "end": 11.54
+    },
+    {
+      "word": " do",
+      "start": 11.54,
+      "end": 11.76
+    },
+    {
+      "word": " Banco",
+      "start": 11.76,
+      "end": 12.08
+    },
+    {
+      "word": " UBS,",
+      "start": 12.08,
+      "end": 12.54
+    },
+    {
+      "word": " em",
+      "start": 13.06,
+      "end": 13.16
+    },
+    {
+      "word": " 2025,",
+      "start": 13.16,
+      "end": 14.0
+    },
+    {
+      "word": " 56",
+      "start": 14.56,
+      "end": 15.02
+    },
+    {
+      "word": " economias",
+      "start": 15.02,
+      "end": 15.86
+    },
+    {
+      "word": " concentravam",
+      "start": 15.86,
+      "end": 16.64
+    },
+    {
+      "word": " 517",
+      "start": 16.64,
+      "end": 17.82
+    },
+    {
+      "word": " trilhões",
+      "start": 17.82,
+      "end": 18.58
+    },
+    {
+      "word": " de",
+      "start": 18.58,
+      "end": 18.82
+    },
+    {
+      "word": " dólares.",
+      "start": 18.82,
+      "end": 19.14
+    },
+    {
+      "word": " Isso",
+      "start": 19.82,
+      "end": 20.1
+    },
+    {
+      "word": " representa",
+      "start": 20.1,
+      "end": 20.54
+    },
+    {
+      "word": " mais",
+      "start": 20.54,
+      "end": 20.94
+    },
+    {
+      "word": " de",
+      "start": 20.94,
+      "end": 21.2
+    },
+    {
+      "word": " 92",
+      "start": 21.2,
+      "end": 21.78
+    },
+    {
+      "word": "%",
+      "start": 21.78,
+      "end": 22.28
+    },
+    {
+      "word": " da",
+      "start": 22.28,
+      "end": 22.54
+    },
+    {
+      "word": " riqueza",
+      "start": 22.54,
+      "end": 22.9
+    },
+    {
+      "word": " mundial.",
+      "start": 22.9,
+      "end": 23.32
+    },
+    {
+      "word": " Dividindo",
+      "start": 24.12,
+      "end": 24.62
+    },
+    {
+      "word": " só",
+      "start": 24.62,
+      "end": 24.9
+    },
+    {
+      "word": " esse",
+      "start": 24.9,
+      "end": 25.1
+    },
+    {
+      "word": " valor",
+      "start": 25.1,
+      "end": 25.4
+    },
+    {
+      "word": " entre",
+      "start": 25.4,
+      "end": 25.76
+    },
+    {
+      "word": " usar",
+      "start": 25.76,
+      "end": 25.98
+    },
+    {
+      "word": " aproximadamente",
+      "start": 25.98,
+      "end": 26.66
+    },
+    {
+      "word": " 8",
+      "start": 26.66,
+      "end": 27.36
+    },
+    {
+      "word": " bilhões",
+      "start": 27.36,
+      "end": 27.88
+    },
+    {
+      "word": " e",
+      "start": 27.88,
+      "end": 28.12
+    },
+    {
+      "word": " 200",
+      "start": 28.12,
+      "end": 28.48
+    },
+    {
+      "word": " milhões",
+      "start": 28.48,
+      "end": 28.86
+    },
+    {
+      "word": " de",
+      "start": 28.86,
+      "end": 29.08
+    },
+    {
+      "word": " habitantes",
+      "start": 29.08,
+      "end": 29.44
+    },
+    {
+      "word": " do",
+      "start": 29.44,
+      "end": 29.66
+    },
+    {
+      "word": " planeta,",
+      "start": 29.66,
+      "end": 30.12
+    },
+    {
+      "word": " cada",
+      "start": 30.64,
+      "end": 30.94
+    },
+    {
+      "word": " pessoa",
+      "start": 30.94,
+      "end": 31.4
+    },
+    {
+      "word": " receberia",
+      "start": 31.4,
+      "end": 32.1
+    },
+    {
+      "word": " o",
+      "start": 32.1,
+      "end": 32.18
+    },
+    {
+      "word": " equivalente",
+      "start": 32.18,
+      "end": 32.8
+    },
+    {
+      "word": " a",
+      "start": 32.8,
+      "end": 33.06
+    },
+    {
+      "word": " 63",
+      "start": 33.06,
+      "end": 33.78
+    },
+    {
+      "word": " mil",
+      "start": 33.78,
+      "end": 34.66
+    },
+    {
+      "word": " dólares,",
+      "start": 34.66,
+      "end": 35.12
+    },
+    {
+      "word": " inclusive",
+      "start": 35.64,
+      "end": 36.1
+    },
+    {
+      "word": " os",
+      "start": 36.1,
+      "end": 36.32
+    },
+    {
+      "word": " recém",
+      "start": 36.32,
+      "end": 36.56
+    },
+    {
+      "word": " nascidos.",
+      "start": 36.56,
+      "end": 36.96
+    },
+    {
+      "word": " Mas",
+      "start": 37.54,
+      "end": 37.9
+    },
+    {
+      "word": " existe",
+      "start": 37.9,
+      "end": 38.72
+    },
+    {
+      "word": " um",
+      "start": 38.72,
+      "end": 38.98
+    },
+    {
+      "word": " pequeno",
+      "start": 38.98,
+      "end": 39.5
+    },
+    {
+      "word": " problema.",
+      "start": 39.5,
+      "end": 39.92
+    },
+    {
+      "word": " Imagine",
+      "start": 40.58,
+      "end": 41.06
+    },
+    {
+      "word": " que",
+      "start": 41.06,
+      "end": 41.22
+    },
+    {
+      "word": " você",
+      "start": 41.22,
+      "end": 41.42
+    },
+    {
+      "word": " tem",
+      "start": 41.42,
+      "end": 41.62
+    },
+    {
+      "word": " uma",
+      "start": 41.62,
+      "end": 41.8
+    },
+    {
+      "word": " casa",
+      "start": 41.8,
+      "end": 42.16
+    },
+    {
+      "word": " de",
+      "start": 42.16,
+      "end": 42.5
+    },
+    {
+      "word": " 1",
+      "start": 42.5,
+      "end": 42.72
+    },
+    {
+      "word": " milhão",
+      "start": 42.72,
+      "end": 43.06
+    },
+    {
+      "word": " de",
+      "start": 43.06,
+      "end": 43.18
+    },
+    {
+      "word": " reais,",
+      "start": 43.18,
+      "end": 43.44
+    },
+    {
+      "word": " mas",
+      "start": 43.98,
+      "end": 44.18
+    },
+    {
+      "word": " apenas",
+      "start": 44.18,
+      "end": 44.56
+    },
+    {
+      "word": " 100",
+      "start": 44.56,
+      "end": 45.1
+    },
+    {
+      "word": " reais",
+      "start": 45.1,
+      "end": 45.4
+    },
+    {
+      "word": " na",
+      "start": 45.4,
+      "end": 45.6
+    },
+    {
+      "word": " sua",
+      "start": 45.6,
+      "end": 45.76
+    },
+    {
+      "word": " conta",
+      "start": 45.76,
+      "end": 46.0
+    },
+    {
+      "word": " bancária.",
+      "start": 46.0,
+      "end": 46.48
+    },
+    {
+      "word": " Você",
+      "start": 47.24,
+      "end": 47.5
+    },
+    {
+      "word": " possui",
+      "start": 47.5,
+      "end": 47.92
+    },
+    {
+      "word": " um",
+      "start": 47.92,
+      "end": 48.04
+    },
+    {
+      "word": " patrimônio",
+      "start": 48.04,
+      "end": 48.56
+    },
+    {
+      "word": " milionário,",
+      "start": 48.56,
+      "end": 49.28
+    },
+    {
+      "word": " mas",
+      "start": 49.62,
+      "end": 49.72
+    },
+    {
+      "word": " não",
+      "start": 49.72,
+      "end": 49.94
+    },
+    {
+      "word": " tem",
+      "start": 49.94,
+      "end": 50.16
+    },
+    {
+      "word": " 1",
+      "start": 50.16,
+      "end": 50.48
+    },
+    {
+      "word": " milhão",
+      "start": 50.48,
+      "end": 50.8
+    },
+    {
+      "word": " disponível",
+      "start": 50.8,
+      "end": 51.4
+    },
+    {
+      "word": " para",
+      "start": 51.4,
+      "end": 51.56
+    },
+    {
+      "word": " gastar.",
+      "start": 51.56,
+      "end": 51.94
+    },
+    {
+      "word": " É",
+      "start": 52.45,
+      "end": 52.82
+    },
+    {
+      "word": " exatamente",
+      "start": 52.82,
+      "end": 53.34
+    },
+    {
+      "word": " isso",
+      "start": 53.34,
+      "end": 53.78
+    },
+    {
+      "word": " que",
+      "start": 53.78,
+      "end": 53.88
+    },
+    {
+      "word": " acontece",
+      "start": 53.88,
+      "end": 54.24
+    },
+    {
+      "word": " com",
+      "start": 54.24,
+      "end": 54.6
+    },
+    {
+      "word": " boa",
+      "start": 54.6,
+      "end": 54.88
+    },
+    {
+      "word": " parte",
+      "start": 54.88,
+      "end": 55.18
+    },
+    {
+      "word": " da",
+      "start": 55.18,
+      "end": 55.34
+    },
+    {
+      "word": " riqueza",
+      "start": 55.34,
+      "end": 55.64
+    },
+    {
+      "word": " mundial.",
+      "start": 55.64,
+      "end": 56.1
+    },
+    {
+      "word": " Ela",
+      "start": 56.66,
+      "end": 56.84
+    },
+    {
+      "word": " está",
+      "start": 56.84,
+      "end": 57.0
+    },
+    {
+      "word": " em",
+      "start": 57.0,
+      "end": 57.18
+    },
+    {
+      "word": " imóveis,",
+      "start": 57.18,
+      "end": 57.68
+    },
+    {
+      "word": " empresas,",
+      "start": 58.06,
+      "end": 58.54
+    },
+    {
+      "word": " investimentos",
+      "start": 59.04,
+      "end": 59.62
+    },
+    {
+      "word": " e",
+      "start": 59.62,
+      "end": 59.8
+    },
+    {
+      "word": " outros",
+      "start": 59.8,
+      "end": 60.06
+    },
+    {
+      "word": " bens.",
+      "start": 60.06,
+      "end": 60.38
+    },
+    {
+      "word": " Para",
+      "start": 61.02,
+      "end": 61.22
+    },
+    {
+      "word": " transformar",
+      "start": 61.22,
+      "end": 61.74
+    },
+    {
+      "word": " tudo",
+      "start": 61.74,
+      "end": 61.98
+    },
+    {
+      "word": " isso",
+      "start": 61.98,
+      "end": 62.36
+    },
+    {
+      "word": " em",
+      "start": 62.36,
+      "end": 62.44
+    },
+    {
+      "word": " dinheiro,",
+      "start": 62.44,
+      "end": 62.88
+    },
+    {
+      "word": " seria",
+      "start": 63.28,
+      "end": 63.44
+    },
+    {
+      "word": " necessário",
+      "start": 63.44,
+      "end": 63.96
+    },
+    {
+      "word": " encontrar",
+      "start": 63.96,
+      "end": 64.36
+    },
+    {
+      "word": " compradores.",
+      "start": 64.36,
+      "end": 65.08
+    },
+    {
+      "word": " Mas",
+      "start": 65.58,
+      "end": 65.8
+    },
+    {
+      "word": " se",
+      "start": 65.8,
+      "end": 65.94
+    },
+    {
+      "word": " todo",
+      "start": 65.94,
+      "end": 66.2
+    },
+    {
+      "word": " mundo",
+      "start": 66.2,
+      "end": 66.46
+    },
+    {
+      "word": " tentasse",
+      "start": 66.46,
+      "end": 66.94
+    },
+    {
+      "word": " vender",
+      "start": 66.94,
+      "end": 67.14
+    },
+    {
+      "word": " ao",
+      "start": 67.14,
+      "end": 67.32
+    },
+    {
+      "word": " mesmo",
+      "start": 67.32,
+      "end": 67.5
+    },
+    {
+      "word": " tempo,",
+      "start": 67.5,
+      "end": 68.04
+    },
+    {
+      "word": " muitos",
+      "start": 68.54,
+      "end": 68.78
+    },
+    {
+      "word": " desses",
+      "start": 68.78,
+      "end": 69.1
+    },
+    {
+      "word": " bens",
+      "start": 69.1,
+      "end": 69.42
+    },
+    {
+      "word": " poderiam",
+      "start": 69.42,
+      "end": 69.9
+    },
+    {
+      "word": " perder",
+      "start": 69.9,
+      "end": 70.18
+    },
+    {
+      "word": " valor.",
+      "start": 70.18,
+      "end": 70.52
+    },
+    {
+      "word": " Então,",
+      "start": 71.36,
+      "end": 71.76
+    },
+    {
+      "word": " vamos",
+      "start": 72.14,
+      "end": 72.38
+    },
+    {
+      "word": " imaginar",
+      "start": 72.38,
+      "end": 72.78
+    },
+    {
+      "word": " que",
+      "start": 72.78,
+      "end": 73.02
+    },
+    {
+      "word": " cada",
+      "start": 73.02,
+      "end": 73.36
+    },
+    {
+      "word": " pessoa",
+      "start": 73.36,
+      "end": 73.78
+    },
+    {
+      "word": " receba",
+      "start": 73.78,
+      "end": 74.36
+    },
+    {
+      "word": " uma",
+      "start": 74.36,
+      "end": 74.52
+    },
+    {
+      "word": " parte",
+      "start": 74.52,
+      "end": 74.94
+    },
+    {
+      "word": " desses",
+      "start": 74.94,
+      "end": 75.34
+    },
+    {
+      "word": " patrimônios.",
+      "start": 75.34,
+      "end": 76.08
+    },
+    {
+      "word": " Milhões",
+      "start": 76.72,
+      "end": 77.24
+    },
+    {
+      "word": " de",
+      "start": 77.24,
+      "end": 77.44
+    },
+    {
+      "word": " famílias",
+      "start": 77.44,
+      "end": 77.9
+    },
+    {
+      "word": " poderiam",
+      "start": 77.9,
+      "end": 78.34
+    },
+    {
+      "word": " sair",
+      "start": 78.34,
+      "end": 78.56
+    },
+    {
+      "word": " da",
+      "start": 78.56,
+      "end": 78.7
+    },
+    {
+      "word": " pobreza,",
+      "start": 78.7,
+      "end": 79.22
+    },
+    {
+      "word": " ter",
+      "start": 79.54,
+      "end": 79.64
+    },
+    {
+      "word": " melhores",
+      "start": 79.64,
+      "end": 79.92
+    },
+    {
+      "word": " condições",
+      "start": 79.92,
+      "end": 80.42
+    },
+    {
+      "word": " de",
+      "start": 80.42,
+      "end": 80.68
+    },
+    {
+      "word": " vida",
+      "start": 80.68,
+      "end": 80.96
+    },
+    {
+      "word": " e",
+      "start": 80.96,
+      "end": 81.36
+    },
+    {
+      "word": " finalmente",
+      "start": 81.36,
+      "end": 81.96
+    },
+    {
+      "word": " conquistar",
+      "start": 81.96,
+      "end": 82.42
+    },
+    {
+      "word": " oportunidades",
+      "start": 82.42,
+      "end": 83.08
+    },
+    {
+      "word": " que",
+      "start": 83.08,
+      "end": 83.4
+    },
+    {
+      "word": " antes",
+      "start": 83.4,
+      "end": 83.56
+    },
+    {
+      "word": " pareciam",
+      "start": 83.56,
+      "end": 84.08
+    },
+    {
+      "word": " impossíveis.",
+      "start": 84.08,
+      "end": 85.0
+    },
+    {
+      "word": " Mas,",
+      "start": 85.78,
+      "end": 86.08
+    },
+    {
+      "word": " com",
+      "start": 86.34,
+      "end": 86.42
+    },
+    {
+      "word": " o",
+      "start": 86.42,
+      "end": 86.54
+    },
+    {
+      "word": " passar",
+      "start": 86.54,
+      "end": 86.7
+    },
+    {
+      "word": " do",
+      "start": 86.7,
+      "end": 86.9
+    },
+    {
+      "word": " tempo,",
+      "start": 86.9,
+      "end": 87.24
+    },
+    {
+      "word": " as",
+      "start": 87.68,
+      "end": 87.74
+    },
+    {
+      "word": " diferenças",
+      "start": 87.74,
+      "end": 88.22
+    },
+    {
+      "word": " poderiam",
+      "start": 88.22,
+      "end": 88.72
+    },
+    {
+      "word": " voltar",
+      "start": 88.72,
+      "end": 88.98
+    },
+    {
+      "word": " a",
+      "start": 88.98,
+      "end": 89.12
+    },
+    {
+      "word": " surgir.",
+      "start": 89.12,
+      "end": 89.44
+    },
+    {
+      "word": " Algumas",
+      "start": 90.2,
+      "end": 90.56
+    },
+    {
+      "word": " pessoas",
+      "start": 90.56,
+      "end": 90.88
+    },
+    {
+      "word": " abririam",
+      "start": 90.88,
+      "end": 91.48
+    },
+    {
+      "word": " empresas,",
+      "start": 91.48,
+      "end": 91.88
+    },
+    {
+      "word": " outras",
+      "start": 92.46,
+      "end": 92.76
+    },
+    {
+      "word": " precisariam",
+      "start": 92.76,
+      "end": 93.48
+    },
+    {
+      "word": " gastar",
+      "start": 93.48,
+      "end": 93.82
+    },
+    {
+      "word": " com",
+      "start": 93.82,
+      "end": 94.02
+    },
+    {
+      "word": " alimentação,",
+      "start": 94.02,
+      "end": 94.66
+    },
+    {
+      "word": " saúde",
+      "start": 94.98,
+      "end": 95.16
+    },
+    {
+      "word": " e",
+      "start": 95.16,
+      "end": 95.46
+    },
+    {
+      "word": " moradia.",
+      "start": 95.46,
+      "end": 95.82
+    },
+    {
+      "word": " Algumas",
+      "start": 96.52,
+      "end": 96.96
+    },
+    {
+      "word": " teriam",
+      "start": 96.96,
+      "end": 97.22
+    },
+    {
+      "word": " sucesso",
+      "start": 97.22,
+      "end": 97.72
+    },
+    {
+      "word": " nos",
+      "start": 97.72,
+      "end": 97.96
+    },
+    {
+      "word": " investimentos,",
+      "start": 97.96,
+      "end": 98.54
+    },
+    {
+      "word": " enquanto",
+      "start": 98.96,
+      "end": 99.18
+    },
+    {
+      "word": " outras",
+      "start": 99.18,
+      "end": 99.72
+    },
+    {
+      "word": " enfrentariam",
+      "start": 99.72,
+      "end": 100.52
+    },
+    {
+      "word": " prejuízos.",
+      "start": 100.52,
+      "end": 101.1
+    },
+    {
+      "word": " Mesmo",
+      "start": 101.9,
+      "end": 102.36
+    },
+    {
+      "word": " começando",
+      "start": 102.36,
+      "end": 102.96
+    },
+    {
+      "word": " com",
+      "start": 102.96,
+      "end": 103.14
+    },
+    {
+      "word": " a",
+      "start": 103.14,
+      "end": 103.22
+    },
+    {
+      "word": " mesma",
+      "start": 103.22,
+      "end": 103.52
+    },
+    {
+      "word": " riqueza,",
+      "start": 103.52,
+      "end": 104.04
+    },
+    {
+      "word": " elas",
+      "start": 104.5,
+      "end": 104.62
+    },
+    {
+      "word": " continuariam",
+      "start": 104.62,
+      "end": 105.3
+    },
+    {
+      "word": " vivendo",
+      "start": 105.3,
+      "end": 105.66
+    },
+    {
+      "word": " em",
+      "start": 105.66,
+      "end": 105.78
+    },
+    {
+      "word": " países",
+      "start": 105.78,
+      "end": 106.08
+    },
+    {
+      "word": " com",
+      "start": 106.08,
+      "end": 106.38
+    },
+    {
+      "word": " oportunidades,",
+      "start": 106.38,
+      "end": 107.08
+    },
+    {
+      "word": " salários",
+      "start": 107.7,
+      "end": 108.04
+    },
+    {
+      "word": " e",
+      "start": 108.04,
+      "end": 108.32
+    },
+    {
+      "word": " custos",
+      "start": 108.32,
+      "end": 108.86
+    },
+    {
+      "word": " de",
+      "start": 108.86,
+      "end": 108.98
+    },
+    {
+      "word": " vida",
+      "start": 108.98,
+      "end": 109.2
+    },
+    {
+      "word": " diferentes.",
+      "start": 109.2,
+      "end": 109.7
+    },
+    {
+      "word": " Dividir",
+      "start": 110.64,
+      "end": 111.08
+    },
+    {
+      "word": " a",
+      "start": 111.08,
+      "end": 111.18
+    },
+    {
+      "word": " riqueza",
+      "start": 111.18,
+      "end": 111.66
+    },
+    {
+      "word": " poderia",
+      "start": 111.66,
+      "end": 112.14
+    },
+    {
+      "word": " transformar",
+      "start": 112.14,
+      "end": 112.88
+    },
+    {
+      "word": " bilhões",
+      "start": 112.88,
+      "end": 113.26
+    },
+    {
+      "word": " de",
+      "start": 113.26,
+      "end": 113.54
+    },
+    {
+      "word": " vidas.",
+      "start": 113.54,
+      "end": 113.94
+    },
+    {
+      "word": " Mas",
+      "start": 114.66,
+      "end": 114.94
+    },
+    {
+      "word": " distribuiu",
+      "start": 114.94,
+      "end": 115.68
+    },
+    {
+      "word": " que",
+      "start": 115.68,
+      "end": 115.84
+    },
+    {
+      "word": " já",
+      "start": 115.84,
+      "end": 116.04
+    },
+    {
+      "word": " existe",
+      "start": 116.04,
+      "end": 116.4
+    },
+    {
+      "word": " é",
+      "start": 116.4,
+      "end": 116.66
+    },
+    {
+      "word": " diferente",
+      "start": 116.66,
+      "end": 117.02
+    },
+    {
+      "word": " de",
+      "start": 117.02,
+      "end": 117.3
+    },
+    {
+      "word": " garantir",
+      "start": 117.3,
+      "end": 117.76
+    },
+    {
+      "word": " que",
+      "start": 117.76,
+      "end": 117.9
+    },
+    {
+      "word": " todos",
+      "start": 117.9,
+      "end": 118.28
+    },
+    {
+      "word": " tenham",
+      "start": 118.28,
+      "end": 118.64
+    },
+    {
+      "word": " condições",
+      "start": 118.64,
+      "end": 119.12
+    },
+    {
+      "word": " de",
+      "start": 119.12,
+      "end": 119.4
+    },
+    {
+      "word": " prosperar.",
+      "start": 119.4,
+      "end": 119.94
+    },
+    {
+      "word": " E",
+      "start": 120.7,
+      "end": 120.88
+    },
+    {
+      "word": " você?",
+      "start": 120.88,
+      "end": 121.14
+    },
+    {
+      "word": " O",
+      "start": 121.6,
+      "end": 121.72
+    },
+    {
+      "word": " que",
+      "start": 121.72,
+      "end": 121.84
+    },
+    {
+      "word": " faria",
+      "start": 121.84,
+      "end": 122.16
+    },
+    {
+      "word": " com",
+      "start": 122.16,
+      "end": 122.34
+    },
+    {
+      "word": " a",
+      "start": 122.34,
+      "end": 122.44
+    },
+    {
+      "word": " sua",
+      "start": 122.44,
+      "end": 122.6
+    },
+    {
+      "word": " parte?",
+      "start": 122.6,
+      "end": 122.92
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.66,
+      "text": " E se toda a riqueza do mundo fosse dividida igualmente entre todas as pessoas?",
+      "words": [
+        {
+          "word": " E",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": " se",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "word": " toda",
+          "start": 0.22,
+          "end": 0.66
+        },
+        {
+          "word": " a",
+          "start": 0.66,
+          "end": 0.88
+        },
+        {
+          "word": " riqueza",
+          "start": 0.88,
+          "end": 1.26
+        },
+        {
+          "word": " do",
+          "start": 1.26,
+          "end": 1.44
+        },
+        {
+          "word": " mundo",
+          "start": 1.44,
+          "end": 1.74
+        },
+        {
+          "word": " fosse",
+          "start": 1.74,
+          "end": 2.16
+        },
+        {
+          "word": " dividida",
+          "start": 2.16,
+          "end": 2.62
+        },
+        {
+          "word": " igualmente",
+          "start": 2.62,
+          "end": 3.3
+        },
+        {
+          "word": " entre",
+          "start": 3.3,
+          "end": 3.66
+        },
+        {
+          "word": " todas",
+          "start": 3.66,
+          "end": 4.04
+        },
+        {
+          "word": " as",
+          "start": 4.04,
+          "end": 4.28
+        },
+        {
+          "word": " pessoas?",
+          "start": 4.28,
+          "end": 4.66
+        }
+      ]
+    },
+    {
+      "start": 5.44,
+      "end": 6.48,
+      "text": " Quanto você receberia?",
+      "words": [
+        {
+          "word": " Quanto",
+          "start": 5.44,
+          "end": 5.62
+        },
+        {
+          "word": " você",
+          "start": 5.62,
+          "end": 5.86
+        },
+        {
+          "word": " receberia?",
+          "start": 5.86,
+          "end": 6.48
+        }
+      ]
+    },
+    {
+      "start": 7.06,
+      "end": 9.46,
+      "text": " E será que a pobreza finalmente acabaria?",
+      "words": [
+        {
+          "word": " E",
+          "start": 7.06,
+          "end": 7.16
+        },
+        {
+          "word": " será",
+          "start": 7.16,
+          "end": 7.5
+        },
+        {
+          "word": " que",
+          "start": 7.5,
+          "end": 7.68
+        },
+        {
+          "word": " a",
+          "start": 7.68,
+          "end": 7.76
+        },
+        {
+          "word": " pobreza",
+          "start": 7.76,
+          "end": 8.34
+        },
+        {
+          "word": " finalmente",
+          "start": 8.34,
+          "end": 8.96
+        },
+        {
+          "word": " acabaria?",
+          "start": 8.96,
+          "end": 9.46
+        }
+      ]
+    },
+    {
+      "start": 10.5,
+      "end": 19.14,
+      "text": " Segundo um relatório do Banco UBS, em 2025, 56 economias concentravam 517 trilhões de dólares.",
+      "words": [
+        {
+          "word": " Segundo",
+          "start": 10.5,
+          "end": 10.9
+        },
+        {
+          "word": " um",
+          "start": 10.9,
+          "end": 11.02
+        },
+        {
+          "word": " relatório",
+          "start": 11.02,
+          "end": 11.54
+        },
+        {
+          "word": " do",
+          "start": 11.54,
+          "end": 11.76
+        },
+        {
+          "word": " Banco",
+          "start": 11.76,
+          "end": 12.08
+        },
+        {
+          "word": " UBS,",
+          "start": 12.08,
+          "end": 12.54
+        },
+        {
+          "word": " em",
+          "start": 13.06,
+          "end": 13.16
+        },
+        {
+          "word": " 2025,",
+          "start": 13.16,
+          "end": 14.0
+        },
+        {
+          "word": " 56",
+          "start": 14.56,
+          "end": 15.02
+        },
+        {
+          "word": " economias",
+          "start": 15.02,
+          "end": 15.86
+        },
+        {
+          "word": " concentravam",
+          "start": 15.86,
+          "end": 16.64
+        },
+        {
+          "word": " 517",
+          "start": 16.64,
+          "end": 17.82
+        },
+        {
+          "word": " trilhões",
+          "start": 17.82,
+          "end": 18.58
+        },
+        {
+          "word": " de",
+          "start": 18.58,
+          "end": 18.82
+        },
+        {
+          "word": " dólares.",
+          "start": 18.82,
+          "end": 19.14
+        }
+      ]
+    },
+    {
+      "start": 19.82,
+      "end": 23.32,
+      "text": " Isso representa mais de 92% da riqueza mundial.",
+      "words": [
+        {
+          "word": " Isso",
+          "start": 19.82,
+          "end": 20.1
+        },
+        {
+          "word": " representa",
+          "start": 20.1,
+          "end": 20.54
+        },
+        {
+          "word": " mais",
+          "start": 20.54,
+          "end": 20.94
+        },
+        {
+          "word": " de",
+          "start": 20.94,
+          "end": 21.2
+        },
+        {
+          "word": " 92",
+          "start": 21.2,
+          "end": 21.78
+        },
+        {
+          "word": "%",
+          "start": 21.78,
+          "end": 22.28
+        },
+        {
+          "word": " da",
+          "start": 22.28,
+          "end": 22.54
+        },
+        {
+          "word": " riqueza",
+          "start": 22.54,
+          "end": 22.9
+        },
+        {
+          "word": " mundial.",
+          "start": 22.9,
+          "end": 23.32
+        }
+      ]
+    },
+    {
+      "start": 24.12,
+      "end": 30.12,
+      "text": " Dividindo só esse valor entre usar aproximadamente 8 bilhões e 200 milhões de habitantes do planeta,",
+      "words": [
+        {
+          "word": " Dividindo",
+          "start": 24.12,
+          "end": 24.62
+        },
+        {
+          "word": " só",
+          "start": 24.62,
+          "end": 24.9
+        },
+        {
+          "word": " esse",
+          "start": 24.9,
+          "end": 25.1
+        },
+        {
+          "word": " valor",
+          "start": 25.1,
+          "end": 25.4
+        },
+        {
+          "word": " entre",
+          "start": 25.4,
+          "end": 25.76
+        },
+        {
+          "word": " usar",
+          "start": 25.76,
+          "end": 25.98
+        },
+        {
+          "word": " aproximadamente",
+          "start": 25.98,
+          "end": 26.66
+        },
+        {
+          "word": " 8",
+          "start": 26.66,
+          "end": 27.36
+        },
+        {
+          "word": " bilhões",
+          "start": 27.36,
+          "end": 27.88
+        },
+        {
+          "word": " e",
+          "start": 27.88,
+          "end": 28.12
+        },
+        {
+          "word": " 200",
+          "start": 28.12,
+          "end": 28.48
+        },
+        {
+          "word": " milhões",
+          "start": 28.48,
+          "end": 28.86
+        },
+        {
+          "word": " de",
+          "start": 28.86,
+          "end": 29.08
+        },
+        {
+          "word": " habitantes",
+          "start": 29.08,
+          "end": 29.44
+        },
+        {
+          "word": " do",
+          "start": 29.44,
+          "end": 29.66
+        },
+        {
+          "word": " planeta,",
+          "start": 29.66,
+          "end": 30.12
+        }
+      ]
+    },
+    {
+      "start": 30.64,
+      "end": 36.96,
+      "text": " cada pessoa receberia o equivalente a 63 mil dólares, inclusive os recém nascidos.",
+      "words": [
+        {
+          "word": " cada",
+          "start": 30.64,
+          "end": 30.94
+        },
+        {
+          "word": " pessoa",
+          "start": 30.94,
+          "end": 31.4
+        },
+        {
+          "word": " receberia",
+          "start": 31.4,
+          "end": 32.1
+        },
+        {
+          "word": " o",
+          "start": 32.1,
+          "end": 32.18
+        },
+        {
+          "word": " equivalente",
+          "start": 32.18,
+          "end": 32.8
+        },
+        {
+          "word": " a",
+          "start": 32.8,
+          "end": 33.06
+        },
+        {
+          "word": " 63",
+          "start": 33.06,
+          "end": 33.78
+        },
+        {
+          "word": " mil",
+          "start": 33.78,
+          "end": 34.66
+        },
+        {
+          "word": " dólares,",
+          "start": 34.66,
+          "end": 35.12
+        },
+        {
+          "word": " inclusive",
+          "start": 35.64,
+          "end": 36.1
+        },
+        {
+          "word": " os",
+          "start": 36.1,
+          "end": 36.32
+        },
+        {
+          "word": " recém",
+          "start": 36.32,
+          "end": 36.56
+        },
+        {
+          "word": " nascidos.",
+          "start": 36.56,
+          "end": 36.96
+        }
+      ]
+    },
+    {
+      "start": 37.54,
+      "end": 39.92,
+      "text": " Mas existe um pequeno problema.",
+      "words": [
+        {
+          "word": " Mas",
+          "start": 37.54,
+          "end": 37.9
+        },
+        {
+          "word": " existe",
+          "start": 37.9,
+          "end": 38.72
+        },
+        {
+          "word": " um",
+          "start": 38.72,
+          "end": 38.98
+        },
+        {
+          "word": " pequeno",
+          "start": 38.98,
+          "end": 39.5
+        },
+        {
+          "word": " problema.",
+          "start": 39.5,
+          "end": 39.92
+        }
+      ]
+    },
+    {
+      "start": 40.58,
+      "end": 46.48,
+      "text": " Imagine que você tem uma casa de 1 milhão de reais, mas apenas 100 reais na sua conta bancária.",
+      "words": [
+        {
+          "word": " Imagine",
+          "start": 40.58,
+          "end": 41.06
+        },
+        {
+          "word": " que",
+          "start": 41.06,
+          "end": 41.22
+        },
+        {
+          "word": " você",
+          "start": 41.22,
+          "end": 41.42
+        },
+        {
+          "word": " tem",
+          "start": 41.42,
+          "end": 41.62
+        },
+        {
+          "word": " uma",
+          "start": 41.62,
+          "end": 41.8
+        },
+        {
+          "word": " casa",
+          "start": 41.8,
+          "end": 42.16
+        },
+        {
+          "word": " de",
+          "start": 42.16,
+          "end": 42.5
+        },
+        {
+          "word": " 1",
+          "start": 42.5,
+          "end": 42.72
+        },
+        {
+          "word": " milhão",
+          "start": 42.72,
+          "end": 43.06
+        },
+        {
+          "word": " de",
+          "start": 43.06,
+          "end": 43.18
+        },
+        {
+          "word": " reais,",
+          "start": 43.18,
+          "end": 43.44
+        },
+        {
+          "word": " mas",
+          "start": 43.98,
+          "end": 44.18
+        },
+        {
+          "word": " apenas",
+          "start": 44.18,
+          "end": 44.56
+        },
+        {
+          "word": " 100",
+          "start": 44.56,
+          "end": 45.1
+        },
+        {
+          "word": " reais",
+          "start": 45.1,
+          "end": 45.4
+        },
+        {
+          "word": " na",
+          "start": 45.4,
+          "end": 45.6
+        },
+        {
+          "word": " sua",
+          "start": 45.6,
+          "end": 45.76
+        },
+        {
+          "word": " conta",
+          "start": 45.76,
+          "end": 46.0
+        },
+        {
+          "word": " bancária.",
+          "start": 46.0,
+          "end": 46.48
+        }
+      ]
+    },
+    {
+      "start": 47.24,
+      "end": 51.94,
+      "text": " Você possui um patrimônio milionário, mas não tem 1 milhão disponível para gastar.",
+      "words": [
+        {
+          "word": " Você",
+          "start": 47.24,
+          "end": 47.5
+        },
+        {
+          "word": " possui",
+          "start": 47.5,
+          "end": 47.92
+        },
+        {
+          "word": " um",
+          "start": 47.92,
+          "end": 48.04
+        },
+        {
+          "word": " patrimônio",
+          "start": 48.04,
+          "end": 48.56
+        },
+        {
+          "word": " milionário,",
+          "start": 48.56,
+          "end": 49.28
+        },
+        {
+          "word": " mas",
+          "start": 49.62,
+          "end": 49.72
+        },
+        {
+          "word": " não",
+          "start": 49.72,
+          "end": 49.94
+        },
+        {
+          "word": " tem",
+          "start": 49.94,
+          "end": 50.16
+        },
+        {
+          "word": " 1",
+          "start": 50.16,
+          "end": 50.48
+        },
+        {
+          "word": " milhão",
+          "start": 50.48,
+          "end": 50.8
+        },
+        {
+          "word": " disponível",
+          "start": 50.8,
+          "end": 51.4
+        },
+        {
+          "word": " para",
+          "start": 51.4,
+          "end": 51.56
+        },
+        {
+          "word": " gastar.",
+          "start": 51.56,
+          "end": 51.94
+        }
+      ]
+    },
+    {
+      "start": 52.58,
+      "end": 56.1,
+      "text": " É exatamente isso que acontece com boa parte da riqueza mundial.",
+      "words": [
+        {
+          "word": " É",
+          "start": 52.45,
+          "end": 52.82
+        },
+        {
+          "word": " exatamente",
+          "start": 52.82,
+          "end": 53.34
+        },
+        {
+          "word": " isso",
+          "start": 53.34,
+          "end": 53.78
+        },
+        {
+          "word": " que",
+          "start": 53.78,
+          "end": 53.88
+        },
+        {
+          "word": " acontece",
+          "start": 53.88,
+          "end": 54.24
+        },
+        {
+          "word": " com",
+          "start": 54.24,
+          "end": 54.6
+        },
+        {
+          "word": " boa",
+          "start": 54.6,
+          "end": 54.88
+        },
+        {
+          "word": " parte",
+          "start": 54.88,
+          "end": 55.18
+        },
+        {
+          "word": " da",
+          "start": 55.18,
+          "end": 55.34
+        },
+        {
+          "word": " riqueza",
+          "start": 55.34,
+          "end": 55.64
+        },
+        {
+          "word": " mundial.",
+          "start": 55.64,
+          "end": 56.1
+        }
+      ]
+    },
+    {
+      "start": 56.66,
+      "end": 60.38,
+      "text": " Ela está em imóveis, empresas, investimentos e outros bens.",
+      "words": [
+        {
+          "word": " Ela",
+          "start": 56.66,
+          "end": 56.84
+        },
+        {
+          "word": " está",
+          "start": 56.84,
+          "end": 57.0
+        },
+        {
+          "word": " em",
+          "start": 57.0,
+          "end": 57.18
+        },
+        {
+          "word": " imóveis,",
+          "start": 57.18,
+          "end": 57.68
+        },
+        {
+          "word": " empresas,",
+          "start": 58.06,
+          "end": 58.54
+        },
+        {
+          "word": " investimentos",
+          "start": 59.04,
+          "end": 59.62
+        },
+        {
+          "word": " e",
+          "start": 59.62,
+          "end": 59.8
+        },
+        {
+          "word": " outros",
+          "start": 59.8,
+          "end": 60.06
+        },
+        {
+          "word": " bens.",
+          "start": 60.06,
+          "end": 60.38
+        }
+      ]
+    },
+    {
+      "start": 61.02,
+      "end": 65.08,
+      "text": " Para transformar tudo isso em dinheiro, seria necessário encontrar compradores.",
+      "words": [
+        {
+          "word": " Para",
+          "start": 61.02,
+          "end": 61.22
+        },
+        {
+          "word": " transformar",
+          "start": 61.22,
+          "end": 61.74
+        },
+        {
+          "word": " tudo",
+          "start": 61.74,
+          "end": 61.98
+        },
+        {
+          "word": " isso",
+          "start": 61.98,
+          "end": 62.36
+        },
+        {
+          "word": " em",
+          "start": 62.36,
+          "end": 62.44
+        },
+        {
+          "word": " dinheiro,",
+          "start": 62.44,
+          "end": 62.88
+        },
+        {
+          "word": " seria",
+          "start": 63.28,
+          "end": 63.44
+        },
+        {
+          "word": " necessário",
+          "start": 63.44,
+          "end": 63.96
+        },
+        {
+          "word": " encontrar",
+          "start": 63.96,
+          "end": 64.36
+        },
+        {
+          "word": " compradores.",
+          "start": 64.36,
+          "end": 65.08
+        }
+      ]
+    },
+    {
+      "start": 65.58,
+      "end": 70.52,
+      "text": " Mas se todo mundo tentasse vender ao mesmo tempo, muitos desses bens poderiam perder valor.",
+      "words": [
+        {
+          "word": " Mas",
+          "start": 65.58,
+          "end": 65.8
+        },
+        {
+          "word": " se",
+          "start": 65.8,
+          "end": 65.94
+        },
+        {
+          "word": " todo",
+          "start": 65.94,
+          "end": 66.2
+        },
+        {
+          "word": " mundo",
+          "start": 66.2,
+          "end": 66.46
+        },
+        {
+          "word": " tentasse",
+          "start": 66.46,
+          "end": 66.94
+        },
+        {
+          "word": " vender",
+          "start": 66.94,
+          "end": 67.14
+        },
+        {
+          "word": " ao",
+          "start": 67.14,
+          "end": 67.32
+        },
+        {
+          "word": " mesmo",
+          "start": 67.32,
+          "end": 67.5
+        },
+        {
+          "word": " tempo,",
+          "start": 67.5,
+          "end": 68.04
+        },
+        {
+          "word": " muitos",
+          "start": 68.54,
+          "end": 68.78
+        },
+        {
+          "word": " desses",
+          "start": 68.78,
+          "end": 69.1
+        },
+        {
+          "word": " bens",
+          "start": 69.1,
+          "end": 69.42
+        },
+        {
+          "word": " poderiam",
+          "start": 69.42,
+          "end": 69.9
+        },
+        {
+          "word": " perder",
+          "start": 69.9,
+          "end": 70.18
+        },
+        {
+          "word": " valor.",
+          "start": 70.18,
+          "end": 70.52
+        }
+      ]
+    },
+    {
+      "start": 71.36,
+      "end": 76.08,
+      "text": " Então, vamos imaginar que cada pessoa receba uma parte desses patrimônios.",
+      "words": [
+        {
+          "word": " Então,",
+          "start": 71.36,
+          "end": 71.76
+        },
+        {
+          "word": " vamos",
+          "start": 72.14,
+          "end": 72.38
+        },
+        {
+          "word": " imaginar",
+          "start": 72.38,
+          "end": 72.78
+        },
+        {
+          "word": " que",
+          "start": 72.78,
+          "end": 73.02
+        },
+        {
+          "word": " cada",
+          "start": 73.02,
+          "end": 73.36
+        },
+        {
+          "word": " pessoa",
+          "start": 73.36,
+          "end": 73.78
+        },
+        {
+          "word": " receba",
+          "start": 73.78,
+          "end": 74.36
+        },
+        {
+          "word": " uma",
+          "start": 74.36,
+          "end": 74.52
+        },
+        {
+          "word": " parte",
+          "start": 74.52,
+          "end": 74.94
+        },
+        {
+          "word": " desses",
+          "start": 74.94,
+          "end": 75.34
+        },
+        {
+          "word": " patrimônios.",
+          "start": 75.34,
+          "end": 76.08
+        }
+      ]
+    },
+    {
+      "start": 76.72,
+      "end": 80.96,
+      "text": " Milhões de famílias poderiam sair da pobreza, ter melhores condições de vida",
+      "words": [
+        {
+          "word": " Milhões",
+          "start": 76.72,
+          "end": 77.24
+        },
+        {
+          "word": " de",
+          "start": 77.24,
+          "end": 77.44
+        },
+        {
+          "word": " famílias",
+          "start": 77.44,
+          "end": 77.9
+        },
+        {
+          "word": " poderiam",
+          "start": 77.9,
+          "end": 78.34
+        },
+        {
+          "word": " sair",
+          "start": 78.34,
+          "end": 78.56
+        },
+        {
+          "word": " da",
+          "start": 78.56,
+          "end": 78.7
+        },
+        {
+          "word": " pobreza,",
+          "start": 78.7,
+          "end": 79.22
+        },
+        {
+          "word": " ter",
+          "start": 79.54,
+          "end": 79.64
+        },
+        {
+          "word": " melhores",
+          "start": 79.64,
+          "end": 79.92
+        },
+        {
+          "word": " condições",
+          "start": 79.92,
+          "end": 80.42
+        },
+        {
+          "word": " de",
+          "start": 80.42,
+          "end": 80.68
+        },
+        {
+          "word": " vida",
+          "start": 80.68,
+          "end": 80.96
+        }
+      ]
+    },
+    {
+      "start": 80.96,
+      "end": 85.0,
+      "text": " e finalmente conquistar oportunidades que antes pareciam impossíveis.",
+      "words": [
+        {
+          "word": " e",
+          "start": 80.96,
+          "end": 81.36
+        },
+        {
+          "word": " finalmente",
+          "start": 81.36,
+          "end": 81.96
+        },
+        {
+          "word": " conquistar",
+          "start": 81.96,
+          "end": 82.42
+        },
+        {
+          "word": " oportunidades",
+          "start": 82.42,
+          "end": 83.08
+        },
+        {
+          "word": " que",
+          "start": 83.08,
+          "end": 83.4
+        },
+        {
+          "word": " antes",
+          "start": 83.4,
+          "end": 83.56
+        },
+        {
+          "word": " pareciam",
+          "start": 83.56,
+          "end": 84.08
+        },
+        {
+          "word": " impossíveis.",
+          "start": 84.08,
+          "end": 85.0
+        }
+      ]
+    },
+    {
+      "start": 85.78,
+      "end": 89.44,
+      "text": " Mas, com o passar do tempo, as diferenças poderiam voltar a surgir.",
+      "words": [
+        {
+          "word": " Mas,",
+          "start": 85.78,
+          "end": 86.08
+        },
+        {
+          "word": " com",
+          "start": 86.34,
+          "end": 86.42
+        },
+        {
+          "word": " o",
+          "start": 86.42,
+          "end": 86.54
+        },
+        {
+          "word": " passar",
+          "start": 86.54,
+          "end": 86.7
+        },
+        {
+          "word": " do",
+          "start": 86.7,
+          "end": 86.9
+        },
+        {
+          "word": " tempo,",
+          "start": 86.9,
+          "end": 87.24
+        },
+        {
+          "word": " as",
+          "start": 87.68,
+          "end": 87.74
+        },
+        {
+          "word": " diferenças",
+          "start": 87.74,
+          "end": 88.22
+        },
+        {
+          "word": " poderiam",
+          "start": 88.22,
+          "end": 88.72
+        },
+        {
+          "word": " voltar",
+          "start": 88.72,
+          "end": 88.98
+        },
+        {
+          "word": " a",
+          "start": 88.98,
+          "end": 89.12
+        },
+        {
+          "word": " surgir.",
+          "start": 89.12,
+          "end": 89.44
+        }
+      ]
+    },
+    {
+      "start": 90.2,
+      "end": 95.82,
+      "text": " Algumas pessoas abririam empresas, outras precisariam gastar com alimentação, saúde e moradia.",
+      "words": [
+        {
+          "word": " Algumas",
+          "start": 90.2,
+          "end": 90.56
+        },
+        {
+          "word": " pessoas",
+          "start": 90.56,
+          "end": 90.88
+        },
+        {
+          "word": " abririam",
+          "start": 90.88,
+          "end": 91.48
+        },
+        {
+          "word": " empresas,",
+          "start": 91.48,
+          "end": 91.88
+        },
+        {
+          "word": " outras",
+          "start": 92.46,
+          "end": 92.76
+        },
+        {
+          "word": " precisariam",
+          "start": 92.76,
+          "end": 93.48
+        },
+        {
+          "word": " gastar",
+          "start": 93.48,
+          "end": 93.82
+        },
+        {
+          "word": " com",
+          "start": 93.82,
+          "end": 94.02
+        },
+        {
+          "word": " alimentação,",
+          "start": 94.02,
+          "end": 94.66
+        },
+        {
+          "word": " saúde",
+          "start": 94.98,
+          "end": 95.16
+        },
+        {
+          "word": " e",
+          "start": 95.16,
+          "end": 95.46
+        },
+        {
+          "word": " moradia.",
+          "start": 95.46,
+          "end": 95.82
+        }
+      ]
+    },
+    {
+      "start": 96.52,
+      "end": 101.1,
+      "text": " Algumas teriam sucesso nos investimentos, enquanto outras enfrentariam prejuízos.",
+      "words": [
+        {
+          "word": " Algumas",
+          "start": 96.52,
+          "end": 96.96
+        },
+        {
+          "word": " teriam",
+          "start": 96.96,
+          "end": 97.22
+        },
+        {
+          "word": " sucesso",
+          "start": 97.22,
+          "end": 97.72
+        },
+        {
+          "word": " nos",
+          "start": 97.72,
+          "end": 97.96
+        },
+        {
+          "word": " investimentos,",
+          "start": 97.96,
+          "end": 98.54
+        },
+        {
+          "word": " enquanto",
+          "start": 98.96,
+          "end": 99.18
+        },
+        {
+          "word": " outras",
+          "start": 99.18,
+          "end": 99.72
+        },
+        {
+          "word": " enfrentariam",
+          "start": 99.72,
+          "end": 100.52
+        },
+        {
+          "word": " prejuízos.",
+          "start": 100.52,
+          "end": 101.1
+        }
+      ]
+    },
+    {
+      "start": 101.9,
+      "end": 107.08,
+      "text": " Mesmo começando com a mesma riqueza, elas continuariam vivendo em países com oportunidades,",
+      "words": [
+        {
+          "word": " Mesmo",
+          "start": 101.9,
+          "end": 102.36
+        },
+        {
+          "word": " começando",
+          "start": 102.36,
+          "end": 102.96
+        },
+        {
+          "word": " com",
+          "start": 102.96,
+          "end": 103.14
+        },
+        {
+          "word": " a",
+          "start": 103.14,
+          "end": 103.22
+        },
+        {
+          "word": " mesma",
+          "start": 103.22,
+          "end": 103.52
+        },
+        {
+          "word": " riqueza,",
+          "start": 103.52,
+          "end": 104.04
+        },
+        {
+          "word": " elas",
+          "start": 104.5,
+          "end": 104.62
+        },
+        {
+          "word": " continuariam",
+          "start": 104.62,
+          "end": 105.3
+        },
+        {
+          "word": " vivendo",
+          "start": 105.3,
+          "end": 105.66
+        },
+        {
+          "word": " em",
+          "start": 105.66,
+          "end": 105.78
+        },
+        {
+          "word": " países",
+          "start": 105.78,
+          "end": 106.08
+        },
+        {
+          "word": " com",
+          "start": 106.08,
+          "end": 106.38
+        },
+        {
+          "word": " oportunidades,",
+          "start": 106.38,
+          "end": 107.08
+        }
+      ]
+    },
+    {
+      "start": 107.7,
+      "end": 109.7,
+      "text": " salários e custos de vida diferentes.",
+      "words": [
+        {
+          "word": " salários",
+          "start": 107.7,
+          "end": 108.04
+        },
+        {
+          "word": " e",
+          "start": 108.04,
+          "end": 108.32
+        },
+        {
+          "word": " custos",
+          "start": 108.32,
+          "end": 108.86
+        },
+        {
+          "word": " de",
+          "start": 108.86,
+          "end": 108.98
+        },
+        {
+          "word": " vida",
+          "start": 108.98,
+          "end": 109.2
+        },
+        {
+          "word": " diferentes.",
+          "start": 109.2,
+          "end": 109.7
+        }
+      ]
+    },
+    {
+      "start": 110.64,
+      "end": 113.94,
+      "text": " Dividir a riqueza poderia transformar bilhões de vidas.",
+      "words": [
+        {
+          "word": " Dividir",
+          "start": 110.64,
+          "end": 111.08
+        },
+        {
+          "word": " a",
+          "start": 111.08,
+          "end": 111.18
+        },
+        {
+          "word": " riqueza",
+          "start": 111.18,
+          "end": 111.66
+        },
+        {
+          "word": " poderia",
+          "start": 111.66,
+          "end": 112.14
+        },
+        {
+          "word": " transformar",
+          "start": 112.14,
+          "end": 112.88
+        },
+        {
+          "word": " bilhões",
+          "start": 112.88,
+          "end": 113.26
+        },
+        {
+          "word": " de",
+          "start": 113.26,
+          "end": 113.54
+        },
+        {
+          "word": " vidas.",
+          "start": 113.54,
+          "end": 113.94
+        }
+      ]
+    },
+    {
+      "start": 114.66,
+      "end": 119.94,
+      "text": " Mas distribuiu que já existe é diferente de garantir que todos tenham condições de prosperar.",
+      "words": [
+        {
+          "word": " Mas",
+          "start": 114.66,
+          "end": 114.94
+        },
+        {
+          "word": " distribuiu",
+          "start": 114.94,
+          "end": 115.68
+        },
+        {
+          "word": " que",
+          "start": 115.68,
+          "end": 115.84
+        },
+        {
+          "word": " já",
+          "start": 115.84,
+          "end": 116.04
+        },
+        {
+          "word": " existe",
+          "start": 116.04,
+          "end": 116.4
+        },
+        {
+          "word": " é",
+          "start": 116.4,
+          "end": 116.66
+        },
+        {
+          "word": " diferente",
+          "start": 116.66,
+          "end": 117.02
+        },
+        {
+          "word": " de",
+          "start": 117.02,
+          "end": 117.3
+        },
+        {
+          "word": " garantir",
+          "start": 117.3,
+          "end": 117.76
+        },
+        {
+          "word": " que",
+          "start": 117.76,
+          "end": 117.9
+        },
+        {
+          "word": " todos",
+          "start": 117.9,
+          "end": 118.28
+        },
+        {
+          "word": " tenham",
+          "start": 118.28,
+          "end": 118.64
+        },
+        {
+          "word": " condições",
+          "start": 118.64,
+          "end": 119.12
+        },
+        {
+          "word": " de",
+          "start": 119.12,
+          "end": 119.4
+        },
+        {
+          "word": " prosperar.",
+          "start": 119.4,
+          "end": 119.94
+        }
+      ]
+    },
+    {
+      "start": 120.7,
+      "end": 122.92,
+      "text": " E você? O que faria com a sua parte?",
+      "words": [
+        {
+          "word": " E",
+          "start": 120.7,
+          "end": 120.88
+        },
+        {
+          "word": " você?",
+          "start": 120.88,
+          "end": 121.14
+        },
+        {
+          "word": " O",
+          "start": 121.6,
+          "end": 121.72
+        },
+        {
+          "word": " que",
+          "start": 121.72,
+          "end": 121.84
+        },
+        {
+          "word": " faria",
+          "start": 121.84,
+          "end": 122.16
+        },
+        {
+          "word": " com",
+          "start": 122.16,
+          "end": 122.34
+        },
+        {
+          "word": " a",
+          "start": 122.34,
+          "end": 122.44
+        },
+        {
+          "word": " sua",
+          "start": 122.44,
+          "end": 122.6
+        },
+        {
+          "word": " parte?",
+          "start": 122.6,
+          "end": 122.92
+        }
+      ]
+    }
+  ]
+}
