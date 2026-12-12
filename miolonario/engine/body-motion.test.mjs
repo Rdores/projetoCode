@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {limb,gait,seated,attach,reach,expression} from './body-motion.mjs';
+test('stance foot does not slide',()=>{assert.equal(gait(.1).left.x,gait(.4).left.x);assert.equal(gait(.4).left.y,0)});
+test('limb preserves segment lengths',()=>{const p=limb([0,0],[20,40],30,30);assert.ok(Math.abs(Math.hypot(...p.joint)-30)<1e-6);assert.ok(Math.abs(Math.hypot(p.end[0]-p.joint[0],p.end[1]-p.joint[1])-30)<1e-6)});
+test('unreachable target reported',()=>assert.equal(limb([0,0],[0,100],20,20).reachable,false));
+test('sit and stand reverse',()=>{const o={hipStanding:[0,0],hipSeated:[5,20],footLeft:[0,40],footRight:[10,40]};assert.deepEqual(seated(1,o).hip,[5,20]);assert.deepEqual(seated(1,{...o,stand:true}).hip,[0,0])});
+test('grip stays attached under rotation',()=>{const p=attach([20,30],[10,0],90,2);assert.ok(Math.abs(p.x-20)<1e-6);assert.ok(Math.abs(p.y-10)<1e-6)});
+test('reach reaches target',()=>assert.equal(reach(1,{shoulder:[0,0],target:[20,20],rest:[0,30],upper:20,lower:20}).reachable,true));
+test('expression neutral',()=>assert.deepEqual(expression('joy',0),{brow:0,eye:0,mouth:0}));
