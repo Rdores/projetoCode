@@ -40,3 +40,22 @@ Presets de style:
 Gerar narração antes da composição. Escutar, conferir palavras, pronúncia, pausas, cortes e consistência. Medir duração com ffprobe e obter timestamps com faster-whisper; não estimar por caracteres. Manter áudio original, roteiro, voz e style para reprodução. Se houver cortes ou silêncio inserido, medir e transcrever novamente. Usar áudio local em <audio> separado, timeline seekable, duração da composição = duração medida + 0,5 s quando aplicável. Legendas sincronizadas pelos timestamps; trilha e SFX abaixo da voz. Validar check, snapshots e render. Não chamar API dentro do HTML/render. Se não houver chave, pedir configuração ou áudio pronto; não fingir geração.
 
 Referência oficial: https://ai.google.dev/gemini-api/docs/speech-generation — conferir modelo, vozes, tags, cotas e termos comerciais atuais. Apenas o teste Charon e o formato WAV foram validados na sessão de 12/12/2026.
+
+## Direção de elenco vocal (obrigatória)
+Charon é referência de narrador documental, não voz universal. Antes de gerar qualquer diálogo, definir ficha vocal de cada personagem: idade aparente, personalidade, registro vocal, timbre, ritmo, energia, dicção, sotaque pertinente, intenção dramática e voz Gemini escolhida. Não confundir idade com pitch; não caricaturar idade, gênero ou origem. Escolher por audição, não apenas pelo nome da voz.
+
+| Papel | Candidatas iniciais | Direção de interpretação |
+|---|---|---|
+| Criança fictícia | Leda, Puck | Voz jovem, leve, curiosa, espontânea; sem exagero agudo |
+| Adolescente | Leda, Puck, Achird | Timbre juvenil, conversa natural, energia variável; evitar impostação de locutor adulto |
+| Adulto jovem | Aoede, Achird, Zubenelgenubi | Conversacional, natural, adequado à personalidade |
+| Adulto maduro | Kore, Orus, Charon | Registro maduro, firme ou acolhedor conforme papel |
+| Idoso | Gacrux, Algenib, Sulafat | Maturidade vocal, cadência individual; não presumir fragilidade |
+| Narrador documental | Charon, Rasalgethi, Sadaltager | Clareza, autoridade e variação narrativa |
+| Comédia | Puck, Fenrir, Sadachbia | Timing cômico, reação natural, sem gritar |
+
+Candidatas são hipóteses de casting, não idades ou gêneros garantidos pelo fornecedor. Testar trechos curtos em português antes de aprovar; se nenhuma voz soar adequada, ajustar style e testar outra. Não prometer que o modelo consegue reproduzir qualquer idade. Não imitar pessoas reais sem autorização.
+
+Exemplo de style adolescente: "Brazilian Portuguese, youthful teenage character, casual conversational delivery, spontaneous reactions, light vocal register, natural pauses, no announcer voice." Exemplo idoso: "Brazilian Portuguese, mature older character, warm conversational delivery, measured cadence, clear articulation, no caricature."
+
+Manter ficha por personagem no projeto do episódio (character-id, voice, style-base, idade aparente, sample aprovado). Preservar voz e estilo-base entre cenas e episódios; variar intenção emocional por fala sem trocar identidade vocal. Para diálogos, gerar cada turno separadamente com a voz correspondente, manter arquivos identificados, medir durações reais, montar pausas e reações, sincronizar apenas o personagem que fala. Não narrar nomes de personagens nem instruções de atuação. Validar audição, coerência idade/voz, inteligibilidade, continuidade, volume e ausência de fala durante silêncio. Registrar limitações e resultados no relatório técnico e artístico. Economizar cotas testando poucas candidatas por vez.
