@@ -131,3 +131,7 @@ The root `index.html` is the active composition only when the project configurat
 Make ordinary implementation decisions without asking the person to approve every file or tiny step. Ask only when a missing decision materially changes the video (for example, unknown target audience, required aspect ratio, or missing narration). If a template is incompatible, explain the concrete reason and select the closest valid alternative. Do not silently skip requested visuals.
 
 The goal is to use the full HyperFrames ecosystem intelligently: discover, inspect, adapt, compose, validate and render. The local catalog is an index, not a ceiling. The creative bible is a starting point for judgment, not a formula that makes every video look the same.
+
+## Narração oficial (obrigatório)
+
+Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](../../../GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
