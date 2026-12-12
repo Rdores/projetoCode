@@ -1,0 +1,11 @@
+# Body Motion Engine (experimental)
+Pure deterministic functions in body-motion.mjs, independent of SVG art. Coordinates x right, y down. Time in seconds for gait, normalized 0..1 for seated/reach. No DOM or timers.
+- limb(root,target,upperLength,lowerLength,bend): two-bone IK; reports unreachable targets. Map joint/end to anatomical SVG pivots with an adapter, never translate disconnected parts independently.
+- gait(t, options): world-space foot targets, rootX, bob, direction. Walk/run stance and swing. Add scene origin to x, use ground as sole height; solve legs from hip to ankle after accounting for shoe geometry. Match stride to leg reach, mirror entire side-facing rig when changing direction, not individual feet. Add opposing arm swing, heel/toe poses and anticipation/deceleration in adapter. Run is experimental, not validated as a natural run.
+- seated(t, options): interpolate hip from standing to seat or reverse, keep foot targets fixed. Solve knees, hip height, torso lean and chair occlusion in adapter; check seat contact.
+- reach(t, options): interpolate hand target and solve elbow. Use for pointing, picking up, delivering, gestures. Hand art and finger poses remain asset-specific.
+- attach(hand,grip,angle,scale): align local object grip with world hand point; use for phone/wallet/cup. Keep object attached until release, paint fingers in front and palm behind as appropriate.
+- expression(name,intensity): abstract brow/eye/mouth parameters, not SVG paths or lip sync. Adapter maps to face shapes and keeps head hierarchy.
+Use absolute time sampling for seek-safe GSAP integration. Do not accumulate frame-to-frame state. Test with node --test miolonario/engine/*.test.mjs.
+Visual gate: render contact, passing, swing and recovery poses; verify foot direction, no sliding, no limb gaps, no impossible knee bend, no chair penetration, grip alignment. Preserve approved character designs. Close-up phone reference from episode 001: readable screen, palm behind phone, thumb in front; improve finger silhouette without changing visual identity.
+No existing episode is modified. These are primitives, not finished animation clips or a universal rig adapter. Naturalness requires real character integration and rendered playback review.
