@@ -1,25 +1,17 @@
 #!/usr/bin/env python3
-"""Locução neural (edge-tts) + transcrição word-level (faster-whisper).
-
-Uso:
-    .venv/bin/python scripts/audio_pipeline.py "Texto curto" assets/test_audio.mp3
-    .venv/bin/python scripts/audio_pipeline.py "Texto" -o assets/nova_voz.mp3 --voice pt-BR-AntonioNeural
-
-Gera dois arquivos: o .mp3 da locução e um .json com a duração exata do áudio
-(ffprobe) e os timestamps de cada palavra (faster-whisper, int8 em CPU).
-"""
+"""Gemini 3.8 Flash TTS + faster-whisper. Consulte GEMINI-TTS.md."""
 
 from __future__ import annotations
 
 import argparse
-import asyncio
+import tempfile
 import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-DEFAULT_VOICE = "pt-BR-AntonioNeural"
+DEFAULT_VOICE = "Charon"
 DEFAULT_OUTPUT = "assets/voiceover.mp3"
 
 
@@ -54,11 +46,14 @@ def probe_duration(path: Path) -> float:
         return round(float(container.duration / av.time_base), 6)
 
 
-async def synthesize(text: str, voice: str, output: Path) -> None:
-    import edge_tts
-
-    log(f"gerando locução com {voice}")
-    await edge_tts.Communicate(text, voice).save(str(output))
+def synthesize(text: str, voice: str, output: Path, style: str) -> None:
+    with tempfile.TemporaryDirectory() as folder:
+        wav = Path(folder) / "voice.wav"
+        subprocess.run(["node", str(Path(__file__).with_name("gemini_tts.mjs")), str(wav), voice, style], input=text, text=True, check=True)
+        if output.suffix.lower() == ".wav":
+            shutil.copyfile(wav, output)
+        else:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-codec:a", "libmp3lame", "-q:a", "2", str(output)], check=True)
 
 
 def transcribe(
@@ -114,11 +109,13 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("text", help="texto a ser narrado")
     parser.add_argument("output", nargs="?", help="caminho do .mp3 de saída (opcional)")
     parser.add_argument("-o", "--out", dest="out_flag", help="caminho do .mp3 de saída")
-    parser.add_argument("--voice", default=DEFAULT_VOICE, help=f"voz edge-tts (padrão: {DEFAULT_VOICE})")
+    parser.add_argument("--voice", default=DEFAULT_VOICE, help=f"voz Gemini (padrão: {DEFAULT_VOICE})")
     parser.add_argument("--language", default="pt", help="idioma da transcrição (padrão: pt)")
     parser.add_argument("--model-size", default="base", help="modelo faster-whisper (padrão: base)")
     parser.add_argument("--device", default="cpu", help="dispositivo (padrão: cpu)")
     parser.add_argument("--compute-type", default="int8", help="precisão (padrão: int8)")
+    parser.add_argument("--style", default="Brazilian Portuguese, natural and clear")
+    parser.add_argument("--input-audio", type=Path, help="áudio existente aprovado")
     return parser
 
 
@@ -126,14 +123,19 @@ def main() -> int:
     args = build_parser().parse_args()
     raw_output = args.out_flag or args.output or DEFAULT_OUTPUT
     output = Path(raw_output).expanduser().resolve()
-    if output.suffix.lower() != ".mp3":
-        output = output.with_suffix(".mp3")
+    if output.suffix.lower() not in (".mp3", ".wav"):
+        raise ValueError("Use extensão .mp3 ou .wav")
     output.parent.mkdir(parents=True, exist_ok=True)
     json_path = output.with_suffix(".json")
 
-    asyncio.run(synthesize(args.text, args.voice, output))
+    if args.input_audio:
+        source = args.input_audio.resolve()
+        if source != output:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source), str(output)], check=True)
+    else:
+        synthesize(args.text, args.voice, output, args.style)
     if not output.exists() or output.stat().st_size == 0:
-        raise RuntimeError(f"edge-tts não produziu áudio em {output}")
+        raise RuntimeError(f"Gemini não produziu áudio em {output}")
 
     duration = probe_duration(output)
     words, segments, language = transcribe(
@@ -146,7 +148,9 @@ def main() -> int:
 
     payload = {
         "text": args.text,
-        "voice": args.voice,
+        "voice": args.voice if not args.input_audio else None,
+        "style": args.style if not args.input_audio else None,
+        "engine": "gemini-3.8-flash-tts" if not args.input_audio else "imported",
         "audio": str(output),
         "duration": duration,
         "duration_ms": int(round(duration * 1000)),
