@@ -119,3 +119,6 @@ Os arquivos ficam em `.hyperframes/artifacts/snapshots/` — visualize antes de 
 ---
 
 Feito por Lucas Leite — projeto adequado para compatibilidade total com o fluxo HyperFrames, sem contradições de workflows de editores tradicionais (Premiere/Resolve XML).
+## Narração oficial (obrigatório)
+
+Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
