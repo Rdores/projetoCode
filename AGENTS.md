@@ -387,3 +387,6 @@ Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas nar
 ## Identidade editorial: Miolonário
 
 Este repositório é o estúdio autoral do Miolonário, separado da cópia do curso. Para qualquer produção do canal, ler primeiro [miolonario/README.md](miolonario/README.md). As orientações de formato do canal prevalecem sobre antigas regras exclusivamente verticais: YouTube horizontal, Shorts e Reels verticais, 720p/30 fps por padrão. Consultar também [GEMINI-TTS.md](GEMINI-TTS.md). Não presumir identidade visual ou voz definitiva ainda não aprovada.
+
+### Estilos Miolonário
+Reconhecer Motion Editorial, Cinematic 3D e Character Motion como estilos distintos. Para Character Motion, ler obrigatoriamente [miolonario/CHARACTER-MOTION.md](miolonario/CHARACTER-MOTION.md), implementar e validar o protótipo antes de promover componentes reutilizáveis. Não afirmar que motores conceituais já existem.
