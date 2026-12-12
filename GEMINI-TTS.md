@@ -1,0 +1,42 @@
+# Gemini TTS: direção vocal do projeto
+
+Decisão de 12/12/2026: usar exclusivamente `gemini-3.8-flash-tts` para novas narrações. Piper e Edge TTS estão descontinuados neste projeto; não usar como fallback. O teste aprovado por João está em `out.wav` (WAV PCM 16-bit mono 24 kHz, ~10,4 s, Charon). Não reutilizar esse áudio em roteiros diferentes.
+
+## Configuração
+Node.js, npm install @google/genai, FFmpeg/ffprobe e ambiente Python do projeto. Configure GEMINI_API_KEY como segredo do Codespace ou variável de ambiente; nunca gravar no Git, HTML, logs ou prompts. A API tem cotas por projeto; gratuito não significa ilimitado. Em 429, respeitar Retry-After, aguardar e reutilizar áudio existente; não trocar de motor silenciosamente.
+
+## Geração e direção
+```bash
+.venv/bin/python scripts/audio_pipeline.py "Seu roteiro" assets/voz.wav --voice Charon --style "Brazilian Portuguese, cinematic documentary, natural pauses, clear diction"
+```
+O pipeline mantém JSON de duração e palavras. MP3 continua aceito para compatibilidade. Para áudio já aprovado, use --input-audio caminho.wav em vez de regenerar (o texto posicional continua sendo o roteiro de referência).
+
+A API validada usa GoogleGenAI, v1beta, interactions.create, input user_input/content text, annotations [{type: 'speech_metadata', style: '...'}], response_format {type:'audio'}, generation_config.speech_config [{voice:'Charon'}]. Decodificar output_audio.data de base64 e verificar WAV antes de usar.
+
+## Catálogo de vozes
+Identificadores sensíveis a maiúsculas. Charon (informativa) é a referência inicial aprovada; as demais são candidatas do catálogo Gemini, não testadas neste projeto. Conferir disponibilidade no modelo antes de produção.
+- Charon, Rasalgethi: informativas; documentários.
+- Kore, Orus: firmes; autoridade.
+- Fenrir: enérgica; Puck: animada; Zephyr: brilhante.
+- Algenib: rouca; Gacrux: madura; Algieba: suave.
+- Aoede: arejada; Leda: jovem; Callirrhoe: descontraída.
+- Enceladus: soprosa; Sadachbia: vivaz; Sadaltager: experiente.
+- Achernar: suave; Sulafat: calorosa; Vindemiatrix: gentil.
+- Autonoe, Laomedeia: animadas/brilhantes; Achird: amigável.
+- Alnilam: firme; Schedar: equilibrada; Umbriel: descontraída.
+- Despina: suave; Erinome: clara; Iapetus: clara; Zubenelgenubi: casual; Pulcherrima: direta.
+
+## Ofício de direção vocal
+Antes de sintetizar, definir público, gênero, intenção, idioma, voz, ritmo e arco emocional. Escrever texto falável: números, siglas e nomes com grafia que favoreça pronúncia. Não narrar instruções técnicas. Usar pontuação, frases curtas e parágrafos para pausas naturais; em style pedir pausa breve antes da revelação, desacelerar em dados, acelerar em transições, enfatizar termos específicos sem gritar. Não inventar parâmetros numéricos de pitch, speed ou volume: style é linguagem natural, não garantia de tempo exato. Tags como <short pause>, <sigh>, <laugh> e <gasp> só após confirmar suporte na documentação atual e testar se não são lidas literalmente. Para pausa exata, inserir silêncio com FFmpeg na edição e retranscrever o áudio final. Para mudanças radicais de interpretação, gerar segmentos separados com mesma voz e concatenar; testar anotações por trecho antes de depender delas.
+
+Presets de style:
+- Documentário: Brazilian Portuguese, confident and informative, restrained cinematic suspense, natural pauses before revelations.
+- Explicação: Brazilian Portuguese, warm and clear, moderate pace, emphasize definitions and numbers.
+- Shorts: Brazilian Portuguese, energetic but natural, crisp hook, varied cadence, no shouting.
+- Filosofia: Brazilian Portuguese, reflective, intimate, slower pace, thoughtful pauses.
+- Investigação: Brazilian Portuguese, serious and measured, subtle tension, clear articulation.
+
+## Controle de qualidade e HyperFrames
+Gerar narração antes da composição. Escutar, conferir palavras, pronúncia, pausas, cortes e consistência. Medir duração com ffprobe e obter timestamps com faster-whisper; não estimar por caracteres. Manter áudio original, roteiro, voz e style para reprodução. Se houver cortes ou silêncio inserido, medir e transcrever novamente. Usar áudio local em <audio> separado, timeline seekable, duração da composição = duração medida + 0,5 s quando aplicável. Legendas sincronizadas pelos timestamps; trilha e SFX abaixo da voz. Validar check, snapshots e render. Não chamar API dentro do HTML/render. Se não houver chave, pedir configuração ou áudio pronto; não fingir geração.
+
+Referência oficial: https://ai.google.dev/gemini-api/docs/speech-generation — conferir modelo, vozes, tags, cotas e termos comerciais atuais. Apenas o teste Charon e o formato WAV foram validados na sessão de 12/12/2026.
