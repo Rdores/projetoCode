@@ -150,8 +150,7 @@ Estas regras complementam o contrato HyperFrames acima e valem para toda sessão
 - **Animação:** `gsap` e `lottie-web` estão em `package.json` e disponíveis também via
   `node_modules/`; carregar via `<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js">`
   (ou `lottie.min.js` de `lottie-web`) quando a composição precisar de câmera/vetores.
-- **Nuvem, sem chaves:** nenhuma API paga é necessária; voz, transcrição, busca de mídia e render
-  usam apenas ferramentas locais e fontes abertas.
+- **Narração Gemini:** requer GEMINI_API_KEY; transcrição e render continuam locais. Cotas e preços devem ser conferidos.
 
 ## b) Autonomia de Mídia (DuckDuckGo + YTDL)
 
@@ -235,7 +234,7 @@ Nenhum card ou texto principal pode ficarpreso em `opacity: 0`. Garanta que toda
 
 ### ETAPA 1: GERAR NARRAÇÃO E LEGENDAS SINCRONIZADAS
 
-Use `.venv/bin/python scripts/audio_pipeline.py` com a voz `pt-BR-AntonioNeural` para gerar `assets/celular_gratis.mp3` e `assets/celular_gratis.json` com o roteiro exato especificado no projeto. A duração do áudio define a duração da composição (`duration + 0.5s` de respiro final).
+Use `.venv/bin/python scripts/audio_pipeline.py` com a voz `Charon` para gerar `assets/celular_gratis.mp3` e `assets/celular_gratis.json` com o roteiro exato especificado no projeto. A duração do áudio define a duração da composição (`duration + 0.5s` de respiro final).
 
 ### ETAPA 2: ÁUDIO COM EFEITOS SONOROS LIMPOS
 
@@ -381,3 +380,6 @@ git push
 - **1.2.0** (2026-12-08): Estrutura completa do fluxo-de-edicao com 8 etapas e regras de motion design
 
 ---
+## Narração oficial (obrigatório)
+
+Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
