@@ -135,3 +135,6 @@ The goal is to use the full HyperFrames ecosystem intelligently: discover, inspe
 ## Narração oficial (obrigatório)
 
 Usar exclusivamente Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`) para novas narrações. Piper e Edge TTS estão descontinuados. Ler [manual de direção vocal](../../../GEMINI-TTS.md) antes de gerar áudio. Voz inicial Charon, `--style` para interpretação, chave em GEMINI_API_KEY. Gerar ou importar áudio antes de animar; medir duração e transcrever com faster-whisper. Não substituir motor silenciosamente.
+
+## Miolonário
+Consultar AGENTS.md e miolonario/direcao/PROCESSO.md e RUBRICA-QA.md; briefing e direção aprovada prevalecem sobre exemplos antigos. MCP ausente: usar CLI conforme versão instalada. Não confundir check com aprovação artística.
