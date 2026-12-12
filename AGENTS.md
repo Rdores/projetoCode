@@ -390,3 +390,6 @@ Este repositório é o estúdio autoral do Miolonário, separado da cópia do cu
 
 ### Estilos Miolonário
 Reconhecer Motion Editorial, Cinematic 3D e Character Motion como estilos distintos. Para Character Motion, ler obrigatoriamente [miolonario/CHARACTER-MOTION.md](miolonario/CHARACTER-MOTION.md), implementar e validar o protótipo antes de promover componentes reutilizáveis. Não afirmar que motores conceituais já existem.
+
+### Elenco vocal obrigatório
+Antes de sintetizar narração ou diálogo em qualquer estilo (2D Rig, 3D, 2D Motion), consultar a seção Direção de elenco vocal de [GEMINI-TTS.md](GEMINI-TTS.md). Selecionar voz por idade aparente, personalidade e intenção; testar e manter identidade vocal por personagem. Charon não é voz universal. Registrar decisões e limitações no handoff.
