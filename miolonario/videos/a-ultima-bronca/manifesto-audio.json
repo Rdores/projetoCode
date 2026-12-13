@@ -2,6 +2,19 @@
   "episodio": "A Última Bronca",
   "modelo": "gemini-3.8-flash-tts",
   "idioma": "pt-BR",
+  "fontes_por_personagem": {
+    "Dona Lúcia": "audio/dona-lucia.wav",
+    "Gabriel adolescente": "audio/gabriel-adolescente.wav",
+    "Gabriel adulto": "audio/gabriel-adulto.wav",
+    "Filho de Gabriel": "audio/filho-de-gabriel.wav",
+    "Narrador": "audio/narrador.wav"
+  },
+  "sincronizacao": {
+    "inicio_s": "Início do recorte no WAV do personagem, em segundos.",
+    "fim_s": "Fim do recorte no WAV do personagem, em segundos.",
+    "inicio_na_referencia_s": "Início do recorte na montagem narrativa, em segundos.",
+    "fim_na_referencia_s": "Fim do recorte na montagem narrativa, em segundos."
+  },
   "audio_sequencial": null,
   "duracao_total_s": null,
   "ordem_narrativa": ["L01", "L04", "L02", "L05", "L06", "L07", "L12", "L03", "L13", "L08", "L14", "L09", "L10", "L11", "N01", "N02", "N03", "N04", "N05", "N06", "N07", "N08", "N09", "N10", "N11", "N12", "N13", "N14"],
