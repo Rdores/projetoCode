@@ -1,0 +1,54 @@
+<template>
+  <div data-composition-id="bronca-cinema" data-width="720" data-height="1280">
+    <style>
+      #cinema-stage { display: block; width: 720px; height: 1280px; }
+      #cinema-stage text { text-anchor: middle; font-family: Georgia, serif; }
+    </style>
+    <svg id="cinema-stage" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <radialGradient id="blue-paper" cx=".55" cy=".64" r=".81">
+          <stop stop-color="#456264"/><stop offset=".55" stop-color="#243e51"/><stop offset="1" stop-color="#17283c"/>
+        </radialGradient>
+        <radialGradient id="optics" cx=".5" cy=".53" r=".66">
+          <stop offset=".55" stop-color="#251a21" stop-opacity="0"/><stop offset="1" stop-color="#251a21" stop-opacity=".27"/>
+        </radialGradient>
+        <linearGradient id="mesh-ink" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+          <stop stop-color="#a9d5c6" stop-opacity=".14"/><stop offset=".51" stop-color="#9fcac1" stop-opacity=".68"/><stop offset="1" stop-color="#a1b8af" stop-opacity=".14"/>
+        </linearGradient>
+        <radialGradient id="gold-paper">
+          <stop stop-color="#f0bf80" stop-opacity=".28"/><stop offset="1" stop-color="#e0aa70" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="paper-fleck" width="83" height="71" patternUnits="userSpaceOnUse">
+          <path d="M6 8h1m14 9h1m33 6h1m13-15h1M13 36h1m19 23h1m26-19h1m12 20h1M8 67h1m34-30h1m23-11h1m-42 2h1m-3 19h1m14 21h1m42-31h1m-28 31h1" stroke="#f3dfb5" stroke-width="1.1" stroke-linecap="round"/>
+          <path d="M8 19h1m30-12h1m38 8h1m-17 36h1m-24-7h1m-22 16h1m32-26h1m29 33h1m-75-16h1m18 16h1m9-39h1m32 18h1" stroke="#392e35" stroke-width="1.1" stroke-linecap="round"/>
+        </pattern>
+      </defs>
+      <rect width="720" height="1280" fill="url(#blue-paper)"/>
+      <g id="cinema-camera" data-layout-allow-overflow>
+        <g id="cinema-mesh" fill="none" stroke="#a4d1c2" stroke-width="1.15"></g>
+        <g id="cinema-place"></g>
+        <g id="cinema-trail" fill="none" stroke="#ebc384" stroke-linecap="round"></g>
+        <g id="cinema-towel"></g>
+        <g id="cinema-figures"></g>
+        <g id="cinema-foreground"></g>
+      </g>
+      <g id="cinema-top" data-layout-allow-overflow></g>
+      <rect width="720" height="1280" fill="url(#optics)" pointer-events="none"/>
+      <rect width="720" height="1280" fill="url(#paper-fleck)" opacity=".25" pointer-events="none"/>
+      <g id="cinema-years">
+        <path d="M195 909H461" stroke="#f0c990" stroke-width="1.4"/>
+        <text x="328" y="952" fill="#fae8ca" stroke="#655248" stroke-width="5" paint-order="stroke" font-size="31" letter-spacing="5">14 ANOS</text>
+      </g>
+      <g id="cinema-idea" fill="#f1dfbf">
+        <path d="M311 350h74" stroke="#e0b678" stroke-width="1.5"/>
+        <text x="348" y="316" font-size="22" letter-spacing="4">MARTIN HEIDEGGER</text>
+        <text x="348" y="396" font-size="29" letter-spacing="1.5">SER-COM-OS-OUTROS</text>
+      </g>
+      <g id="cinema-logo" fill="#f5e3bd">
+        <path d="M288 596h80m-62 92h44" stroke="#dab277" stroke-width="1.5"/>
+        <text x="328" y="655" font-size="43" letter-spacing="3">MIOLONÁRIO</text>
+      </g>
+    </svg>
+    <script src="compositions/cinema.js"></script>
+  </div>
+</template>

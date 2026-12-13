@@ -1,0 +1,26 @@
+# Reconstrução 2D Rig — aprendizados reutilizáveis
+
+## Desenho e encenação
+
+- Começar pelos planos que exigem outro desenho. Na primeira montagem, o giro da silhueta em pé deixou Gabriel suspenso acima da cama. Na v02, a vista superior tem piso, colchão, volume do travesseiro, corpo em repouso e cobertor em primeiro plano. O corte de correspondência reaproveita as coordenadas do objeto, não o SVG em pé. Conferir 16,65 s, 17,25 s e 18,58 s.
+- Preservar traços identificadores sob a troca de perspectiva e de idade: topete assimétrico nos dois Gabriéis; barba curta e camisa clara só no adulto; coque baixo e brinco de Lúcia; cachos e moletom ocre do filho. Cada cabeça tem contorno independente por vista. O traço do cenário é menos escuro que o dos atores.
+- Fixar âncoras do cenário — porta à esquerda, janela atrás da cama e mesinha na junção — e variar têxteis, decoração e temperatura. Tecidos precisam de superfície, borda sobreposta, sombra de contato e dobras que acompanhem o plano.
+- Abraço em contato pede arte dedicada: o filho tem cabeça de costas, o antebraço dele cruza à frente e a mão de Gabriel desaparece naturalmente atrás do ombro. Checar a preparação no perfil antes de trocar para o contato. O desenho final pode ser reutilizado como referência de oclusão, mas é específico para estas proporções.
+
+## Usar as peças existentes
+
+| Fonte | Interface e limites |
+|---|---|
+| `assets/cinema-cast.js` | `cinemaCast.draw(nome, vista, sentado)` cria grupos SVG. Vistas `front`, `quarter`, `profile`, `back`; o eixo do personagem em pé está nos pés, e o da cabeça fica próximo ao pescoço. A pose sentada desenhada foi usada em Gabriel adolescente. |
+| `compositions/cinema-rig.js` | `mount(host, nome, vista, sentado)` captura as partes; `pose(rig, estado)` aplica posição, olhar, expressão e alvo da mão e devolve o punho para ancorar objetos. Pivôs do ombro definidos por vista; cotovelo resolvido com comprimentos de 68/60 unidades, alvo fora da faixa limitado à extensão possível. Para prender a toalha, o plano mantém o pivô do corpo sem inclinação; se um novo plano inclinar o corpo, transformar o punho para a coordenada real da cena. |
+| `assets/cinema-sets.js` | `room(presente, camada)`, `overhead(presente)` e desenhos `asleep(nome)`/`hug()`. Compor na ordem parede/piso → cama → toalha → atores → primeiro plano. As artes superior e diagonal não compartilham geometria de cama. |
+| `compositions/cinema-space.js` | `lattice()` aplica depressões em duas posições e desenha a ondulação separadamente. Memória translúcida não entra na lista de posições que deformam a malha. |
+
+## Falha, correção e verificação
+
+- Um comprimento correto ainda pode gerar uma pose ruim: a dobra original jogava o cotovelo para cima ao apontar, formando uma quina perto do pescoço. Corrigimos o lado da dobra para o braço próximo e substituímos a manga cilíndrica pelo contorno afunilado com punho. Rever quadros de 9,20 s e 10,80–12,45 s.
+- A mão cruza a dobra da toalha antes de ela sair da cama. Depois da pega, a transformação da toalha usa o punho calculado, enquanto a mancha continua no colchão. Conferimos extremos intermediários em 11,30/11,35/11,40 s e o contraplano em 13,50 s.
+- Isolar a entrada antiga: dois HTML de raiz com `data-composition-id` foram detectados pelo lint; a primeira entrada foi preservada como `index.html.v1` e só a reconstrução permanece montada. As vozes não foram alteradas.
+- A busca fora de ordem reproduziu os mesmos pixels em 75,7 s. Isso testa a independência do quadro em relação ao histórico do player, não substitui assistir ao curta.
+
+O catálogo oficial foi consultado. Os candidatos de zoom com blur, caminhada Lottie e mesh gradient não servem ao bloqueio dos atores nem à geometria da malha. As peças acima são originais deste episódio; a referência artística foi o desenho Miolonário, com inspeção do protótipo `character-motion-test`.
