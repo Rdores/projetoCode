@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      EPISODE: ${{ inputs.episode }}
+      EPISODE: ${{ inputs.episode || 'miolonario-teste-001' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
