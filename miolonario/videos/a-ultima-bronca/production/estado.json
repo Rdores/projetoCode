@@ -6,7 +6,15 @@
     "duracao_s": 131.294,
     "metodo": "PCM dos cinco WAVs comparado com cada recorte da referência; todas as lacunas verificadas como silêncio digital"
   },
-  "video": { "largura": 720, "altura": 1280, "fps": 30 },
+  "video": {
+    "arquivo": "../../../../out/miolonario-a-ultima-bronca-final.mp4",
+    "largura": 720,
+    "altura": 1280,
+    "fps": 30,
+    "quadros": 3939,
+    "duracao_s": 131.3,
+    "sha256": "d4c4143729131b83d0d5b7fd85a4d4a4352b48c56ec0d9c0c17ec6fde076c647"
+  },
   "fonte_dos_cues": "../manifesto-audio.json",
   "revisao_humana": "pendente"
 }

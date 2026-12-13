@@ -14,3 +14,9 @@
 - Corrigida falha de montagem causada por seletor do invólucro reescrito pelo HyperFrames; a composição agora se ancora no próprio SVG. A primeira imagem foi reavaliada como detalhe da toalha, e o contraponto da lembrança foi corrigido para evitar a sobreposição de dois rostos em opacidade alta.
 - O abraço tem braço frontal dedicado. As piscadas comprimem os olhos no próprio eixo. Para a boca, os tempos de palavras são filtrados por energia da onda PCM; as formas são aproximadas.
 - A escuta e a revisão de atuação e ritmo, do início ao fim em velocidade normal, ficam pendentes com João. A inspeção do agente é por quadros e dados.
+
+## MP4 renderizado
+
+- `out/miolonario-a-ultima-bronca-final.mp4`: H.264, 720 × 1280, 30 fps, 3.939 quadros, 131,300 s; faixa AAC de 131,300 s.
+- `verify-render.py` confirmou a presença das 28 falas no AAC no instante original, com correlação mínima de 0,99917 com o PCM. As duas pausas principais têm pico zero no trecho central testado.
+- FFmpeg decodificou o arquivo inteiro sem erro e `blackdetect` não encontrou tela preta por 0,1 s ou mais. Foram extraídos e inspecionados 18 quadros do MP4, da toalha à assinatura.
