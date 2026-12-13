@@ -25,5 +25,6 @@ Preservar orientação solicitada mesmo quando regras antigas mencionarem soment
 - 2D Motion (Motion Editorial): motion design editorial, tipografia, gráficos, mapas e montagem.
 - 3D (Cinematic 3D): personagens e cenários tridimensionais com direção cinematográfica.
 - 2D Rig (Character Motion): animação 2D de personagens articulados e cenários ilustrados. Ler [manual técnico](CHARACTER-MOTION.md) antes de implementar. Primeiro validar o teste de cinco segundos.
+- WorldStage 3D: personagens SVG 2D articulados em ambientes tridimensionais, com câmera em perspectiva. Ver [guia técnico e protótipo](direcao/WORLDSTAGE-3D.md).
 
 Direção obrigatória: [PROCESSO](direcao/PROCESSO.md), [IDENTIDADE](direcao/IDENTIDADE.md), [QA](direcao/RUBRICA-QA.md), [APRENDIZADOS](direcao/APRENDIZADOS.md). Guias: [2D Rig](direcao/2D-RIG.md), [3D](direcao/3D.md), [2D Motion](direcao/2D-MOTION.md).

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>WorldStage 3D — teste de articulação</title>
+  <style>
+    body { margin: 0; background: #c7d9d8; }
+    #worldstage { position: relative; width: 720px; height: 1280px; overflow: hidden; }
+    #stage-canvas { display: block; }
+  </style>
+  <script src="assets/runtime/gsap.min.js"></script>
+</head>
+<body>
+  <main id="worldstage" data-composition-id="worldstage" data-width="720" data-height="1280"
+    data-fps="30" data-start="0" data-duration="5">
+    <canvas id="stage-canvas" class="clip" width="720" height="1280" data-start="0"
+      data-duration="5" data-track-index="0" data-track-kind="graphics"></canvas>
+  </main>
+  <script type="module" src="shot.mjs"></script>
+</body>
+</html>
