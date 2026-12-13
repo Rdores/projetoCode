@@ -1,0 +1,12 @@
+{
+  "episodio": "A Última Bronca",
+  "entrada": "../index.html",
+  "audio_validado": {
+    "falas": 28,
+    "duracao_s": 131.294,
+    "metodo": "PCM dos cinco WAVs comparado com cada recorte da referência; todas as lacunas verificadas como silêncio digital"
+  },
+  "video": { "largura": 720, "altura": 1280, "fps": 30 },
+  "fonte_dos_cues": "../manifesto-audio.json",
+  "revisao_humana": "pendente"
+}

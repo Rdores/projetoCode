@@ -1,0 +1,47 @@
+<template>
+  <div id="bronca-art" data-composition-id="bronca-film" data-width="720" data-height="1280">
+    <style>
+      #bronca-art { position: absolute; inset: 0; background: #182e42; }
+      #bronca-art svg { display: block; width: 720px; height: 1280px; }
+      #bronca-art text { font-family: Georgia, serif; text-anchor: middle; }
+    </style>
+    <svg id="bronca-stage" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <radialGradient id="night-surface" cx=".52" cy=".67" r=".76">
+          <stop stop-color="#365c66"/><stop offset=".67" stop-color="#20374c"/><stop offset="1" stop-color="#121e33"/>
+        </radialGradient>
+        <radialGradient id="memory-tone">
+          <stop stop-color="#ecc190" stop-opacity=".4"/><stop offset="1" stop-color="#df9667" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="720" height="1280" fill="url(#night-surface)"/>
+      <g id="bronca-camera" data-layout-allow-overflow>
+        <g id="mesh-lines" fill="none" stroke="#8bc5c4" stroke-width="1.3"></g>
+        <path id="memory-trail" fill="none" stroke="#f3cb85" stroke-linecap="round" stroke-width="3"/>
+        <g id="past-room"></g><g id="present-room"></g>
+        <ellipse id="warm-memory" fill="url(#memory-tone)" cx="350" cy="754" rx="430" ry="432"/>
+        <g id="wet-towel"></g>
+        <g id="lucia-actor"></g><g id="teen-actor"></g><g id="adult-actor"></g><g id="son-actor"></g>
+        <g id="embrace-hand" stroke="#182724" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <path fill="#dca076" d="M0 0Q17 4 31 20L43 34Q45 42 33 45L16 37Q1 30-9 20Z"/>
+          <path fill="#738c86" d="M-13-10Q-21 0-16 14L-3 25Q8 23 15 10L2-6Q-4-12-13-10Z"/>
+          <path fill="none" stroke="#bc7f5f" stroke-width="1.5" d="M30 34l7 5m-10-2 6 5"/>
+        </g>
+      </g>
+      <g id="year-title" fill="#fff1d5" text-anchor="middle">
+        <rect x="155" y="180" width="410" height="94" rx="46" fill="#253139" opacity=".92"/>
+        <text x="360" y="239" font-size="38" letter-spacing="5">1 DIA</text>
+      </g>
+      <g id="philosophy-title" fill="#fff0d5" text-anchor="middle">
+        <path d="M308 270h104" stroke="#dfb977" stroke-width="2"/>
+        <text x="360" y="318" font-size="29" letter-spacing="4">MARTIN HEIDEGGER</text>
+        <text x="360" y="364" font-size="32">SER-COM-OS-OUTROS</text>
+      </g>
+      <g id="bronca-signature" fill="#faecd2" text-anchor="middle">
+        <path d="M318 581h84M318 690h84" stroke="#d3a96b" stroke-width="2"/>
+        <text x="350" y="654" font-size="51" letter-spacing="3">MIOLONÁRIO</text>
+      </g>
+    </svg>
+    <script src="compositions/film.js"></script>
+  </div>
+</template>

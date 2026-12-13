@@ -1,0 +1,15 @@
+{
+  "originais_do_episodio": {
+    "../assets/characters.js": ["Dona Lúcia", "Gabriel adolescente", "Gabriel adulto", "Filho de Gabriel"],
+    "../assets/scenery.js": ["Quarto no passado", "Quarto no presente", "Toalha e mancha"],
+    "../compositions/film.html": ["Malha", "Luz de memória", "Assinatura tipográfica", "Braço frontal do abraço"],
+    "../compositions/film.js": ["Deformação da malha", "Ondulação residual", "Câmera", "Cues de atuação"]
+  },
+  "referencia_visual": "../../../personagens/miolonario/miolonario-rig.svg",
+  "audio": "../audio/referencia.wav",
+  "biblioteca": {
+    "arquivo": "../assets/gsap.min.js",
+    "versao": "3.15.1",
+    "origem": "npm:gsap@3.15.1"
+  }
+}
