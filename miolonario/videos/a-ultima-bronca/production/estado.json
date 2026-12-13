@@ -1,6 +1,18 @@
 {
   "episodio": "A Última Bronca",
   "entrada": "../index.html",
+  "edicao_de_ritmo_e_som": {
+    "versao": "v04",
+    "arquivo": "../../../../out/miolonario-a-ultima-bronca-v04.mp4",
+    "largura": 720,
+    "altura": 1280,
+    "fps": 30,
+    "quadros": 4074,
+    "duracao_s": 135.8,
+    "pausa_antes_de_L07_s": 7.5,
+    "sha256": "ecf1f4170a4d8128685ba17e6efea198b21a4eb9055f3db26033fca930a5b320",
+    "revisao_humana": "pendente"
+  },
   "revisao_de_continuidade": {
     "versao": "v03",
     "arquivo": "../../../../out/miolonario-a-ultima-bronca-v03.mp4",

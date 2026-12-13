@@ -1,5 +1,13 @@
 # QA — A Última Bronca
 
+## Ritmo, transições e som — v04
+
+- `out/miolonario-a-ultima-bronca-v04.mp4`: 135,800 s, 4.074 quadros, 720 × 1280, 30 fps, H.264/AAC. Referência original e manifesto preservados. A única alteração de duração acrescenta 4,5 s antes de L07: o intervalo sem diálogo passa de 3 a 7,5 s. As falas seguintes deslocam-se juntas e mantêm a duração e as amostras PCM originais.
+- O render parcial 15,5–25,2 s validou o som da transição e a chegada da fala adulta. Os cinco pulsos do contador foram identificados no AAC. O teste completo confirmou 28 falas com correlação mínima 0,99709 com a referência nos tempos da edição e correspondência do Foley nas duas pausas principais.
+- Foram inspecionados snapshots intermediários e 24 quadros do MP4. Amostras de 18,24–18,71 s e 23,15–23,43 s mostram a entrada e saída do plano alto pela máscara de luz. Aos 71,7–75,3 s, as linhas desenhadas indicam as depressões e o vínculo entre pai e filho. A malha deforma sob os vivos, não sob a memória.
+- Check sem erros. Avisos: pivôs durante a atuação e movimento global da câmera alta, área segura de plataformas para o contador e contraste de 2,6:1 num instante da entrada do primeiro número. O texto aparece inteiro no MP4. O contador completo foi amostrado nas cinco etapas. `npm test`: 31; engine: 18. FFmpeg decodificou o arquivo sem erro e não detectou tela preta ≥ 0,1 s.
+- Gate em velocidade normal e aprovação artística seguem pendentes. As versões anteriores foram preservadas.
+
 ## Revisão de continuidade — v03
 
 - Render completo: H.264/AAC, 720 × 1280, 30 fps, 3.939 quadros, 131,300 s. O manifesto e o WAV não mudaram; `verify-render.py` encontrou as 28 falas nos tempos originais, com correlação mínima de 0,99917, e silêncio no centro das duas pausas principais.

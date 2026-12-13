@@ -76,8 +76,9 @@ for pause in manifest["pausas_de_montagem"]:
     lo, hi = round(a * 24000), round(b * 24000)
     peak = float(np.max(np.abs(exported[lo:hi])))
     if edit:
-        reference_peak = np.max(np.abs(foley[lo:hi]))
-        assert reference_peak > .01 and abs(peak-reference_peak) < .04, (pause["apos"], peak)
+        source, mixed = foley[lo:hi], exported[lo:hi]
+        alignment = float(np.dot(source, mixed) / (np.linalg.norm(source) * np.linalg.norm(mixed)))
+        assert peak > .01 and alignment > .95, (pause["apos"], peak, alignment)
     else:
         assert peak < .001, (pause["apos"], peak)
     silences.append(peak)
