@@ -1,5 +1,13 @@
 # QA — A Última Bronca
 
+## Revisão de continuidade — v03
+
+- Render completo: H.264/AAC, 720 × 1280, 30 fps, 3.939 quadros, 131,300 s. O manifesto e o WAV não mudaram; `verify-render.py` encontrou as 28 falas nos tempos originais, com correlação mínima de 0,99917, e silêncio no centro das duas pausas principais.
+- Revisados o render parcial de 15,58–19,23 s, snapshots intermediários e 24 quadros extraídos da entrega. Às 16,2–17,5 s estão visíveis o apoio no colchão, a subida das pernas e a cabeça chegando ao travesseiro; a troca para o alto acontece depois. Em 25,58–29,88 s o close de Gabriel permanece contínuo sob a lembrança. Em 50,81–54,95 s vê-se a aproximação, o contato e a soltura dos mesmos rigs.
+- `npm test`: 31; testes de engine: 18. Check sem erros. Os cinco avisos são de layout: três sobre a trajetória de partes da pose deitada (cabeça e pés se deslocam com as articulações), um sobre a extensão do cenário dentro da máscara da lembrança e um sobre a margem do contador no TikTok. O contador está inteiro na imagem sem interface.
+- A busca fora de ordem preservou as mesmas poses nos oito pontos comparados. Cinco capturas apresentaram diferenças localizadas de rasterização nas bordas de linhas ou texto, sem mudança de pose ou enquadramento. Cinco alvos de braço conservaram os comprimentos 68/60. O FFmpeg decodificou todo o vídeo sem encontrar trecho preto ≥ 0,1 s.
+- Aprovação artística em velocidade normal segue pendente. As versões anteriores em `out/` foram preservadas.
+
 ## Reconstrução cinematográfica — v02
 
 - `out/miolonario-a-ultima-bronca-v02.mp4`: H.264/AAC, 720 × 1280, 30 fps, 3.939 quadros, 131,300 s. A primeira versão e o manifesto foram conferidos sem alterações.
