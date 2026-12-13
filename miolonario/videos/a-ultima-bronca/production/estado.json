@@ -6,6 +6,13 @@
     "arquivo": "../../../../out/miolonario-a-ultima-bronca-v02.mp4",
     "storyboard": "storyboard-v2.md",
     "aprendizados": "LEARNINGS.md",
+    "qa": "qa-report.md",
+    "quadros": 3939,
+    "duracao_s": 131.3,
+    "largura": 720,
+    "altura": 1280,
+    "fps": 30,
+    "sha256": "1077a9750f0a20208083ae47bfb49b44078681e6b61e02a90c83d9b368df5a19",
     "revisao_humana": "pendente"
   },
   "audio_validado": {
