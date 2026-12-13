@@ -35,6 +35,7 @@ export function attach(hand,grip=[0,0],angle=0,scale=1){
 export function expression(name,intensity=1){
  const poses={neutral:[0,0,0],joy:[-8,0,1],sad:[12,0,-1],anger:[-18,-.3,-.5],surprise:[-20,.5,1],fear:[15,.4,-.5]};
  if(!poses[name])throw Error('Unknown expression');
- const [brow,eye,mouth]=poses[name].map(v=>v*clamp(intensity,0,1));
+ const strength=clamp(intensity,0,1);
+ const [brow,eye,mouth]=strength===0 ? poses.neutral : poses[name].map(v=>v*strength);
  return {brow,eye,mouth};
 }
