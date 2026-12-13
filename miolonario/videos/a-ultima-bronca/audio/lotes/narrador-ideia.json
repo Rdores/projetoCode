@@ -1,0 +1,955 @@
+{
+  "text": "Mas por que uma simples bronca pode fazer tanta falta?\n\nPara entender isso, precisamos conhecer uma ideia do filósofo alemão Martin Heidegger: o ser-com-os-outros.\n\nPara ele, nossa existência não acontece isoladamente. Desde o início, vivemos em um mundo compartilhado, onde nossas relações fazem parte da maneira como existimos.\n\nE existe algo fascinante nisso.\n\nÀs vezes, uma pessoa participa tanto da nossa vida que continua presente até na maneira como falamos, mesmo depois de partir.\n\nGabriel passou a adolescência querendo escapar das reclamações da mãe.",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese. Brazilian philosophical documentary, clear, reflective, conversational, moderate emotion; no advertising, trailer or lecturing tone. Articulate Martin Heidegger and ser-com-os-outros clearly and naturally. Speak the exact written wording in order, as separate takes with a clear quiet pause between paragraphs. Do not skip repeated lines or add any words.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "narrador-ideia.wav",
+  "duration": 37.89,
+  "duration_ms": 37890,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Mas",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": " por",
+      "start": 0.18,
+      "end": 0.54
+    },
+    {
+      "word": " que",
+      "start": 0.54,
+      "end": 0.74
+    },
+    {
+      "word": " uma",
+      "start": 0.74,
+      "end": 0.94
+    },
+    {
+      "word": " simples",
+      "start": 0.94,
+      "end": 1.42
+    },
+    {
+      "word": " bronca",
+      "start": 1.42,
+      "end": 2.02
+    },
+    {
+      "word": " pode",
+      "start": 2.02,
+      "end": 2.36
+    },
+    {
+      "word": " fazer",
+      "start": 2.36,
+      "end": 2.62
+    },
+    {
+      "word": " tanta",
+      "start": 2.62,
+      "end": 3.04
+    },
+    {
+      "word": " falta?",
+      "start": 3.04,
+      "end": 3.42
+    },
+    {
+      "word": " Para",
+      "start": 4.46,
+      "end": 4.66
+    },
+    {
+      "word": " entender",
+      "start": 4.66,
+      "end": 4.92
+    },
+    {
+      "word": " isso,",
+      "start": 4.92,
+      "end": 5.34
+    },
+    {
+      "word": " precisamos",
+      "start": 5.58,
+      "end": 6.0
+    },
+    {
+      "word": " conhecer",
+      "start": 6.0,
+      "end": 6.34
+    },
+    {
+      "word": " uma",
+      "start": 6.34,
+      "end": 6.62
+    },
+    {
+      "word": " ideia",
+      "start": 6.62,
+      "end": 6.9
+    },
+    {
+      "word": " do",
+      "start": 6.9,
+      "end": 7.16
+    },
+    {
+      "word": " filósofo",
+      "start": 7.16,
+      "end": 7.66
+    },
+    {
+      "word": " alemão",
+      "start": 7.66,
+      "end": 8.04
+    },
+    {
+      "word": " Martin",
+      "start": 8.04,
+      "end": 8.54
+    },
+    {
+      "word": " Heidegger,",
+      "start": 8.54,
+      "end": 9.16
+    },
+    {
+      "word": " o",
+      "start": 9.6,
+      "end": 9.74
+    },
+    {
+      "word": " ser",
+      "start": 9.74,
+      "end": 10.04
+    },
+    {
+      "word": " com",
+      "start": 10.04,
+      "end": 10.28
+    },
+    {
+      "word": " os",
+      "start": 10.28,
+      "end": 10.48
+    },
+    {
+      "word": " outros.",
+      "start": 10.48,
+      "end": 10.8
+    },
+    {
+      "word": " Para",
+      "start": 11.8,
+      "end": 12.12
+    },
+    {
+      "word": " ele,",
+      "start": 12.12,
+      "end": 12.42
+    },
+    {
+      "word": " nossa",
+      "start": 12.72,
+      "end": 12.84
+    },
+    {
+      "word": " existência",
+      "start": 12.84,
+      "end": 13.56
+    },
+    {
+      "word": " não",
+      "start": 13.56,
+      "end": 13.74
+    },
+    {
+      "word": " acontece",
+      "start": 13.74,
+      "end": 14.16
+    },
+    {
+      "word": " isoladamente.",
+      "start": 14.16,
+      "end": 14.92
+    },
+    {
+      "word": " Desde",
+      "start": 15.78,
+      "end": 15.92
+    },
+    {
+      "word": " o",
+      "start": 15.92,
+      "end": 16.16
+    },
+    {
+      "word": " início,",
+      "start": 16.16,
+      "end": 16.58
+    },
+    {
+      "word": " vivemos",
+      "start": 16.78,
+      "end": 17.1
+    },
+    {
+      "word": " em",
+      "start": 17.1,
+      "end": 17.24
+    },
+    {
+      "word": " um",
+      "start": 17.24,
+      "end": 17.36
+    },
+    {
+      "word": " mundo",
+      "start": 17.36,
+      "end": 17.6
+    },
+    {
+      "word": " compartilhado,",
+      "start": 17.6,
+      "end": 18.4
+    },
+    {
+      "word": " onde",
+      "start": 18.68,
+      "end": 18.86
+    },
+    {
+      "word": " nossas",
+      "start": 18.86,
+      "end": 19.16
+    },
+    {
+      "word": " relações",
+      "start": 19.16,
+      "end": 19.68
+    },
+    {
+      "word": " fazem",
+      "start": 19.68,
+      "end": 20.1
+    },
+    {
+      "word": " parte",
+      "start": 20.1,
+      "end": 20.5
+    },
+    {
+      "word": " da",
+      "start": 20.5,
+      "end": 20.68
+    },
+    {
+      "word": " maneira",
+      "start": 20.68,
+      "end": 20.98
+    },
+    {
+      "word": " como",
+      "start": 20.98,
+      "end": 21.26
+    },
+    {
+      "word": " existimos,",
+      "start": 21.26,
+      "end": 21.82
+    },
+    {
+      "word": " e",
+      "start": 22.24,
+      "end": 22.86
+    },
+    {
+      "word": " existe",
+      "start": 22.86,
+      "end": 23.18
+    },
+    {
+      "word": " algo",
+      "start": 23.18,
+      "end": 23.44
+    },
+    {
+      "word": " fascinante",
+      "start": 23.44,
+      "end": 24.18
+    },
+    {
+      "word": " nisso.",
+      "start": 24.18,
+      "end": 24.5
+    },
+    {
+      "word": " Às",
+      "start": 25.46,
+      "end": 25.82
+    },
+    {
+      "word": " vezes,",
+      "start": 25.82,
+      "end": 26.06
+    },
+    {
+      "word": " uma",
+      "start": 26.3,
+      "end": 26.42
+    },
+    {
+      "word": " pessoa",
+      "start": 26.42,
+      "end": 26.74
+    },
+    {
+      "word": " participa",
+      "start": 26.74,
+      "end": 27.4
+    },
+    {
+      "word": " tanto",
+      "start": 27.4,
+      "end": 27.82
+    },
+    {
+      "word": " da",
+      "start": 27.82,
+      "end": 27.96
+    },
+    {
+      "word": " nossa",
+      "start": 27.96,
+      "end": 28.22
+    },
+    {
+      "word": " vida,",
+      "start": 28.22,
+      "end": 28.58
+    },
+    {
+      "word": " que",
+      "start": 29.08,
+      "end": 29.2
+    },
+    {
+      "word": " continua",
+      "start": 29.2,
+      "end": 29.62
+    },
+    {
+      "word": " presente",
+      "start": 29.62,
+      "end": 29.98
+    },
+    {
+      "word": " até",
+      "start": 29.98,
+      "end": 30.48
+    },
+    {
+      "word": " na",
+      "start": 30.48,
+      "end": 30.62
+    },
+    {
+      "word": " maneira",
+      "start": 30.62,
+      "end": 30.88
+    },
+    {
+      "word": " como",
+      "start": 30.88,
+      "end": 31.18
+    },
+    {
+      "word": " falamos,",
+      "start": 31.18,
+      "end": 31.68
+    },
+    {
+      "word": " mesmo",
+      "start": 32.06,
+      "end": 32.32
+    },
+    {
+      "word": " depois",
+      "start": 32.32,
+      "end": 32.72
+    },
+    {
+      "word": " de",
+      "start": 32.72,
+      "end": 32.9
+    },
+    {
+      "word": " partir.",
+      "start": 32.9,
+      "end": 33.22
+    },
+    {
+      "word": " Gabriel",
+      "start": 34.2,
+      "end": 34.56
+    },
+    {
+      "word": " passou",
+      "start": 34.56,
+      "end": 34.96
+    },
+    {
+      "word": " a",
+      "start": 34.96,
+      "end": 35.18
+    },
+    {
+      "word": " adolescência",
+      "start": 35.18,
+      "end": 35.92
+    },
+    {
+      "word": " querendo",
+      "start": 35.92,
+      "end": 36.28
+    },
+    {
+      "word": " escapar",
+      "start": 36.28,
+      "end": 36.7
+    },
+    {
+      "word": " das",
+      "start": 36.7,
+      "end": 36.94
+    },
+    {
+      "word": " reclamações",
+      "start": 36.94,
+      "end": 37.52
+    },
+    {
+      "word": " da",
+      "start": 37.52,
+      "end": 37.64
+    },
+    {
+      "word": " mãe.",
+      "start": 37.64,
+      "end": 37.86
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.42,
+      "text": " Mas por que uma simples bronca pode fazer tanta falta?",
+      "words": [
+        {
+          "word": " Mas",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": " por",
+          "start": 0.18,
+          "end": 0.54
+        },
+        {
+          "word": " que",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "word": " uma",
+          "start": 0.74,
+          "end": 0.94
+        },
+        {
+          "word": " simples",
+          "start": 0.94,
+          "end": 1.42
+        },
+        {
+          "word": " bronca",
+          "start": 1.42,
+          "end": 2.02
+        },
+        {
+          "word": " pode",
+          "start": 2.02,
+          "end": 2.36
+        },
+        {
+          "word": " fazer",
+          "start": 2.36,
+          "end": 2.62
+        },
+        {
+          "word": " tanta",
+          "start": 2.62,
+          "end": 3.04
+        },
+        {
+          "word": " falta?",
+          "start": 3.04,
+          "end": 3.42
+        }
+      ]
+    },
+    {
+      "start": 4.46,
+      "end": 9.16,
+      "text": " Para entender isso, precisamos conhecer uma ideia do filósofo alemão Martin Heidegger,",
+      "words": [
+        {
+          "word": " Para",
+          "start": 4.46,
+          "end": 4.66
+        },
+        {
+          "word": " entender",
+          "start": 4.66,
+          "end": 4.92
+        },
+        {
+          "word": " isso,",
+          "start": 4.92,
+          "end": 5.34
+        },
+        {
+          "word": " precisamos",
+          "start": 5.58,
+          "end": 6.0
+        },
+        {
+          "word": " conhecer",
+          "start": 6.0,
+          "end": 6.34
+        },
+        {
+          "word": " uma",
+          "start": 6.34,
+          "end": 6.62
+        },
+        {
+          "word": " ideia",
+          "start": 6.62,
+          "end": 6.9
+        },
+        {
+          "word": " do",
+          "start": 6.9,
+          "end": 7.16
+        },
+        {
+          "word": " filósofo",
+          "start": 7.16,
+          "end": 7.66
+        },
+        {
+          "word": " alemão",
+          "start": 7.66,
+          "end": 8.04
+        },
+        {
+          "word": " Martin",
+          "start": 8.04,
+          "end": 8.54
+        },
+        {
+          "word": " Heidegger,",
+          "start": 8.54,
+          "end": 9.16
+        }
+      ]
+    },
+    {
+      "start": 9.6,
+      "end": 10.8,
+      "text": " o ser com os outros.",
+      "words": [
+        {
+          "word": " o",
+          "start": 9.6,
+          "end": 9.74
+        },
+        {
+          "word": " ser",
+          "start": 9.74,
+          "end": 10.04
+        },
+        {
+          "word": " com",
+          "start": 10.04,
+          "end": 10.28
+        },
+        {
+          "word": " os",
+          "start": 10.28,
+          "end": 10.48
+        },
+        {
+          "word": " outros.",
+          "start": 10.48,
+          "end": 10.8
+        }
+      ]
+    },
+    {
+      "start": 11.8,
+      "end": 14.92,
+      "text": " Para ele, nossa existência não acontece isoladamente.",
+      "words": [
+        {
+          "word": " Para",
+          "start": 11.8,
+          "end": 12.12
+        },
+        {
+          "word": " ele,",
+          "start": 12.12,
+          "end": 12.42
+        },
+        {
+          "word": " nossa",
+          "start": 12.72,
+          "end": 12.84
+        },
+        {
+          "word": " existência",
+          "start": 12.84,
+          "end": 13.56
+        },
+        {
+          "word": " não",
+          "start": 13.56,
+          "end": 13.74
+        },
+        {
+          "word": " acontece",
+          "start": 13.74,
+          "end": 14.16
+        },
+        {
+          "word": " isoladamente.",
+          "start": 14.16,
+          "end": 14.92
+        }
+      ]
+    },
+    {
+      "start": 15.78,
+      "end": 20.98,
+      "text": " Desde o início, vivemos em um mundo compartilhado, onde nossas relações fazem parte da maneira",
+      "words": [
+        {
+          "word": " Desde",
+          "start": 15.78,
+          "end": 15.92
+        },
+        {
+          "word": " o",
+          "start": 15.92,
+          "end": 16.16
+        },
+        {
+          "word": " início,",
+          "start": 16.16,
+          "end": 16.58
+        },
+        {
+          "word": " vivemos",
+          "start": 16.78,
+          "end": 17.1
+        },
+        {
+          "word": " em",
+          "start": 17.1,
+          "end": 17.24
+        },
+        {
+          "word": " um",
+          "start": 17.24,
+          "end": 17.36
+        },
+        {
+          "word": " mundo",
+          "start": 17.36,
+          "end": 17.6
+        },
+        {
+          "word": " compartilhado,",
+          "start": 17.6,
+          "end": 18.4
+        },
+        {
+          "word": " onde",
+          "start": 18.68,
+          "end": 18.86
+        },
+        {
+          "word": " nossas",
+          "start": 18.86,
+          "end": 19.16
+        },
+        {
+          "word": " relações",
+          "start": 19.16,
+          "end": 19.68
+        },
+        {
+          "word": " fazem",
+          "start": 19.68,
+          "end": 20.1
+        },
+        {
+          "word": " parte",
+          "start": 20.1,
+          "end": 20.5
+        },
+        {
+          "word": " da",
+          "start": 20.5,
+          "end": 20.68
+        },
+        {
+          "word": " maneira",
+          "start": 20.68,
+          "end": 20.98
+        }
+      ]
+    },
+    {
+      "start": 20.98,
+      "end": 24.5,
+      "text": " como existimos, e existe algo fascinante nisso.",
+      "words": [
+        {
+          "word": " como",
+          "start": 20.98,
+          "end": 21.26
+        },
+        {
+          "word": " existimos,",
+          "start": 21.26,
+          "end": 21.82
+        },
+        {
+          "word": " e",
+          "start": 22.24,
+          "end": 22.86
+        },
+        {
+          "word": " existe",
+          "start": 22.86,
+          "end": 23.18
+        },
+        {
+          "word": " algo",
+          "start": 23.18,
+          "end": 23.44
+        },
+        {
+          "word": " fascinante",
+          "start": 23.44,
+          "end": 24.18
+        },
+        {
+          "word": " nisso.",
+          "start": 24.18,
+          "end": 24.5
+        }
+      ]
+    },
+    {
+      "start": 25.5,
+      "end": 30.88,
+      "text": " Às vezes, uma pessoa participa tanto da nossa vida, que continua presente até na maneira",
+      "words": [
+        {
+          "word": " Às",
+          "start": 25.46,
+          "end": 25.82
+        },
+        {
+          "word": " vezes,",
+          "start": 25.82,
+          "end": 26.06
+        },
+        {
+          "word": " uma",
+          "start": 26.3,
+          "end": 26.42
+        },
+        {
+          "word": " pessoa",
+          "start": 26.42,
+          "end": 26.74
+        },
+        {
+          "word": " participa",
+          "start": 26.74,
+          "end": 27.4
+        },
+        {
+          "word": " tanto",
+          "start": 27.4,
+          "end": 27.82
+        },
+        {
+          "word": " da",
+          "start": 27.82,
+          "end": 27.96
+        },
+        {
+          "word": " nossa",
+          "start": 27.96,
+          "end": 28.22
+        },
+        {
+          "word": " vida,",
+          "start": 28.22,
+          "end": 28.58
+        },
+        {
+          "word": " que",
+          "start": 29.08,
+          "end": 29.2
+        },
+        {
+          "word": " continua",
+          "start": 29.2,
+          "end": 29.62
+        },
+        {
+          "word": " presente",
+          "start": 29.62,
+          "end": 29.98
+        },
+        {
+          "word": " até",
+          "start": 29.98,
+          "end": 30.48
+        },
+        {
+          "word": " na",
+          "start": 30.48,
+          "end": 30.62
+        },
+        {
+          "word": " maneira",
+          "start": 30.62,
+          "end": 30.88
+        }
+      ]
+    },
+    {
+      "start": 30.88,
+      "end": 33.22,
+      "text": " como falamos, mesmo depois de partir.",
+      "words": [
+        {
+          "word": " como",
+          "start": 30.88,
+          "end": 31.18
+        },
+        {
+          "word": " falamos,",
+          "start": 31.18,
+          "end": 31.68
+        },
+        {
+          "word": " mesmo",
+          "start": 32.06,
+          "end": 32.32
+        },
+        {
+          "word": " depois",
+          "start": 32.32,
+          "end": 32.72
+        },
+        {
+          "word": " de",
+          "start": 32.72,
+          "end": 32.9
+        },
+        {
+          "word": " partir.",
+          "start": 32.9,
+          "end": 33.22
+        }
+      ]
+    },
+    {
+      "start": 34.2,
+      "end": 37.86,
+      "text": " Gabriel passou a adolescência querendo escapar das reclamações da mãe.",
+      "words": [
+        {
+          "word": " Gabriel",
+          "start": 34.2,
+          "end": 34.56
+        },
+        {
+          "word": " passou",
+          "start": 34.56,
+          "end": 34.96
+        },
+        {
+          "word": " a",
+          "start": 34.96,
+          "end": 35.18
+        },
+        {
+          "word": " adolescência",
+          "start": 35.18,
+          "end": 35.92
+        },
+        {
+          "word": " querendo",
+          "start": 35.92,
+          "end": 36.28
+        },
+        {
+          "word": " escapar",
+          "start": 36.28,
+          "end": 36.7
+        },
+        {
+          "word": " das",
+          "start": 36.7,
+          "end": 36.94
+        },
+        {
+          "word": " reclamações",
+          "start": 36.94,
+          "end": 37.52
+        },
+        {
+          "word": " da",
+          "start": 37.52,
+          "end": 37.64
+        },
+        {
+          "word": " mãe.",
+          "start": 37.64,
+          "end": 37.86
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06"
+  ]
+}

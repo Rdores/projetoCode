@@ -1,0 +1,134 @@
+{
+  "text": "E agora... Dona Lúcia já nem sequer deforma o espaço-tempo.",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese. Brazilian philosophical documentary, clear, reflective, conversational, moderate emotion; no advertising, trailer or lecturing tone. Quiet, poetic and contemplative; a natural pause after agora, do not dramatize.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "narrador-espaco-tempo.wav",
+  "duration": 4.35,
+  "duration_ms": 4350,
+  "language": "pt",
+  "words": [
+    {
+      "word": " E",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "word": " agora,",
+      "start": 0.08,
+      "end": 0.5
+    },
+    {
+      "word": " dona",
+      "start": 0.88,
+      "end": 1.26
+    },
+    {
+      "word": " Lucia",
+      "start": 1.26,
+      "end": 1.76
+    },
+    {
+      "word": " já",
+      "start": 1.76,
+      "end": 2.1
+    },
+    {
+      "word": " nem",
+      "start": 2.1,
+      "end": 2.34
+    },
+    {
+      "word": " sequer",
+      "start": 2.34,
+      "end": 2.86
+    },
+    {
+      "word": " deforma",
+      "start": 2.86,
+      "end": 3.48
+    },
+    {
+      "word": " o",
+      "start": 3.48,
+      "end": 3.58
+    },
+    {
+      "word": " espaço",
+      "start": 3.58,
+      "end": 3.84
+    },
+    {
+      "word": " tempo.",
+      "start": 3.84,
+      "end": 4.26
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.26,
+      "text": " E agora, dona Lucia já nem sequer deforma o espaço tempo.",
+      "words": [
+        {
+          "word": " E",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": " agora,",
+          "start": 0.08,
+          "end": 0.5
+        },
+        {
+          "word": " dona",
+          "start": 0.88,
+          "end": 1.26
+        },
+        {
+          "word": " Lucia",
+          "start": 1.26,
+          "end": 1.76
+        },
+        {
+          "word": " já",
+          "start": 1.76,
+          "end": 2.1
+        },
+        {
+          "word": " nem",
+          "start": 2.1,
+          "end": 2.34
+        },
+        {
+          "word": " sequer",
+          "start": 2.34,
+          "end": 2.86
+        },
+        {
+          "word": " deforma",
+          "start": 2.86,
+          "end": 3.48
+        },
+        {
+          "word": " o",
+          "start": 3.48,
+          "end": 3.58
+        },
+        {
+          "word": " espaço",
+          "start": 3.58,
+          "end": 3.84
+        },
+        {
+          "word": " tempo.",
+          "start": 3.84,
+          "end": 4.26
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "N13"
+  ]
+}

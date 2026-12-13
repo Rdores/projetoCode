@@ -1,0 +1,163 @@
+{
+  "text": "Pô, pai Você reclama de tudo!\n\nPai? Que foi?\n\nE você ficava bravo?",
+  "voice": "Puck",
+  "style": "Brazilian Portuguese. Brazilian boy or preteen, youthful light timbre, spontaneous conversational timing, no baby talk or exaggerated pitch. First paragraph mildly annoyed, short natural vocative break after pai, speaking each written word clearly. Next, notice the father's face and become genuinely concerned. Last, natural curiosity. Speak the exact written wording in order, as separate takes with a clear quiet pause between paragraphs. Do not skip repeated lines or add any words.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "filho-de-gabriel.wav",
+  "duration": 7.48,
+  "duration_ms": 7480,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Pô,",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": " pai,",
+      "start": 0.52,
+      "end": 0.7
+    },
+    {
+      "word": " você",
+      "start": 1.4,
+      "end": 1.78
+    },
+    {
+      "word": " reclama",
+      "start": 1.78,
+      "end": 2.14
+    },
+    {
+      "word": " de",
+      "start": 2.14,
+      "end": 2.4
+    },
+    {
+      "word": " tudo,",
+      "start": 2.4,
+      "end": 2.94
+    },
+    {
+      "word": " pai,",
+      "start": 3.66,
+      "end": 4.08
+    },
+    {
+      "word": " que",
+      "start": 4.68,
+      "end": 4.84
+    },
+    {
+      "word": " foi?",
+      "start": 4.84,
+      "end": 5.12
+    },
+    {
+      "word": " E",
+      "start": 5.98,
+      "end": 6.2
+    },
+    {
+      "word": " você",
+      "start": 6.2,
+      "end": 6.46
+    },
+    {
+      "word": " ficava",
+      "start": 6.46,
+      "end": 6.8
+    },
+    {
+      "word": " bravo?",
+      "start": 6.8,
+      "end": 7.3
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.12,
+      "text": " Pô, pai, você reclama de tudo, pai, que foi?",
+      "words": [
+        {
+          "word": " Pô,",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "word": " pai,",
+          "start": 0.52,
+          "end": 0.7
+        },
+        {
+          "word": " você",
+          "start": 1.4,
+          "end": 1.78
+        },
+        {
+          "word": " reclama",
+          "start": 1.78,
+          "end": 2.14
+        },
+        {
+          "word": " de",
+          "start": 2.14,
+          "end": 2.4
+        },
+        {
+          "word": " tudo,",
+          "start": 2.4,
+          "end": 2.94
+        },
+        {
+          "word": " pai,",
+          "start": 3.66,
+          "end": 4.08
+        },
+        {
+          "word": " que",
+          "start": 4.68,
+          "end": 4.84
+        },
+        {
+          "word": " foi?",
+          "start": 4.84,
+          "end": 5.12
+        }
+      ]
+    },
+    {
+      "start": 5.98,
+      "end": 7.3,
+      "text": " E você ficava bravo?",
+      "words": [
+        {
+          "word": " E",
+          "start": 5.98,
+          "end": 6.2
+        },
+        {
+          "word": " você",
+          "start": 6.2,
+          "end": 6.46
+        },
+        {
+          "word": " ficava",
+          "start": 6.46,
+          "end": 6.8
+        },
+        {
+          "word": " bravo?",
+          "start": 6.8,
+          "end": 7.3
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "L12",
+    "L13",
+    "L14"
+  ]
+}

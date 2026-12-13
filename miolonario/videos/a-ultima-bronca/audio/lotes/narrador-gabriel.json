@@ -1,0 +1,954 @@
+{
+  "text": "Mas, quatorze anos depois, bastou abrir a boca para ouvir nela um pouco da voz que tanto queria silenciar.\n\nDona Lúcia já não estava ali. Mas havia deixado marcas que nem o tempo conseguiu apagar.\n\nE foi justamente ao ouvir a própria voz que Gabriel percebeu o quanto sentia falta da voz dela.\n\nPorque ele nunca quis realmente uma bronca.\n\nEle queria que sua mãe ainda estivesse viva para poder repreendê-lo.\n\nTalvez você também carregue, sem perceber, um pouco das pessoas que fazem parte da sua vida.",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese. Brazilian philosophical documentary, clear, reflective, conversational, moderate emotion; no advertising, trailer or lecturing tone. Tell Gabriel's discovery with restraint, ending with a gentle invitation to reflect. Speak the exact written wording in order, as separate takes with a clear quiet pause between paragraphs. Do not skip repeated lines or add any words.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "narrador-gabriel.wav",
+  "duration": 34.14,
+  "duration_ms": 34140,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Mas,",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": " 14",
+      "start": 0.24,
+      "end": 0.74
+    },
+    {
+      "word": " anos",
+      "start": 0.74,
+      "end": 1.04
+    },
+    {
+      "word": " depois,",
+      "start": 1.04,
+      "end": 1.52
+    },
+    {
+      "word": " bastou",
+      "start": 1.98,
+      "end": 2.32
+    },
+    {
+      "word": " a",
+      "start": 2.32,
+      "end": 2.38
+    },
+    {
+      "word": " abrir",
+      "start": 2.38,
+      "end": 2.6
+    },
+    {
+      "word": " a",
+      "start": 2.6,
+      "end": 2.84
+    },
+    {
+      "word": " boca",
+      "start": 2.84,
+      "end": 3.14
+    },
+    {
+      "word": " para",
+      "start": 3.14,
+      "end": 3.52
+    },
+    {
+      "word": " ouvir",
+      "start": 3.52,
+      "end": 3.94
+    },
+    {
+      "word": " nela",
+      "start": 3.94,
+      "end": 4.3
+    },
+    {
+      "word": " um",
+      "start": 4.3,
+      "end": 4.48
+    },
+    {
+      "word": " pouco",
+      "start": 4.48,
+      "end": 4.9
+    },
+    {
+      "word": " da",
+      "start": 4.9,
+      "end": 5.12
+    },
+    {
+      "word": " voz",
+      "start": 5.12,
+      "end": 5.4
+    },
+    {
+      "word": " que",
+      "start": 5.4,
+      "end": 5.74
+    },
+    {
+      "word": " tanto",
+      "start": 5.74,
+      "end": 6.22
+    },
+    {
+      "word": " queria",
+      "start": 6.22,
+      "end": 6.54
+    },
+    {
+      "word": " silenciar.",
+      "start": 6.54,
+      "end": 7.18
+    },
+    {
+      "word": " Dona",
+      "start": 7.78,
+      "end": 8.08
+    },
+    {
+      "word": " Lúcia",
+      "start": 8.08,
+      "end": 8.4
+    },
+    {
+      "word": " já",
+      "start": 8.4,
+      "end": 8.56
+    },
+    {
+      "word": " não",
+      "start": 8.56,
+      "end": 8.66
+    },
+    {
+      "word": " estava",
+      "start": 8.66,
+      "end": 8.92
+    },
+    {
+      "word": " ali,",
+      "start": 8.92,
+      "end": 9.14
+    },
+    {
+      "word": " mas",
+      "start": 9.78,
+      "end": 9.88
+    },
+    {
+      "word": " havia",
+      "start": 9.88,
+      "end": 10.12
+    },
+    {
+      "word": " deixado",
+      "start": 10.12,
+      "end": 10.6
+    },
+    {
+      "word": " marcas",
+      "start": 10.6,
+      "end": 11.1
+    },
+    {
+      "word": " que",
+      "start": 11.1,
+      "end": 11.38
+    },
+    {
+      "word": " nem",
+      "start": 11.38,
+      "end": 11.66
+    },
+    {
+      "word": " o",
+      "start": 11.66,
+      "end": 11.82
+    },
+    {
+      "word": " tempo",
+      "start": 11.82,
+      "end": 12.24
+    },
+    {
+      "word": " conseguiu",
+      "start": 12.24,
+      "end": 12.8
+    },
+    {
+      "word": " apagar.",
+      "start": 12.8,
+      "end": 13.16
+    },
+    {
+      "word": " E",
+      "start": 14.24,
+      "end": 14.36
+    },
+    {
+      "word": " foi",
+      "start": 14.36,
+      "end": 14.5
+    },
+    {
+      "word": " justamente",
+      "start": 14.5,
+      "end": 14.86
+    },
+    {
+      "word": " ao",
+      "start": 14.86,
+      "end": 15.3
+    },
+    {
+      "word": " ouvir",
+      "start": 15.3,
+      "end": 15.64
+    },
+    {
+      "word": " a",
+      "start": 15.64,
+      "end": 15.78
+    },
+    {
+      "word": " própria",
+      "start": 15.78,
+      "end": 16.18
+    },
+    {
+      "word": " voz",
+      "start": 16.18,
+      "end": 16.56
+    },
+    {
+      "word": " que",
+      "start": 16.56,
+      "end": 17.12
+    },
+    {
+      "word": " Gabriel",
+      "start": 17.12,
+      "end": 17.38
+    },
+    {
+      "word": " percebeu",
+      "start": 17.38,
+      "end": 18.08
+    },
+    {
+      "word": " quanto",
+      "start": 18.08,
+      "end": 18.54
+    },
+    {
+      "word": " sentir",
+      "start": 18.54,
+      "end": 19.04
+    },
+    {
+      "word": " a",
+      "start": 19.04,
+      "end": 19.24
+    },
+    {
+      "word": " falta",
+      "start": 19.24,
+      "end": 19.58
+    },
+    {
+      "word": " da",
+      "start": 19.58,
+      "end": 20.0
+    },
+    {
+      "word": " voz",
+      "start": 20.0,
+      "end": 20.28
+    },
+    {
+      "word": " dela,",
+      "start": 20.28,
+      "end": 20.64
+    },
+    {
+      "word": " porque",
+      "start": 21.34,
+      "end": 21.68
+    },
+    {
+      "word": " ele",
+      "start": 21.68,
+      "end": 21.84
+    },
+    {
+      "word": " nunca",
+      "start": 21.84,
+      "end": 22.14
+    },
+    {
+      "word": " quis",
+      "start": 22.14,
+      "end": 22.44
+    },
+    {
+      "word": " realmente",
+      "start": 22.44,
+      "end": 22.9
+    },
+    {
+      "word": " uma",
+      "start": 22.9,
+      "end": 23.16
+    },
+    {
+      "word": " bronca.",
+      "start": 23.16,
+      "end": 23.7
+    },
+    {
+      "word": " Ele",
+      "start": 24.4,
+      "end": 24.54
+    },
+    {
+      "word": " queria",
+      "start": 24.54,
+      "end": 24.84
+    },
+    {
+      "word": " que",
+      "start": 24.84,
+      "end": 24.98
+    },
+    {
+      "word": " sua",
+      "start": 24.98,
+      "end": 25.12
+    },
+    {
+      "word": " mãe",
+      "start": 25.12,
+      "end": 25.32
+    },
+    {
+      "word": " ainda",
+      "start": 25.32,
+      "end": 25.52
+    },
+    {
+      "word": " estivesse",
+      "start": 25.52,
+      "end": 25.84
+    },
+    {
+      "word": " viva",
+      "start": 25.84,
+      "end": 26.46
+    },
+    {
+      "word": " para",
+      "start": 26.46,
+      "end": 26.72
+    },
+    {
+      "word": " poder",
+      "start": 26.72,
+      "end": 27.08
+    },
+    {
+      "word": " repreender",
+      "start": 27.08,
+      "end": 27.56
+    },
+    {
+      "word": "-lo.",
+      "start": 27.56,
+      "end": 27.76
+    },
+    {
+      "word": " Talvez",
+      "start": 28.42,
+      "end": 28.98
+    },
+    {
+      "word": " você",
+      "start": 28.98,
+      "end": 29.32
+    },
+    {
+      "word": " também",
+      "start": 29.32,
+      "end": 29.62
+    },
+    {
+      "word": " carregue,",
+      "start": 29.62,
+      "end": 30.36
+    },
+    {
+      "word": " sem",
+      "start": 30.36,
+      "end": 30.56
+    },
+    {
+      "word": " perceber,",
+      "start": 30.56,
+      "end": 31.02
+    },
+    {
+      "word": " um",
+      "start": 31.46,
+      "end": 31.6
+    },
+    {
+      "word": " pouco",
+      "start": 31.6,
+      "end": 31.86
+    },
+    {
+      "word": " das",
+      "start": 31.86,
+      "end": 32.1
+    },
+    {
+      "word": " pessoas",
+      "start": 32.1,
+      "end": 32.5
+    },
+    {
+      "word": " que",
+      "start": 32.5,
+      "end": 32.72
+    },
+    {
+      "word": " fazem",
+      "start": 32.72,
+      "end": 32.96
+    },
+    {
+      "word": " parte",
+      "start": 32.96,
+      "end": 33.36
+    },
+    {
+      "word": " da",
+      "start": 33.36,
+      "end": 33.58
+    },
+    {
+      "word": " sua",
+      "start": 33.58,
+      "end": 33.72
+    },
+    {
+      "word": " vida.",
+      "start": 33.72,
+      "end": 34.04
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.18,
+      "text": " Mas, 14 anos depois, bastou a abrir a boca para ouvir nela um pouco da voz que tanto queria silenciar.",
+      "words": [
+        {
+          "word": " Mas,",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": " 14",
+          "start": 0.24,
+          "end": 0.74
+        },
+        {
+          "word": " anos",
+          "start": 0.74,
+          "end": 1.04
+        },
+        {
+          "word": " depois,",
+          "start": 1.04,
+          "end": 1.52
+        },
+        {
+          "word": " bastou",
+          "start": 1.98,
+          "end": 2.32
+        },
+        {
+          "word": " a",
+          "start": 2.32,
+          "end": 2.38
+        },
+        {
+          "word": " abrir",
+          "start": 2.38,
+          "end": 2.6
+        },
+        {
+          "word": " a",
+          "start": 2.6,
+          "end": 2.84
+        },
+        {
+          "word": " boca",
+          "start": 2.84,
+          "end": 3.14
+        },
+        {
+          "word": " para",
+          "start": 3.14,
+          "end": 3.52
+        },
+        {
+          "word": " ouvir",
+          "start": 3.52,
+          "end": 3.94
+        },
+        {
+          "word": " nela",
+          "start": 3.94,
+          "end": 4.3
+        },
+        {
+          "word": " um",
+          "start": 4.3,
+          "end": 4.48
+        },
+        {
+          "word": " pouco",
+          "start": 4.48,
+          "end": 4.9
+        },
+        {
+          "word": " da",
+          "start": 4.9,
+          "end": 5.12
+        },
+        {
+          "word": " voz",
+          "start": 5.12,
+          "end": 5.4
+        },
+        {
+          "word": " que",
+          "start": 5.4,
+          "end": 5.74
+        },
+        {
+          "word": " tanto",
+          "start": 5.74,
+          "end": 6.22
+        },
+        {
+          "word": " queria",
+          "start": 6.22,
+          "end": 6.54
+        },
+        {
+          "word": " silenciar.",
+          "start": 6.54,
+          "end": 7.18
+        }
+      ]
+    },
+    {
+      "start": 7.78,
+      "end": 13.16,
+      "text": " Dona Lúcia já não estava ali, mas havia deixado marcas que nem o tempo conseguiu apagar.",
+      "words": [
+        {
+          "word": " Dona",
+          "start": 7.78,
+          "end": 8.08
+        },
+        {
+          "word": " Lúcia",
+          "start": 8.08,
+          "end": 8.4
+        },
+        {
+          "word": " já",
+          "start": 8.4,
+          "end": 8.56
+        },
+        {
+          "word": " não",
+          "start": 8.56,
+          "end": 8.66
+        },
+        {
+          "word": " estava",
+          "start": 8.66,
+          "end": 8.92
+        },
+        {
+          "word": " ali,",
+          "start": 8.92,
+          "end": 9.14
+        },
+        {
+          "word": " mas",
+          "start": 9.78,
+          "end": 9.88
+        },
+        {
+          "word": " havia",
+          "start": 9.88,
+          "end": 10.12
+        },
+        {
+          "word": " deixado",
+          "start": 10.12,
+          "end": 10.6
+        },
+        {
+          "word": " marcas",
+          "start": 10.6,
+          "end": 11.1
+        },
+        {
+          "word": " que",
+          "start": 11.1,
+          "end": 11.38
+        },
+        {
+          "word": " nem",
+          "start": 11.38,
+          "end": 11.66
+        },
+        {
+          "word": " o",
+          "start": 11.66,
+          "end": 11.82
+        },
+        {
+          "word": " tempo",
+          "start": 11.82,
+          "end": 12.24
+        },
+        {
+          "word": " conseguiu",
+          "start": 12.24,
+          "end": 12.8
+        },
+        {
+          "word": " apagar.",
+          "start": 12.8,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "start": 14.24,
+      "end": 20.64,
+      "text": " E foi justamente ao ouvir a própria voz que Gabriel percebeu quanto sentir a falta da voz dela,",
+      "words": [
+        {
+          "word": " E",
+          "start": 14.24,
+          "end": 14.36
+        },
+        {
+          "word": " foi",
+          "start": 14.36,
+          "end": 14.5
+        },
+        {
+          "word": " justamente",
+          "start": 14.5,
+          "end": 14.86
+        },
+        {
+          "word": " ao",
+          "start": 14.86,
+          "end": 15.3
+        },
+        {
+          "word": " ouvir",
+          "start": 15.3,
+          "end": 15.64
+        },
+        {
+          "word": " a",
+          "start": 15.64,
+          "end": 15.78
+        },
+        {
+          "word": " própria",
+          "start": 15.78,
+          "end": 16.18
+        },
+        {
+          "word": " voz",
+          "start": 16.18,
+          "end": 16.56
+        },
+        {
+          "word": " que",
+          "start": 16.56,
+          "end": 17.12
+        },
+        {
+          "word": " Gabriel",
+          "start": 17.12,
+          "end": 17.38
+        },
+        {
+          "word": " percebeu",
+          "start": 17.38,
+          "end": 18.08
+        },
+        {
+          "word": " quanto",
+          "start": 18.08,
+          "end": 18.54
+        },
+        {
+          "word": " sentir",
+          "start": 18.54,
+          "end": 19.04
+        },
+        {
+          "word": " a",
+          "start": 19.04,
+          "end": 19.24
+        },
+        {
+          "word": " falta",
+          "start": 19.24,
+          "end": 19.58
+        },
+        {
+          "word": " da",
+          "start": 19.58,
+          "end": 20.0
+        },
+        {
+          "word": " voz",
+          "start": 20.0,
+          "end": 20.28
+        },
+        {
+          "word": " dela,",
+          "start": 20.28,
+          "end": 20.64
+        }
+      ]
+    },
+    {
+      "start": 21.34,
+      "end": 23.7,
+      "text": " porque ele nunca quis realmente uma bronca.",
+      "words": [
+        {
+          "word": " porque",
+          "start": 21.34,
+          "end": 21.68
+        },
+        {
+          "word": " ele",
+          "start": 21.68,
+          "end": 21.84
+        },
+        {
+          "word": " nunca",
+          "start": 21.84,
+          "end": 22.14
+        },
+        {
+          "word": " quis",
+          "start": 22.14,
+          "end": 22.44
+        },
+        {
+          "word": " realmente",
+          "start": 22.44,
+          "end": 22.9
+        },
+        {
+          "word": " uma",
+          "start": 22.9,
+          "end": 23.16
+        },
+        {
+          "word": " bronca.",
+          "start": 23.16,
+          "end": 23.7
+        }
+      ]
+    },
+    {
+      "start": 24.4,
+      "end": 27.76,
+      "text": " Ele queria que sua mãe ainda estivesse viva para poder repreender-lo.",
+      "words": [
+        {
+          "word": " Ele",
+          "start": 24.4,
+          "end": 24.54
+        },
+        {
+          "word": " queria",
+          "start": 24.54,
+          "end": 24.84
+        },
+        {
+          "word": " que",
+          "start": 24.84,
+          "end": 24.98
+        },
+        {
+          "word": " sua",
+          "start": 24.98,
+          "end": 25.12
+        },
+        {
+          "word": " mãe",
+          "start": 25.12,
+          "end": 25.32
+        },
+        {
+          "word": " ainda",
+          "start": 25.32,
+          "end": 25.52
+        },
+        {
+          "word": " estivesse",
+          "start": 25.52,
+          "end": 25.84
+        },
+        {
+          "word": " viva",
+          "start": 25.84,
+          "end": 26.46
+        },
+        {
+          "word": " para",
+          "start": 26.46,
+          "end": 26.72
+        },
+        {
+          "word": " poder",
+          "start": 26.72,
+          "end": 27.08
+        },
+        {
+          "word": " repreender",
+          "start": 27.08,
+          "end": 27.56
+        },
+        {
+          "word": "-lo.",
+          "start": 27.56,
+          "end": 27.76
+        }
+      ]
+    },
+    {
+      "start": 28.42,
+      "end": 34.04,
+      "text": " Talvez você também carregue, sem perceber, um pouco das pessoas que fazem parte da sua vida.",
+      "words": [
+        {
+          "word": " Talvez",
+          "start": 28.42,
+          "end": 28.98
+        },
+        {
+          "word": " você",
+          "start": 28.98,
+          "end": 29.32
+        },
+        {
+          "word": " também",
+          "start": 29.32,
+          "end": 29.62
+        },
+        {
+          "word": " carregue,",
+          "start": 29.62,
+          "end": 30.36
+        },
+        {
+          "word": " sem",
+          "start": 30.36,
+          "end": 30.56
+        },
+        {
+          "word": " perceber,",
+          "start": 30.56,
+          "end": 31.02
+        },
+        {
+          "word": " um",
+          "start": 31.46,
+          "end": 31.6
+        },
+        {
+          "word": " pouco",
+          "start": 31.6,
+          "end": 31.86
+        },
+        {
+          "word": " das",
+          "start": 31.86,
+          "end": 32.1
+        },
+        {
+          "word": " pessoas",
+          "start": 32.1,
+          "end": 32.5
+        },
+        {
+          "word": " que",
+          "start": 32.5,
+          "end": 32.72
+        },
+        {
+          "word": " fazem",
+          "start": 32.72,
+          "end": 32.96
+        },
+        {
+          "word": " parte",
+          "start": 32.96,
+          "end": 33.36
+        },
+        {
+          "word": " da",
+          "start": 33.36,
+          "end": 33.58
+        },
+        {
+          "word": " sua",
+          "start": 33.58,
+          "end": 33.72
+        },
+        {
+          "word": " vida.",
+          "start": 33.72,
+          "end": 34.04
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "N11",
+    "N12"
+  ]
+}

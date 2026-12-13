@@ -1,0 +1,266 @@
+{
+  "text": "É que... minha mãe falava a mesma coisa.\n\nFicava. Muito.\n\nUma vez, eu disse que queria passar um dia sem ouvir a voz dela.",
+  "voice": "Orus",
+  "style": "Brazilian Portuguese. Brazilian thirty-year-old father, conversational adult timbre, warm and natural, no theatricality. First paragraph: unexpectedly moved by a memory. Second: brief, small sad smile. Third: intimate and regretful, without melodrama. Speak the exact written wording in order, as separate takes with a clear quiet pause between paragraphs. Do not skip repeated lines or add any words.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "gabriel-adulto-lembranca.wav",
+  "duration": 12.28,
+  "duration_ms": 12280,
+  "language": "pt",
+  "words": [
+    {
+      "word": " É",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "word": " que",
+      "start": 0.16,
+      "end": 0.38
+    },
+    {
+      "word": " minha",
+      "start": 0.38,
+      "end": 1.58
+    },
+    {
+      "word": " mãe",
+      "start": 1.58,
+      "end": 1.78
+    },
+    {
+      "word": " falava",
+      "start": 1.78,
+      "end": 2.16
+    },
+    {
+      "word": " a",
+      "start": 2.16,
+      "end": 2.34
+    },
+    {
+      "word": " mesma",
+      "start": 2.34,
+      "end": 2.46
+    },
+    {
+      "word": " coisa,",
+      "start": 2.46,
+      "end": 2.98
+    },
+    {
+      "word": " ficava",
+      "start": 3.52,
+      "end": 5.84
+    },
+    {
+      "word": " muito,",
+      "start": 5.84,
+      "end": 7.18
+    },
+    {
+      "word": " uma",
+      "start": 8.36,
+      "end": 8.84
+    },
+    {
+      "word": " vez",
+      "start": 8.84,
+      "end": 9.04
+    },
+    {
+      "word": " eu",
+      "start": 9.04,
+      "end": 9.4
+    },
+    {
+      "word": " disse",
+      "start": 9.4,
+      "end": 9.5
+    },
+    {
+      "word": " que",
+      "start": 9.5,
+      "end": 9.7
+    },
+    {
+      "word": " queria",
+      "start": 9.7,
+      "end": 9.9
+    },
+    {
+      "word": " passar",
+      "start": 9.9,
+      "end": 10.12
+    },
+    {
+      "word": " um",
+      "start": 10.12,
+      "end": 10.46
+    },
+    {
+      "word": " dia",
+      "start": 10.46,
+      "end": 10.64
+    },
+    {
+      "word": " sem",
+      "start": 10.64,
+      "end": 10.92
+    },
+    {
+      "word": " ouvir",
+      "start": 10.92,
+      "end": 11.18
+    },
+    {
+      "word": " a",
+      "start": 11.18,
+      "end": 11.26
+    },
+    {
+      "word": " voz",
+      "start": 11.26,
+      "end": 11.48
+    },
+    {
+      "word": " dela.",
+      "start": 11.48,
+      "end": 11.74
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.74,
+      "text": " É que minha mãe falava a mesma coisa, ficava muito, uma vez eu disse que queria passar um dia sem ouvir a voz dela.",
+      "words": [
+        {
+          "word": " É",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "word": " que",
+          "start": 0.16,
+          "end": 0.38
+        },
+        {
+          "word": " minha",
+          "start": 0.38,
+          "end": 1.58
+        },
+        {
+          "word": " mãe",
+          "start": 1.58,
+          "end": 1.78
+        },
+        {
+          "word": " falava",
+          "start": 1.78,
+          "end": 2.16
+        },
+        {
+          "word": " a",
+          "start": 2.16,
+          "end": 2.34
+        },
+        {
+          "word": " mesma",
+          "start": 2.34,
+          "end": 2.46
+        },
+        {
+          "word": " coisa,",
+          "start": 2.46,
+          "end": 2.98
+        },
+        {
+          "word": " ficava",
+          "start": 3.52,
+          "end": 5.84
+        },
+        {
+          "word": " muito,",
+          "start": 5.84,
+          "end": 7.18
+        },
+        {
+          "word": " uma",
+          "start": 8.36,
+          "end": 8.84
+        },
+        {
+          "word": " vez",
+          "start": 8.84,
+          "end": 9.04
+        },
+        {
+          "word": " eu",
+          "start": 9.04,
+          "end": 9.4
+        },
+        {
+          "word": " disse",
+          "start": 9.4,
+          "end": 9.5
+        },
+        {
+          "word": " que",
+          "start": 9.5,
+          "end": 9.7
+        },
+        {
+          "word": " queria",
+          "start": 9.7,
+          "end": 9.9
+        },
+        {
+          "word": " passar",
+          "start": 9.9,
+          "end": 10.12
+        },
+        {
+          "word": " um",
+          "start": 10.12,
+          "end": 10.46
+        },
+        {
+          "word": " dia",
+          "start": 10.46,
+          "end": 10.64
+        },
+        {
+          "word": " sem",
+          "start": 10.64,
+          "end": 10.92
+        },
+        {
+          "word": " ouvir",
+          "start": 10.92,
+          "end": 11.18
+        },
+        {
+          "word": " a",
+          "start": 11.18,
+          "end": 11.26
+        },
+        {
+          "word": " voz",
+          "start": 11.26,
+          "end": 11.48
+        },
+        {
+          "word": " dela.",
+          "start": 11.48,
+          "end": 11.74
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "L08",
+    "L09",
+    "L10"
+  ]
+}

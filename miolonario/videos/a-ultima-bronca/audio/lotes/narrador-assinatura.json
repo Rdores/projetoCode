@@ -1,0 +1,94 @@
+{
+  "text": "Miolonário. Fique mais inteligente a cada dia.",
+  "voice": "Charon",
+  "style": "Brazilian Portuguese. Brazilian philosophical documentary, clear, reflective, conversational, moderate emotion; no advertising, trailer or lecturing tone. Short and confident, clean closing signature, no commercial delivery.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "narrador-assinatura.wav",
+  "duration": 3.8,
+  "duration_ms": 3800,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Miolonário,",
+      "start": 0.0,
+      "end": 0.74
+    },
+    {
+      "word": " fique",
+      "start": 1.14,
+      "end": 1.58
+    },
+    {
+      "word": " mais",
+      "start": 1.58,
+      "end": 1.98
+    },
+    {
+      "word": " inteligente",
+      "start": 1.98,
+      "end": 2.82
+    },
+    {
+      "word": " a",
+      "start": 2.82,
+      "end": 3.02
+    },
+    {
+      "word": " cada",
+      "start": 3.02,
+      "end": 3.38
+    },
+    {
+      "word": " dia.",
+      "start": 3.38,
+      "end": 3.68
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": " Miolonário, fique mais inteligente a cada dia.",
+      "words": [
+        {
+          "word": " Miolonário,",
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "word": " fique",
+          "start": 1.14,
+          "end": 1.58
+        },
+        {
+          "word": " mais",
+          "start": 1.58,
+          "end": 1.98
+        },
+        {
+          "word": " inteligente",
+          "start": 1.98,
+          "end": 2.82
+        },
+        {
+          "word": " a",
+          "start": 2.82,
+          "end": 3.02
+        },
+        {
+          "word": " cada",
+          "start": 3.02,
+          "end": 3.38
+        },
+        {
+          "word": " dia.",
+          "start": 3.38,
+          "end": 3.68
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "N14"
+  ]
+}

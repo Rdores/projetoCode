@@ -1,0 +1,114 @@
+{
+  "text": "Filho! Essa toalha molhada na cama de novo?",
+  "voice": "Orus",
+  "style": "Brazilian Portuguese. Brazilian thirty-year-old father, conversational adult timbre, warm and natural, no theatricality. Automatic everyday scolding, without aggression.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "gabriel-adulto-bronca.wav",
+  "duration": 2.88,
+  "duration_ms": 2880,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Filho,",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": " essa",
+      "start": 0.64,
+      "end": 0.86
+    },
+    {
+      "word": " toalha",
+      "start": 0.86,
+      "end": 1.26
+    },
+    {
+      "word": " é",
+      "start": 1.26,
+      "end": 1.28
+    },
+    {
+      "word": " molhada",
+      "start": 1.28,
+      "end": 1.66
+    },
+    {
+      "word": " na",
+      "start": 1.66,
+      "end": 1.78
+    },
+    {
+      "word": " cama",
+      "start": 1.78,
+      "end": 2.06
+    },
+    {
+      "word": " de",
+      "start": 2.06,
+      "end": 2.26
+    },
+    {
+      "word": " novo.",
+      "start": 2.26,
+      "end": 2.64
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.64,
+      "text": " Filho, essa toalha é molhada na cama de novo.",
+      "words": [
+        {
+          "word": " Filho,",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": " essa",
+          "start": 0.64,
+          "end": 0.86
+        },
+        {
+          "word": " toalha",
+          "start": 0.86,
+          "end": 1.26
+        },
+        {
+          "word": " é",
+          "start": 1.26,
+          "end": 1.28
+        },
+        {
+          "word": " molhada",
+          "start": 1.28,
+          "end": 1.66
+        },
+        {
+          "word": " na",
+          "start": 1.66,
+          "end": 1.78
+        },
+        {
+          "word": " cama",
+          "start": 1.78,
+          "end": 2.06
+        },
+        {
+          "word": " de",
+          "start": 2.06,
+          "end": 2.26
+        },
+        {
+          "word": " novo.",
+          "start": 2.26,
+          "end": 2.64
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "L07"
+  ]
+}

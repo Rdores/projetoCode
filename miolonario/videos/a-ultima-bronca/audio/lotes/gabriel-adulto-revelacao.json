@@ -1,0 +1,114 @@
+{
+  "text": "Nunca imaginei que esse dia fosse durar tantos anos.",
+  "voice": "Orus",
+  "style": "Brazilian Portuguese. Brazilian thirty-year-old father, conversational adult timbre, warm and natural, no theatricality. The central revelation. Deep emotion with restraint, slightly slower, let the words settle without forcing a sob.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "gabriel-adulto-revelacao.wav",
+  "duration": 3.76,
+  "duration_ms": 3760,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Nunca",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": " imaginei",
+      "start": 0.44,
+      "end": 0.96
+    },
+    {
+      "word": " que",
+      "start": 0.96,
+      "end": 1.1
+    },
+    {
+      "word": " esse",
+      "start": 1.1,
+      "end": 1.24
+    },
+    {
+      "word": " dia",
+      "start": 1.24,
+      "end": 1.42
+    },
+    {
+      "word": " fosse",
+      "start": 1.42,
+      "end": 1.8
+    },
+    {
+      "word": " durar",
+      "start": 1.8,
+      "end": 2.64
+    },
+    {
+      "word": " tantos",
+      "start": 2.64,
+      "end": 3.08
+    },
+    {
+      "word": " anos.",
+      "start": 3.08,
+      "end": 3.34
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.34,
+      "text": " Nunca imaginei que esse dia fosse durar tantos anos.",
+      "words": [
+        {
+          "word": " Nunca",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "word": " imaginei",
+          "start": 0.44,
+          "end": 0.96
+        },
+        {
+          "word": " que",
+          "start": 0.96,
+          "end": 1.1
+        },
+        {
+          "word": " esse",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "word": " dia",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "word": " fosse",
+          "start": 1.42,
+          "end": 1.8
+        },
+        {
+          "word": " durar",
+          "start": 1.8,
+          "end": 2.64
+        },
+        {
+          "word": " tantos",
+          "start": 2.64,
+          "end": 3.08
+        },
+        {
+          "word": " anos.",
+          "start": 3.08,
+          "end": 3.34
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "L11"
+  ]
+}
