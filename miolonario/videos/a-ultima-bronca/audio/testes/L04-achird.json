@@ -1,0 +1,91 @@
+{
+  "text": "Pô, mãe! Acabei de sair do banho!",
+  "voice": "Achird",
+  "style": "Brazilian Portuguese. Brazilian sixteen-year-old boy, light and youthful conversational register, spontaneous and annoyed, casual fast cadence, clearly articulated, no adult announcer voice.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "L04-achird.wav",
+  "duration": 2.35,
+  "duration_ms": 2350,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Bom,",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": " man,",
+      "start": 0.56,
+      "end": 0.56
+    },
+    {
+      "word": " acabei",
+      "start": 0.82,
+      "end": 1.22
+    },
+    {
+      "word": " de",
+      "start": 1.22,
+      "end": 1.38
+    },
+    {
+      "word": " sair",
+      "start": 1.38,
+      "end": 1.5
+    },
+    {
+      "word": " do",
+      "start": 1.5,
+      "end": 1.64
+    },
+    {
+      "word": " banho!",
+      "start": 1.64,
+      "end": 2.14
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.14,
+      "text": " Bom, man, acabei de sair do banho!",
+      "words": [
+        {
+          "word": " Bom,",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": " man,",
+          "start": 0.56,
+          "end": 0.56
+        },
+        {
+          "word": " acabei",
+          "start": 0.82,
+          "end": 1.22
+        },
+        {
+          "word": " de",
+          "start": 1.22,
+          "end": 1.38
+        },
+        {
+          "word": " sair",
+          "start": 1.38,
+          "end": 1.5
+        },
+        {
+          "word": " do",
+          "start": 1.5,
+          "end": 1.64
+        },
+        {
+          "word": " banho!",
+          "start": 1.64,
+          "end": 2.14
+        }
+      ]
+    }
+  ]
+}

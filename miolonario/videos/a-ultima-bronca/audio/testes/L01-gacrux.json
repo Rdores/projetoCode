@@ -1,0 +1,161 @@
+{
+  "text": "Gabriel! Essa toalha molhada na cama de novo? Quantas vezes eu tenho que falar?",
+  "voice": "Gacrux",
+  "style": "Brazilian Portuguese. Older Brazilian woman, mature grounded timbre, everyday firm scolding with slight impatience; natural pace, clear diction, controlled volume, no caricature.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "L01-gacrux.wav",
+  "duration": 6.12,
+  "duration_ms": 6120,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Gabriel,",
+      "start": 0.0,
+      "end": 0.52
+    },
+    {
+      "word": " essa",
+      "start": 1.1,
+      "end": 1.46
+    },
+    {
+      "word": " toalha",
+      "start": 1.46,
+      "end": 1.8
+    },
+    {
+      "word": " molhada",
+      "start": 1.8,
+      "end": 2.24
+    },
+    {
+      "word": " na",
+      "start": 2.24,
+      "end": 2.36
+    },
+    {
+      "word": " cama,",
+      "start": 2.36,
+      "end": 2.7
+    },
+    {
+      "word": " de",
+      "start": 2.82,
+      "end": 2.9
+    },
+    {
+      "word": " novo?",
+      "start": 2.9,
+      "end": 3.28
+    },
+    {
+      "word": " Quantas",
+      "start": 3.94,
+      "end": 4.4
+    },
+    {
+      "word": " vezes",
+      "start": 4.4,
+      "end": 4.92
+    },
+    {
+      "word": " eu",
+      "start": 4.92,
+      "end": 5.16
+    },
+    {
+      "word": " tenho",
+      "start": 5.16,
+      "end": 5.32
+    },
+    {
+      "word": " que",
+      "start": 5.32,
+      "end": 5.54
+    },
+    {
+      "word": " falar?",
+      "start": 5.54,
+      "end": 5.9
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.9,
+      "text": " Gabriel, essa toalha molhada na cama, de novo? Quantas vezes eu tenho que falar?",
+      "words": [
+        {
+          "word": " Gabriel,",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": " essa",
+          "start": 1.1,
+          "end": 1.46
+        },
+        {
+          "word": " toalha",
+          "start": 1.46,
+          "end": 1.8
+        },
+        {
+          "word": " molhada",
+          "start": 1.8,
+          "end": 2.24
+        },
+        {
+          "word": " na",
+          "start": 2.24,
+          "end": 2.36
+        },
+        {
+          "word": " cama,",
+          "start": 2.36,
+          "end": 2.7
+        },
+        {
+          "word": " de",
+          "start": 2.82,
+          "end": 2.9
+        },
+        {
+          "word": " novo?",
+          "start": 2.9,
+          "end": 3.28
+        },
+        {
+          "word": " Quantas",
+          "start": 3.94,
+          "end": 4.4
+        },
+        {
+          "word": " vezes",
+          "start": 4.4,
+          "end": 4.92
+        },
+        {
+          "word": " eu",
+          "start": 4.92,
+          "end": 5.16
+        },
+        {
+          "word": " tenho",
+          "start": 5.16,
+          "end": 5.32
+        },
+        {
+          "word": " que",
+          "start": 5.32,
+          "end": 5.54
+        },
+        {
+          "word": " falar?",
+          "start": 5.54,
+          "end": 5.9
+        }
+      ]
+    }
+  ]
+}

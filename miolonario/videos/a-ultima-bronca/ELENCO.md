@@ -1,6 +1,6 @@
 # A Última Bronca — direção vocal e estado da produção
 
-**Estado:** 28 falas registradas; nenhum teste, WAV ou timestamp gerado. A sessão de produção não dispõe de `GEMINI_API_KEY` no ambiente. O pipeline existente fixa `gemini-3.8-flash-tts`; a disponibilidade do modelo para este episódio ainda não foi verificada.
+**Estado:** 28 falas registradas. `gemini-3.8-flash-tts` respondeu às cinco chamadas de teste; as amostras foram medidas com ffprobe e transcritas com faster-whisper. A aprovação por escuta está pendente. Os WAVs consolidados e a referência narrativa ainda não foram produzidos.
 
 ## Fichas de elenco
 
@@ -8,13 +8,15 @@ Todos os papéis falam em português brasileiro. Os timbres e registros abaixo s
 
 | Personagem | Voz candidata | Fala de teste | Direção de base | Resultado |
 |---|---|---|---|---|
-| Dona Lúcia | Gacrux | L01 | Senhora madura, timbre assentado, cadência firme e dicção cotidiana. Impaciência familiar sem caricatura ou grito. | Pendente |
-| Gabriel adolescente | Achird | L04 | 16 anos, registro leve, cadência rápida e espontânea, dicção coloquial. Contrariedade que cresce ao longo da briga. | Pendente |
-| Gabriel adulto | Orus | L07 | 30 anos, timbre firme e conversacional, ritmo de pai no cotidiano. Preservar a identidade quando o ritmo desacelera na confissão. | Pendente |
-| Filho de Gabriel | Puck | L12 | Menino ou pré-adolescente, registro leve, ritmo vivo e dicção espontânea. Juvenil sem depender de um tom muito agudo. | Pendente |
-| Narrador | Charon | N02 | Voz documental adulta, dicção clara, cadência reflexiva, autoridade tranquila e emoção moderada. | Pendente |
+| Dona Lúcia | Gacrux | [L01 · 6,12 s](audio/testes/L01-gacrux.wav) | Senhora madura, timbre assentado, cadência firme e dicção cotidiana. Impaciência familiar sem caricatura ou grito. | Texto reconhecido; escuta pendente |
+| Gabriel adolescente | Achird | [L04 · 2,35 s](audio/testes/L04-achird.wav) | 16 anos, registro leve, cadência rápida e espontânea, dicção coloquial. Contrariedade que cresce ao longo da briga. | Conferir “Pô, mãe!”; o Whisper detectou “Bom, man” |
+| Gabriel adulto | Orus | [L07 · 3,17 s](audio/testes/L07-orus.wav) | 30 anos, timbre firme e conversacional, ritmo de pai no cotidiano. Preservar a identidade quando o ritmo desacelera na confissão. | Conferir “Essa toalha”; o Whisper detectou “Esse atual é” |
+| Filho de Gabriel | Puck | [L12 · 2,83 s](audio/testes/L12-puck.wav) | Menino ou pré-adolescente, registro leve, ritmo vivo e dicção espontânea. Juvenil sem depender de um tom muito agudo. | Conferir “Pô, pai Você reclama”; o Whisper detectou “Papai, se reclamam” |
+| Narrador | Charon | [N02 · 7,45 s](audio/testes/N02-charon.wav) | Voz documental adulta, dicção clara, cadência reflexiva, autoridade tranquila e emoção moderada. | Texto reconhecido; pronúncia pendente de escuta |
 
 O teste de Charon também serve para conferir “Martin Heidegger” e “ser-com-os-outros”. Priorizar a audição da idade aparente de Dona Lúcia e do filho e a distinção entre os dois Gabriéis. Uma amostra aprovada na atuação e fiel ao texto pode ser incorporada ao WAV do personagem.
+
+As cinco amostras são PCM de 16 bits, mono, 24 kHz, com picos abaixo do limite digital. Divergências da transcrição são pontos de escuta; não confirmam por si só erro na fala sintetizada. Nenhuma voz deste episódio foi aprovada ainda.
 
 ## Montagem e controle de qualidade
 
