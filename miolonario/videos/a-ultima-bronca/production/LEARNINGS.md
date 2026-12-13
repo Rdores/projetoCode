@@ -1,6 +1,13 @@
 # Reconstrução 2D Rig — aprendizados reutilizáveis
 
-## Desenho e encenação
+## V03 — continuidade de ação
+
+- O quarto deve ser reconhecível antes de mudar a câmera. Gabriel agora volta à cama depois da reação da mãe e a lente fica na diagonal enquanto ele apoia o braço, leva as pernas ao colchão, desce a cabeça e fecha os olhos. O plano alto começa só depois de a ação se completar. O eixo e a posição inicial da câmera superior foram aproximados do plano anterior.
+- Em vez de trocar o casal de SVGs no contato, o abraço reaproveita pai e filho do diálogo. Ambos aproximam o peso e estreitam a distância entre os rostos; a mesma peça frontal do braço do pai é pintada sobre o filho com uma área de oclusão limitada ao ombro e tronco. Na saída o movimento é revertido progressivamente.
+- Na lembrança de 25–30 s, a reação do adulto continua sendo o plano base. Um fragmento quente do passado entra atrás da linha visual dominante e se apaga antes da pergunta do menino. A voz original fica no mesmo lugar da montagem.
+- Na V3 do episódio 001, a abertura usa peças persistentes com hierarquia e pivôs explícitos. O SVG canônico do Miolonário organiza ombro → cotovelo → mão. Aqui, o solver calcula apenas ângulos; manga, antebraço e mão preservam seus contornos desenhados. A mão é devolvida para a cena já com escala, espelhamento e inclinação do ator aplicados. A família tem personagens originais.
+
+## V02 — desenho e encenação
 
 - Começar pelos planos que exigem outro desenho. Na primeira montagem, o giro da silhueta em pé deixou Gabriel suspenso acima da cama. Na v02, a vista superior tem piso, colchão, volume do travesseiro, corpo em repouso e cobertor em primeiro plano. O corte de correspondência reaproveita as coordenadas do objeto, não o SVG em pé. Conferir 16,65 s, 17,25 s e 18,58 s.
 - Preservar traços identificadores sob a troca de perspectiva e de idade: topete assimétrico nos dois Gabriéis; barba curta e camisa clara só no adulto; coque baixo e brinco de Lúcia; cachos e moletom ocre do filho. Cada cabeça tem contorno independente por vista. O traço do cenário é menos escuro que o dos atores.

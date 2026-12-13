@@ -17,6 +17,7 @@
     for (const [key, value] of Object.entries(values)) el.setAttribute(key, value);
   };
   const jointLengths = { upper: 68, lower: 60 };
+  const angleOf = (a,b) => Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI-90;
 
   // Local-space two-bone solve. The selected side of the bend stays fixed for the shot.
   function solve(s, target, side) {
@@ -31,26 +32,13 @@
       wrist: [s[0] + reach * nx, s[1] + reach * ny] };
   }
 
-  function drawArm(arm, shoulder, target, bend, rolled, mode, angle) {
+  function drawArm(arm, shoulder, target, bend, mode, angle) {
     const { elbow, wrist } = solve(shoulder, target, bend);
-    const lerp = (a, b, q) => a.map((value, i) => value + (b[i] - value) * q);
-    const xy = (p) => p.map(f).join(" ");
-    const edge = `M${xy(shoulder)}L${xy(lerp(shoulder, elbow, .81))}Q${xy(elbow)} ${xy(lerp(elbow, wrist, .20))}L${xy(wrist)}`;
-    const cuff = lerp(shoulder, elbow, rolled ? .60 : .46);
-    const along = elbow.map((x,i) => (x-shoulder[i])/jointLengths.upper);
-    const normal = [-along[1],along[0]];
-    const rim = (p, rimWidth, advance = 0) => p.map((v,i) => v+normal[i]*rimWidth+along[i]*advance);
-    const sleeve = `M${xy(rim(shoulder,13))}Q${xy(rim(shoulder,6,-16))} ${xy(rim(shoulder,-13))}
-      Q${xy(rim(lerp(shoulder,cuff,.5),-14))} ${xy(rim(cuff,-10))}
-      Q${xy(rim(cuff,0,4))} ${xy(rim(cuff,10))}
-      Q${xy(rim(lerp(shoulder,cuff,.55),13))} ${xy(rim(shoulder,13))}Z`;
-    const cuffLine = `M${f(cuff[0] - (elbow[1]-shoulder[1]) * .12)} ${f(cuff[1] + (elbow[0]-shoulder[0]) * .12)}l${f((elbow[1]-shoulder[1])*.24)} ${f((shoulder[0]-elbow[0])*.24)}`;
-    attributes(arm.edge, { d: edge });
-    attributes(arm.skin, { d: edge });
-    attributes(arm.sleeve, { d: sleeve, stroke: "#182724", "stroke-width": 2.5 });
-    attributes(arm.seam, { d: cuffLine });
-    const rotation = Math.atan2(wrist[1] - elbow[1], wrist[0] - elbow[0]) * 180 / Math.PI - 90;
-    attributes(arm.hand, { transform: `translate(${xy(wrist)}) rotate(${f(angle ?? rotation)})` });
+    const upperAngle = angleOf(shoulder,elbow);
+    const lowerAngle = angleOf(elbow,wrist);
+    attributes(arm.root, { transform: `translate(${shoulder.join(" ")}) rotate(${f(upperAngle)})` });
+    attributes(arm.forearm, { transform: `translate(0 ${jointLengths.upper}) rotate(${f(lowerAngle-upperAngle)})` });
+    attributes(arm.hand, { transform: `translate(0 ${jointLengths.lower}) rotate(${f((angle ?? lowerAngle)-lowerAngle)})` });
     attributes(arm.shape, { d: hands[mode] });
     return wrist;
   }
@@ -59,9 +47,8 @@
     host.innerHTML = draw(name, view, seated);
     const part = (key) => host.querySelector("[data-" + key + "]");
     function getArm(group) {
-      const nodes = [...group.querySelectorAll("path, g")];
-      const [edge, skin, sleeve, seam, hand, shape] = nodes;
-      return { edge, skin, sleeve, seam, hand, shape };
+      return { root:group, forearm:group.querySelector("[data-forearm]"),
+        hand:group.querySelector("[data-hand]"), shape:group.querySelector("[data-hand-shape]") };
     }
     return { host, name, view, seated, head: part("head"), mouth: part("mouth"),
       lips: part("lips"), teeth: part("teeth"), eyes: [...host.querySelectorAll("[data-eye]")],
@@ -71,15 +58,15 @@
 
   function pose(rig, poseData) {
     const { x, y, s = 1, facing = 1, alpha = 1, tilt = 0, lean = 0, eyes = 1,
-      mood = "rest", gaze = 0, lift = 0, near, far, hand = "loose", handAngle, voice } = poseData;
+      mood = "rest", gaze = 0, lift = 0, near, far, hand = "loose", handAngle, voice, bodyHeight = 1 } = poseData;
     const scale = s * cast[rig.name].height;
-    attributes(rig.host, { transform: `translate(${f(x)} ${f(y)}) scale(${f(scale*facing)} ${f(scale)}) rotate(${f(lean)} 0 -5)`, opacity: f(alpha) });
+    attributes(rig.host, { transform: `translate(${f(x)} ${f(y)}) scale(${f(scale*facing)} ${f(scale*bodyHeight)}) rotate(${f(lean)} 0 -5)`, opacity: f(alpha) });
     const quarter = rig.view === "quarter";
     const profile = rig.view === "profile";
     const farBase = profile ? [9,-282] : [40,-281];
     const nearBase = profile ? [-22,-282] : [quarter ? -37 : -42,-280];
-    drawArm(rig.arms[0], farBase, far ?? [48,-170], 1, rig.name === "adult", "loose");
-    const wrist = drawArm(rig.arms[1], nearBase, near ?? (rig.seated ? [-21,-163] : [-49,-162]), 1, rig.name === "adult", hand, handAngle);
+    drawArm(rig.arms[0], farBase, far ?? [48,-170], 1, "loose");
+    const wrist = drawArm(rig.arms[1], nearBase, near ?? (rig.seated ? [-21,-163] : [-49,-162]), 1, hand, handAngle);
     if (rig.head) {
       attributes(rig.head, { transform: `translate(0 ${f(-lift)}) rotate(${f(tilt)} 0 -324)` });
       for (const el of rig.eyes) {
@@ -99,10 +86,10 @@
       attributes(rig.lips, { d: forms[mouth], fill: voice ? "#713d3b" : "none", transform: `scale(1 ${voice ? .6 + voice.strength*.4 : 1})` });
       attributes(rig.teeth, { opacity: mouth === "wide" && voice?.strength > .75 ? ".8" : "0" });
     }
-    return {
-      x: x + scale * facing * wrist[0],
-      y: y + scale * wrist[1],
-    };
+    const radians = lean*Math.PI/180;
+    const [u,v] = [wrist[0],wrist[1]+5];
+    return {x:x+scale*facing*(u*Math.cos(radians)-v*Math.sin(radians)),
+      y:y+scale*bodyHeight*(u*Math.sin(radians)+v*Math.cos(radians)-5)};
   }
 
   window.cinemaRig = { mount, pose, solve };

@@ -1,10 +1,10 @@
 (() => {
   const ink = "#182724";
   const cast = {
-    lucia: { skin: "#c98e6e", shade: "#a76453", hair: "#493e38", shine: "#a68a77", cloth: "#a76058", light: "#d58e76", dark: "#784643", pants: "#4b5e55", leg: "#3b4d47", height: 1 },
-    teen:  { skin: "#e0a77d", shade: "#b87555", hair: "#2e3731", shine: "#647368", cloth: "#5a8081", light: "#83a5a0", dark: "#3b6265", pants: "#435960", leg: "#32474b", height: 1 },
-    adult: { skin: "#d8a078", shade: "#a96e52", hair: "#2e3731", shine: "#647368", cloth: "#d8c8a6", light: "#f1dfba", dark: "#a89b80", pants: "#445752", leg: "#364944", height: 1.10 },
-    son:   { skin: "#e2ad85", shade: "#b97f5f", hair: "#563c32", shine: "#99705b", cloth: "#ce8b54", light: "#e6a967", dark: "#a76849", pants: "#586867", leg: "#465753", height: .77 },
+    lucia: { skin: "#d29a75", shade: "#a76453", hair: "#493e38", shine: "#a68a77", cloth: "#ae5c63", light: "#e58e82", dark: "#7f404c", pants: "#447566", leg: "#315b50", height: 1 },
+    teen:  { skin: "#e9ad7e", shade: "#bd7755", hair: "#2e3731", shine: "#647368", cloth: "#427e82", light: "#94cac0", dark: "#2b585e", pants: "#425869", leg: "#344956", height: 1 },
+    adult: { skin: "#dba27d", shade: "#a96e52", hair: "#2e3731", shine: "#647368", cloth: "#ead1a2", light: "#ffebc1", dark: "#b9996e", pants: "#3d5d59", leg: "#324e4c", height: 1.10 },
+    son:   { skin: "#e9b587", shade: "#bc805e", hair: "#563c32", shine: "#99705b", cloth: "#de9350", light: "#ffc777", dark: "#a96642", pants: "#4f7178", leg: "#3d5960", height: .77 },
   };
 
   const path = (d, fill = "none", other = "") => `<path d="${d}" fill="${fill}" ${other}/>`;
@@ -109,21 +109,29 @@
     </g>`;
   }
 
-  function armMarkup(layer, c) {
-    return `<g data-arm="${layer}">
-      <path data-arm-edge fill="none" stroke="${ink}" stroke-width="23"/>
-      <path data-arm-skin fill="none" stroke="${layer === 'far' ? c.shade : c.skin}" stroke-width="18"/>
-      <path data-sleeve fill="${layer === 'far' ? c.dark : c.cloth}"/>
-      <path data-seam fill="none" stroke="${c.dark}" stroke-width="1.7"/>
-      <g data-hand><path data-hand-shape fill="${layer === 'far' ? c.shade : c.skin}" stroke-width="2.3"/>
-        <path data-hand-detail fill="none" stroke="${c.shade}" stroke-width="1.25" d="M-3 5q5 1 8-2"/></g>
+  function armMarkup(layer, c, name) {
+    const skin = layer === "far" ? c.shade : c.skin;
+    const cloth = layer === "far" ? c.dark : c.cloth;
+    const cuff = name === "lucia" ? 36 : name === "adult" ? 32 : 26;
+    return `<g data-arm="${layer}" data-part="upperArm-${layer}" data-pivot="0 0">
+      ${path("M-11 16Q-14 41-10 65Q-10 77 1 79Q13 77 12 65L12 17Z",skin)}
+      <g data-forearm data-part="forearm-${layer}" data-pivot="0 68">
+        ${path("M-10 3Q-12 17-9 34L-7 59Q0 65 8 58L11 34Q14 14 10 3Q1-5-10 3Z",skin)}
+        ${detail("M-6 15Q-6 35-4 48",c.shade,1.8)}
+        <g data-hand data-part="hand-${layer}" data-pivot="0 60">
+          <path data-hand-shape fill="${skin}" stroke-width="2.3"/>
+          <path fill="none" stroke="${c.shade}" stroke-width="1.25" d="M-3 5q5 1 8-2"/>
+        </g>
+      </g>
+      ${path(`M-14 3Q-12-12 0-13Q13-13 15 5L13 ${cuff-3}Q1 ${cuff+5}-13 ${cuff}Z`,cloth)}
+      ${detail(`M-11 ${cuff-5}Q1 ${cuff-1} 11 ${cuff-6}`,c.light,2)}
     </g>`;
   }
 
-  window.cinemaCast = { cast, geometry, draw(name, view, seated = false) {
+  window.cinemaCast = { cast, geometry, head, draw(name, view, seated = false) {
     const c = cast[name];
-    return `<g stroke="${ink}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
-      ${armMarkup("far", c)}${body(name,c,view,seated)}${armMarkup("near",c)}${head(name,view,c)}
+    return `<g data-part="root" stroke="${ink}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      ${armMarkup("far", c, name)}${body(name,c,view,seated)}${armMarkup("near",c,name)}${head(name,view,c)}
     </g>`;
   }};
 })();
