@@ -1,5 +1,13 @@
 # Reconstrução 2D Rig — aprendizados reutilizáveis
 
+## V04 — ritmo de montagem e som
+
+- Alongar a passagem de tempo sem desacelerar as vozes: a edição insere 4,5 s antes de L07 e transpõe os marcadores posteriores. A pausa agora vai de 15,977 a 23,477 s. O WAV e o manifesto continuam congelados; o FLAC das falas recompõe as mesmas amostras com um bloco de silêncio adicional e é conferido contra a fonte.
+- O contador começa depois de Gabriel fechar os olhos. O quarto em diagonal e a vista superior coexistem apenas durante a passagem da máscara; o recorte leva a luz da janela junto com a mudança de câmera. A mesma lógica devolve o espectador ao quarto do presente antes da primeira fala.
+- Abertura: corte de detalhe para conjunto quando Lúcia aponta o problema, seguido de uma abertura de câmera. Confissão e abraço: a abertura começa no enquadramento em que Gabriel termina a fala. Na malha, os enquadramentos adjacentes reutilizam a posição final da câmera anterior.
+- Do catálogo oficial HyperFrames: `organic-light-leak-overlay` inspirou a luz que percorre a cama; foi adaptado para gradiente SVG e envelope GSAP, sem `mix-blend-mode` nem blur. `svg-stroke-trace` forneceu o desenho por comprimento de caminho medido, usado nas linhas da malha. As duas fontes foram instaladas num projeto temporário, inspecionadas e portadas para o enquadramento vertical e o relógio da composição.
+- Foley e tons são originais, sintetizados em `sound-v04.py`. O tecido acompanha a toalha, o colchão e o abraço; o relógio marca os cinco estados; tons discretos acompanham a lembrança e as conexões na malha. Separar a faixa de efeitos permite testar continuidade e nível sem tocar no PCM das falas.
+
 ## V03 — continuidade de ação
 
 - O quarto deve ser reconhecível antes de mudar a câmera. Gabriel agora volta à cama depois da reação da mãe e a lente fica na diagonal enquanto ele apoia o braço, leva as pernas ao colchão, desce a cabeça e fecha os olhos. O plano alto começa só depois de a ação se completar. O eixo e a posição inicial da câmera superior foram aproximados do plano anterior.

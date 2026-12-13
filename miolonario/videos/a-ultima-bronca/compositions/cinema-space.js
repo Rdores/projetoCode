@@ -24,16 +24,23 @@
       add(Array.from({ length: 36 }, (_, j) => [350+col*(18+j*.96), 798+j*23]), col % 4 === 0 ? ".48" : ".22");
     }
     trail.innerHTML = `<ellipse data-memory-halo cx="151" cy="1020" rx="143" ry="113" fill="url(#gold-paper)" stroke="none"/>
-      <path data-wave fill="none" stroke-width="2.6"/><path data-echo fill="none" stroke-width="1.5"/>`;
-    const [halo, wave, echo] = trail.children;
-    return (t, roomFade, strength, trace, memory, x1, x2) => {
+      <path data-wave fill="none" stroke-width="2.6"/><path data-echo fill="none" stroke-width="1.5"/>
+      <g data-aftertones stroke-width="1.4"><path/><path/><path/></g>`;
+    const [halo, wave, echo, aftertones] = trail.children;
+    return (t, roomFade, strength, trace, memory, x1, x2, response) => {
       mesh.setAttribute("opacity", roomFade);
       trail.setAttribute("opacity", strength);
       if (roomFade > .001) {
+        const phaseLeft=.5+.5*Math.sin(t*1.9);
+        const phaseRight=.5+.5*Math.sin(t*1.9+1.8);
         for (const { path, samples } of grid) {
           path.setAttribute("d", samples.map(([x,y], i) => {
             const hill = (px, a) => a * Math.exp(-(((x-px)/61)**2+((y-1033)/73)**2));
-            return `${i ? "L" : "M"}${point(x, y+hill(x1,39)+hill(x2,27))}`;
+            const ripple = (center, phase) => {
+              const radius = Math.hypot(x-center,(y-1033)*1.45);
+              return 12 * response * Math.exp(-((radius-75-phase*84)**2)/3400)*Math.sin(radius/14-phase*9);
+            };
+            return `${i ? "L" : "M"}${point(x, y+hill(x1,39)+hill(x2,27)+ripple(x1,phaseLeft)+ripple(x2,phaseRight))}`;
           }).join(""));
         }
       }
@@ -46,6 +53,11 @@
         wave.setAttribute("d", ring(cx,1043,39+q*12,11+q*5));
         echo.setAttribute("d", ring(137,1045,62+q*20+memory*29,18+memory*9));
         echo.setAttribute("opacity", .30 + memory*.40);
+        [...aftertones.children].forEach((path,i) => {
+          const phase=(t*.65+i/3)%1;
+          path.setAttribute("opacity", Math.sin(phase*Math.PI)*(.34-i*.06));
+          path.setAttribute("d",ring(cx,1045,28+phase*97,8+phase*27));
+        });
       }
     };
   }

@@ -21,6 +21,17 @@
         <radialGradient id="recollection-falloff">
           <stop offset=".35" stop-color="white"/><stop offset=".75" stop-color="#a4a4a4"/><stop offset="1" stop-color="black"/>
         </radialGradient>
+        <radialGradient id="cinema-daylight-leak">
+          <stop stop-color="#ffeabe" stop-opacity=".9"/>
+          <stop offset=".56" stop-color="#ecc38a" stop-opacity=".54"/>
+          <stop offset="1" stop-color="#e4a877" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="bed-dissolve-edge" gradientUnits="userSpaceOnUse" x1="-230" y1="0" x2="0" y2="32">
+          <stop stop-color="white"/><stop offset="1" stop-color="black"/>
+        </linearGradient>
+        <mask id="bed-dissolve-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="1280">
+          <rect width="720" height="1280" fill="url(#bed-dissolve-edge)"/>
+        </mask>
         <mask id="recollection-edge" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="1280">
           <ellipse cx="498" cy="338" rx="201" ry="206" fill="url(#recollection-falloff)"/>
         </mask>
@@ -37,17 +48,23 @@
         <g id="cinema-mesh" fill="none" stroke="#a4d1c2" stroke-width="1.15"></g>
         <g id="cinema-place"></g>
         <g id="cinema-trail" fill="none" stroke="#ebc384" stroke-linecap="round"></g>
+        <g id="cinema-links" fill="none" stroke-linecap="round">
+          <path id="shared-line-left" d="M-60 973C84 965 129 1052 240 1049S329 1003 369 1009" stroke="#b5ddcb" stroke-width="2.2" opacity="0"/>
+          <path id="shared-line-right" d="M793 973C676 959 590 1052 476 1051S413 1003 369 1009" stroke="#b5ddcb" stroke-width="2.2" opacity="0"/>
+          <path id="shared-line-between" d="M242 1049C275 1063 300 1077 362 1076S441 1067 474 1050" stroke="#f3d7a6" stroke-width="2.4" opacity="0"/>
+        </g>
         <g id="cinema-towel"></g>
         <g id="cinema-figures"></g>
         <g id="cinema-foreground"></g>
       </g>
-      <g id="cinema-top" data-layout-allow-overflow></g>
-      <g id="cinema-recollection" mask="url(#recollection-edge)"></g>
+      <g id="cinema-top" mask="url(#bed-dissolve-mask)" data-layout-allow-overflow></g>
+      <g id="cinema-recollection" mask="url(#recollection-edge)" data-layout-allow-overflow></g>
+      <ellipse id="window-leak" cx="610" cy="420" rx="450" ry="810" fill="url(#cinema-daylight-leak)" opacity="0"/>
       <rect width="720" height="1280" fill="url(#optics)" pointer-events="none"/>
       <rect width="720" height="1280" fill="url(#paper-fleck)" opacity=".08" pointer-events="none"/>
       <g id="cinema-years">
-        <path d="M205 869H451" stroke="#f0c990" stroke-width="1.4"/>
-        <text x="328" y="910" fill="#fae8ca" stroke="#655248" stroke-width="5" paint-order="stroke" font-size="31" letter-spacing="5">14 ANOS</text>
+        <path d="M205 799H451" stroke="#f0c990" stroke-width="1.4"/>
+        <text x="328" y="840" fill="#fae8ca" stroke="#655248" stroke-width="5" paint-order="stroke" font-size="31" letter-spacing="5">14 ANOS</text>
       </g>
       <g id="cinema-idea" fill="#f1dfbf">
         <path d="M311 350h74" stroke="#e0b678" stroke-width="1.5"/>
