@@ -1,3 +1,6 @@
+## Roteamento específico: Sem Amanhã
+Para a minissérie Sem Amanhã, ler `miolonario/sem-amanha/README.md`, `casting.json` e o catálogo `library/starter/catalog.json` dentro dessa pasta. Reutilizar identidades e modelos, registrar continuidade, manter POV e escolhas, um WAV original por personagem por episódio. A série tem requisitos próprios de áudio; preservar os demais fluxos do repositório. Não publicar spoilers.
+
 
 ## Roteamento de produção Miolonário
 Para 2D Rig plano, ler miolonario/engine/SCENE2D.md e miolonario/engine/PRODUCTION.md. Usar apenas guias pertinentes à tarefa; não reler todo o repositório. Validar styleframe integrado e um teste curto de runtime antes de montar todas as cenas. Não impor perspectiva volumétrica. Motores experimentais exigem testes e inspeção visual.
