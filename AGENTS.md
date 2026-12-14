@@ -1,5 +1,5 @@
 ## Roteamento específico: Sem Amanhã
-Para a minissérie Sem Amanhã, ler `miolonario/sem-amanha/README.md`, `casting.json` e o catálogo `library/starter/catalog.json` dentro dessa pasta. Reutilizar identidades e modelos, registrar continuidade, manter POV e escolhas, um WAV original por personagem por episódio. A série tem requisitos próprios de áudio; preservar os demais fluxos do repositório. Não publicar spoilers.
+Para a minissérie Sem Amanhã, ler `miolonario/sem-amanha/README.md`, `casting.json` e o catálogo `library/starter/catalog.json` dentro dessa pasta. Reutilizar identidades e modelos, registrar continuidade, manter POV e escolhas, um WAV original por personagem por episódio. A série tem requisitos próprios de áudio; preservar os demais fluxos do repositório. Não publicar spoilers. NÃO ler recursivamente nem carregar em memória o arquivo `miolonario/sem-amanha/arquivo-narrativo/`: é o histórico do roteirista. Ler apenas o roteiro corrente em `episodes/epNNN/roteiro.json` e o recorte de continuidade fornecido; consultar episódio histórico específico somente se indispensável ou solicitado.
 
 
 ## Roteamento de produção Miolonário
