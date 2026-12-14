@@ -22,3 +22,16 @@ Exemplo de scene.json (dados fictícios):
 A CLI impede sobrescrever manifestos diferentes com o mesmo identificador/revisão, confere cabeçalho e hash GLB e verifica referências das cenas. Não é um validador completo de glTF, história ou geografia.
 ## Direção e validação
 O agente continua diretor e modelador: ler miolonario/direcao/3D.md, selecionar câmera, luz, ação e materiais, aprimorar geometria e poses, consultar HyperFrames e validar frames reais. Não afirmar que o protótipo está aprovado. Three.js deve ser fornecido pelo ambiente chamador (não instalado por este módulo). As juntas são grupos hierárquicos, não um esqueleto skinned. Fazer um teste visual de 5 s antes de produzir episódio completo.
+
+## Formato narrativo aprovado: primeira pessoa e múltipla escolha
+- Narrativa imersiva pelo ponto de vista do protagonista. Câmera POV como padrão; mostrar mãos/corpo quando apropriado, respeitando a continuidade. Diálogos dos outros personagens acontecem no espaço da cena. Não trocar para terceira pessoa sem orientação criativa explícita.
+- Cada escolha deve nascer de uma situação concreta, com opções plausíveis, custos e consequências narrativas. Exibir alternativas legíveis (A/B, ou A/B/C quando fizer sentido), sem transformar toda cena em questionário. Manter gancho forte desde o primeiro segundo.
+- Shorts/Reels são vídeos lineares: não afirmar que botões desenhados são clicáveis. Possibilidade de votação pelos comentários ou outro mecanismo autorizado; regra de votação, cadência, ramificação e escolha canônica ainda dependem do autor. Não produzir múltiplos ramos completos por padrão.
+- Registrar apenas decisões efetivamente aprovadas, com episódio/cena, opções, escolha canônica e consequências; alternativas não escolhidas não são fatos do universo. Nunca publicar spoilers.
+## Desempenho obrigatório (metas iniciais, não benchmarks)
+- Perfil vertical 720x1280, 30 fps. Começar com cena curta de 5 s, medir tempo de render e pico de memória quando possível, revisar snapshots reais. Comparar com baseline antes de ampliar complexidade.
+- Carregar somente o setor visível/necessário do cenário; cidade modular por quarteirão, universidade por zonas. Descarregar recursos de cenas encerradas quando seguro para o seek; não destruir recursos compartilhados ainda utilizados. Não carregar o acervo inteiro.
+- Perto: detalhe onde a câmera realmente mostra; longe: geometria/rig simplificados. Reutilizar malhas e materiais, instancing para objetos e multidões compatíveis, frustum culling, limites de sombras e luzes, texturas compactas. A função atual buildCharacter cria recursos por personagem: ainda não é instanced. Não usar 500 modelos completos simultâneos; testar progressivamente 10/25/50 figurantes e escolher limite com base em medidas.
+- Meta inicial sugerida: texturas 512–1024 px para recursos comuns, 2048 px só se detalhe de primeiro plano justificar; reduzir antes de sacrificar identidade visual. Sem exigência de fotorealismo. Não usar números de desempenho como garantia sem medir no Codespaces real.
+- Render determinístico: posição, poses e estado das escolhas baseados no tempo absoluto e IDs persistentes, sem aleatoriedade a cada frame. Validar seeks fora de ordem.
+- Manter fontes editáveis e GLB reutilizáveis; não commitar caches, dependências, duplicatas ou renders temporários como assets permanentes.
