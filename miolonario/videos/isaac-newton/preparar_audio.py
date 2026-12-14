@@ -26,6 +26,28 @@ def tokens(text):
     return re.findall(r"\w+", text.casefold())
 
 
+def caption_words(script, transcript):
+    """Mantém a grafia do roteiro, usando a transcrição somente como relógio."""
+    text = re.findall(r"\S+", script)
+    heard = transcript["words"]
+    matcher = SequenceMatcher(
+        None, [tuple(tokens(word)) for word in text],
+        [tuple(tokens(word["word"])) for word in heard], autojunk=False,
+    )
+    captions = []
+    for operation, start, end, heard_start, heard_end in matcher.get_opcodes():
+        if operation == "equal":
+            for index, word in enumerate(text[start:end], heard_start):
+                captions.append({**heard[index], "word": word})
+        elif operation == "replace":
+            onset, finish = heard[heard_start]["start"], heard[heard_end - 1]["end"]
+            step = (finish - onset) / (end - start)
+            for index, word in enumerate(text[start:end]):
+                captions.append({"word": word, "start": onset + index * step,
+                                 "end": onset + (index + 1) * step})
+    return captions
+
+
 def scene_cues(paragraphs, transcript):
     expected = []
     boundaries = []
@@ -49,9 +71,16 @@ def scene_cues(paragraphs, transcript):
     }
     starts = []
     for scene, boundary in enumerate(boundaries, 1):
-        matches = [alignment.get(boundary + offset) for offset in range(3)]
+        matches = [alignment.get(boundary + offset) for offset in range(4)]
         first = matches[0]
-        if first is None or matches != list(range(first, first + 3)):
+        following = matches[1]
+        # A single substitution at the boundary (e.g. “Ao” for “Aos”)
+        # can be located if the surrounding tokens leave exactly one slot.
+        if first is None and following is not None and (
+            boundary > 0 and alignment.get(boundary - 1) == following - 2
+        ):
+            first = following - 1
+        if first is None or matches[1:] != list(range(first + 1, first + 4)):
             raise ValueError(f"Início da cena {scene} ambíguo; confira assets/voz.json.")
         starts.append(timestamps[first])
     duration = transcript["duration"]
@@ -102,6 +131,7 @@ def main():
     if not output.is_file() or transcript.get("text") != script:
         raise ValueError("A voz ou seu JSON não correspondem ao roteiro atual.")
     cues = scene_cues(script.split("\n\n"), transcript)
+    cues["captions"] = caption_words(script, transcript)
     cue_path = HERE / "assets" / "cenas.json"
     cue_path.write_text(json.dumps(cues, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Marcação gerada: {cue_path} — conferir cortes e atuação com o áudio.")

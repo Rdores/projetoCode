@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Miolonário · Isaac Newton</title>
+  <style>
+    body { margin:0; background:#104450; }
+    #newton { position:relative; width:720px; height:1280px; overflow:hidden; }
+    canvas { position:absolute; inset:0; display:block; }
+  </style>
+  <script src="assets/runtime/gsap.min.js"></script>
+</head>
+<body>
+  <main id="newton" data-composition-id="newton" data-width="720" data-height="1280"
+    data-start="0" data-duration="{{duration}}" data-fps="30">
+    <canvas id="world" class="clip" width="720" height="1280" data-start="0" data-layout-allow-overflow
+      data-duration="{{duration}}" data-track-index="0" data-track-kind="graphics"></canvas>
+    <canvas id="ink" class="clip" width="720" height="1280" data-start="0" data-layout-allow-overflow
+      data-duration="{{duration}}" data-track-index="1" data-track-kind="graphics"></canvas>
+    <audio id="locucao" src="assets/voz.wav" data-start="0" data-duration="{{voice-duration}}"
+      data-track-index="2" data-volume="1"></audio>
+    <audio id="trilha" src="assets/trilha.wav" data-start="0" data-duration="{{duration}}"
+      data-track-index="3" data-volume="0.22"></audio>
+  </main>
+  <script type="module" src="shot.mjs"></script>
+</body>
+</html>

@@ -12,6 +12,19 @@ Da raiz do repositório, com `GEMINI_API_KEY` configurada:
 
 Para alinhar uma gravação aprovada, acrescente `--input-audio caminho/voz.wav`. O script chama o pipeline oficial e grava `assets/voz.wav`, `assets/voz.json` (timestamps de palavras) e `assets/cenas.json` (cortes propostos em quadros). Confira a atuação e as viradas com a faixa real. Se a transcrição falhar depois de o WAV ser salvo, execute novamente com `--input-audio miolonario/videos/isaac-newton/assets/voz.wav`; isso preserva o áudio. `--reuse` recalcula os cortes do JSON existente.
 
+Nesta montagem, Charon faz toda a locução. Foi usada uma tomada separada para as duas frases iniciais, e a transcrição foi refeita após a montagem. As legendas usam a grafia do roteiro e os tempos da transcrição. A trilha e os efeitos são originais, gerados por `score.mjs` sem amostras de terceiros.
+
+## Editar e exportar
+
+Com as dependências do repositório instaladas, `node miolonario/videos/isaac-newton/build.mjs` prepara o runtime, a trilha e o `index.html` a partir dos tempos salvos. O primeiro build pode baixar o Three.js fixado pelo WorldStage. Edite `composition.html.in` para alterações estruturais, `newton.svg` para o desenho, `world.mjs` para pivôs e cenário, e `shot.mjs` e `ink.mjs` para movimento e grafismo. O leitor do protótipo é copiado sem alterações pelo build.
+
+```sh
+P=miolonario/videos/isaac-newton
+node "$P/build.mjs"
+npm run check -- "$P" --no-browser-gpu
+npm run render -- "$P" --fps 30 --no-browser-gpu --strict --output out/isaac-newton.mp4
+```
+
 ## Mapa de direção
 
 Traço escuro arredondado, fundos luminosos, contraste entre o vermelho da maçã e os verdes/cianos, creme no figurino e amarelo quente na luz. O Newton adulto usa cabelo castanho comprido e traje inglês do século XVII; o infantil conserva os traços familiares com proporções e roupa próprias. Reaproveitar o compilador de billboards do WorldStage, com pivôs e desenho próprios.

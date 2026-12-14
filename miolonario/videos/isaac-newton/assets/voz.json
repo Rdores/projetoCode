@@ -1,0 +1,2937 @@
+{
+  "text": "Imagine que você está sentado debaixo de uma árvore...\nQuando, de repente, uma maçã cai bem na sua cabeça!\nE, por mais absurdo que pareça, aquele pequeno acidente vai levar você a uma pergunta que mudaria a ciência para sempre.\n\nMas sua história começa muito antes disso.\nVocê nasce na Inglaterra, em 1643.\nSeu pai morreu antes mesmo de você nascer.\n\nAos três anos, sua mãe se casa novamente e vai embora, deixando você com sua avó.\nAnos depois, ela retorna.\nMas não para apoiar seus sonhos.\n\nEla quer que você abandone os estudos e cuide da fazenda da família.\nSó que existe um problema: você é um desastre como fazendeiro.\n\nVocê acaba voltando para a escola e, anos depois, consegue entrar na Universidade de Cambridge.\nMas quando parece que sua vida finalmente está entrando nos eixos...\nUma epidemia mortal começa a devastar a Inglaterra.\nA peste se espalha. Milhares morrem. E a universidade fecha suas portas.\n\nVocê é obrigado a voltar para casa.\nSó que é justamente ali, longe das salas de aula, que você começa a investigar uma pergunta extraordinária:\nSe a Terra consegue puxar uma maçã... por que a Lua não cai sobre nossas cabeças?\nA resposta é que a Lua também está caindo.\nMas ela se move tão rapidamente para os lados que continua contornando a Terra, sem atingir sua superfície.\n\nE a Terra faz algo semelhante ao redor do Sol.\nVocê percebe que a mesma gravidade que derruba uma simples maçã também governa o movimento dos planetas.\nVocê é Isaac Newton.\nE ajudou a humanidade a descobrir que a Terra e o céu obedecem às mesmas leis.",
+  "voice": null,
+  "style": null,
+  "engine": "imported",
+  "audio": "/workspaces/projetoCode/miolonario/videos/isaac-newton/assets/voz.wav",
+  "duration": 111.11,
+  "duration_ms": 111110,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Imagine",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": " que",
+      "start": 0.42,
+      "end": 0.74
+    },
+    {
+      "word": " você",
+      "start": 0.74,
+      "end": 0.98
+    },
+    {
+      "word": " está",
+      "start": 0.98,
+      "end": 1.2
+    },
+    {
+      "word": " sentado",
+      "start": 1.2,
+      "end": 2.06
+    },
+    {
+      "word": " de",
+      "start": 2.06,
+      "end": 2.26
+    },
+    {
+      "word": " baixo",
+      "start": 2.26,
+      "end": 2.58
+    },
+    {
+      "word": " de",
+      "start": 2.58,
+      "end": 2.74
+    },
+    {
+      "word": " uma",
+      "start": 2.74,
+      "end": 2.9
+    },
+    {
+      "word": " árvore.",
+      "start": 2.9,
+      "end": 3.28
+    },
+    {
+      "word": " Quando,",
+      "start": 3.86,
+      "end": 4.24
+    },
+    {
+      "word": " de",
+      "start": 4.32,
+      "end": 4.36
+    },
+    {
+      "word": " repente,",
+      "start": 4.36,
+      "end": 4.7
+    },
+    {
+      "word": " uma",
+      "start": 5.08,
+      "end": 5.22
+    },
+    {
+      "word": " maçã",
+      "start": 5.22,
+      "end": 5.76
+    },
+    {
+      "word": " cai",
+      "start": 5.76,
+      "end": 6.1
+    },
+    {
+      "word": " bem",
+      "start": 6.1,
+      "end": 6.54
+    },
+    {
+      "word": " na",
+      "start": 6.54,
+      "end": 6.68
+    },
+    {
+      "word": " sua",
+      "start": 6.68,
+      "end": 6.82
+    },
+    {
+      "word": " cabeça",
+      "start": 6.82,
+      "end": 7.14
+    },
+    {
+      "word": " e,",
+      "start": 7.14,
+      "end": 7.82
+    },
+    {
+      "word": " por",
+      "start": 7.88,
+      "end": 8.12
+    },
+    {
+      "word": " mais",
+      "start": 8.12,
+      "end": 8.32
+    },
+    {
+      "word": " absurdo",
+      "start": 8.32,
+      "end": 9.02
+    },
+    {
+      "word": " que",
+      "start": 9.02,
+      "end": 9.18
+    },
+    {
+      "word": " pareça,",
+      "start": 9.18,
+      "end": 9.66
+    },
+    {
+      "word": " aquele",
+      "start": 10.22,
+      "end": 10.42
+    },
+    {
+      "word": " pequeno",
+      "start": 10.42,
+      "end": 10.94
+    },
+    {
+      "word": " acidente",
+      "start": 10.94,
+      "end": 11.3
+    },
+    {
+      "word": " vai",
+      "start": 11.3,
+      "end": 11.7
+    },
+    {
+      "word": " levar",
+      "start": 11.7,
+      "end": 11.94
+    },
+    {
+      "word": " você",
+      "start": 11.94,
+      "end": 12.36
+    },
+    {
+      "word": " a",
+      "start": 12.36,
+      "end": 12.48
+    },
+    {
+      "word": " uma",
+      "start": 12.48,
+      "end": 12.62
+    },
+    {
+      "word": " pergunta",
+      "start": 12.62,
+      "end": 13.0
+    },
+    {
+      "word": " que",
+      "start": 13.0,
+      "end": 13.4
+    },
+    {
+      "word": " mudaria",
+      "start": 13.4,
+      "end": 13.94
+    },
+    {
+      "word": " a",
+      "start": 13.94,
+      "end": 14.2
+    },
+    {
+      "word": " ciência",
+      "start": 14.2,
+      "end": 14.64
+    },
+    {
+      "word": " para",
+      "start": 14.64,
+      "end": 14.88
+    },
+    {
+      "word": " sempre.",
+      "start": 14.88,
+      "end": 15.42
+    },
+    {
+      "word": " Mas",
+      "start": 16.22,
+      "end": 16.48
+    },
+    {
+      "word": " sua",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "word": " história",
+      "start": 16.64,
+      "end": 16.88
+    },
+    {
+      "word": " começa",
+      "start": 16.88,
+      "end": 17.2
+    },
+    {
+      "word": " muito",
+      "start": 17.2,
+      "end": 17.6
+    },
+    {
+      "word": " antes",
+      "start": 17.6,
+      "end": 17.96
+    },
+    {
+      "word": " disso.",
+      "start": 17.96,
+      "end": 18.32
+    },
+    {
+      "word": " Você",
+      "start": 19.2,
+      "end": 19.44
+    },
+    {
+      "word": " nasce",
+      "start": 19.44,
+      "end": 19.82
+    },
+    {
+      "word": " na",
+      "start": 19.82,
+      "end": 19.92
+    },
+    {
+      "word": " Inglaterra,",
+      "start": 19.92,
+      "end": 20.56
+    },
+    {
+      "word": " em",
+      "start": 20.9,
+      "end": 20.96
+    },
+    {
+      "word": " 1643.",
+      "start": 20.96,
+      "end": 22.34
+    },
+    {
+      "word": " Seu",
+      "start": 23.34,
+      "end": 23.54
+    },
+    {
+      "word": " pai",
+      "start": 23.54,
+      "end": 23.66
+    },
+    {
+      "word": " morreu",
+      "start": 23.66,
+      "end": 24.02
+    },
+    {
+      "word": " antes",
+      "start": 24.02,
+      "end": 24.4
+    },
+    {
+      "word": " mesmo",
+      "start": 24.4,
+      "end": 24.78
+    },
+    {
+      "word": " de",
+      "start": 24.78,
+      "end": 24.92
+    },
+    {
+      "word": " você",
+      "start": 24.92,
+      "end": 25.14
+    },
+    {
+      "word": " nascer.",
+      "start": 25.14,
+      "end": 25.46
+    },
+    {
+      "word": " Ao",
+      "start": 25.96,
+      "end": 26.28
+    },
+    {
+      "word": " três",
+      "start": 26.28,
+      "end": 26.54
+    },
+    {
+      "word": " anos,",
+      "start": 26.54,
+      "end": 26.88
+    },
+    {
+      "word": " sua",
+      "start": 27.22,
+      "end": 27.38
+    },
+    {
+      "word": " mãe",
+      "start": 27.38,
+      "end": 27.56
+    },
+    {
+      "word": " se",
+      "start": 27.56,
+      "end": 27.78
+    },
+    {
+      "word": " casa",
+      "start": 27.78,
+      "end": 27.98
+    },
+    {
+      "word": " novamente",
+      "start": 27.98,
+      "end": 28.32
+    },
+    {
+      "word": " e",
+      "start": 28.32,
+      "end": 28.94
+    },
+    {
+      "word": " vai",
+      "start": 28.94,
+      "end": 29.1
+    },
+    {
+      "word": " embora,",
+      "start": 29.1,
+      "end": 29.5
+    },
+    {
+      "word": " deixando",
+      "start": 29.86,
+      "end": 30.18
+    },
+    {
+      "word": " você",
+      "start": 30.18,
+      "end": 30.46
+    },
+    {
+      "word": " com",
+      "start": 30.46,
+      "end": 30.64
+    },
+    {
+      "word": " sua",
+      "start": 30.64,
+      "end": 30.84
+    },
+    {
+      "word": " avó.",
+      "start": 30.84,
+      "end": 31.06
+    },
+    {
+      "word": " Anos",
+      "start": 31.94,
+      "end": 32.22
+    },
+    {
+      "word": " depois",
+      "start": 32.22,
+      "end": 32.52
+    },
+    {
+      "word": " ela",
+      "start": 32.52,
+      "end": 32.9
+    },
+    {
+      "word": " retorna,",
+      "start": 32.9,
+      "end": 33.4
+    },
+    {
+      "word": " mas",
+      "start": 33.96,
+      "end": 34.34
+    },
+    {
+      "word": " não",
+      "start": 34.34,
+      "end": 34.5
+    },
+    {
+      "word": " para",
+      "start": 34.5,
+      "end": 34.7
+    },
+    {
+      "word": " apoiar",
+      "start": 34.7,
+      "end": 35.16
+    },
+    {
+      "word": " seus",
+      "start": 35.16,
+      "end": 35.38
+    },
+    {
+      "word": " sonhos.",
+      "start": 35.38,
+      "end": 35.9
+    },
+    {
+      "word": " Ela",
+      "start": 36.48,
+      "end": 36.66
+    },
+    {
+      "word": " quer",
+      "start": 36.66,
+      "end": 36.78
+    },
+    {
+      "word": " que",
+      "start": 36.78,
+      "end": 36.88
+    },
+    {
+      "word": " você",
+      "start": 36.88,
+      "end": 37.1
+    },
+    {
+      "word": " abandone",
+      "start": 37.1,
+      "end": 37.62
+    },
+    {
+      "word": " os",
+      "start": 37.62,
+      "end": 37.8
+    },
+    {
+      "word": " estudos",
+      "start": 37.8,
+      "end": 38.34
+    },
+    {
+      "word": " e",
+      "start": 38.34,
+      "end": 38.62
+    },
+    {
+      "word": " cuide",
+      "start": 38.62,
+      "end": 38.96
+    },
+    {
+      "word": " da",
+      "start": 38.96,
+      "end": 39.1
+    },
+    {
+      "word": " fazenda",
+      "start": 39.1,
+      "end": 39.44
+    },
+    {
+      "word": " da",
+      "start": 39.44,
+      "end": 39.62
+    },
+    {
+      "word": " família.",
+      "start": 39.62,
+      "end": 40.0
+    },
+    {
+      "word": " Só",
+      "start": 40.76,
+      "end": 40.98
+    },
+    {
+      "word": " que",
+      "start": 40.98,
+      "end": 41.12
+    },
+    {
+      "word": " existe",
+      "start": 41.12,
+      "end": 41.34
+    },
+    {
+      "word": " um",
+      "start": 41.34,
+      "end": 41.46
+    },
+    {
+      "word": " problema.",
+      "start": 41.46,
+      "end": 41.82
+    },
+    {
+      "word": " Você",
+      "start": 42.62,
+      "end": 42.88
+    },
+    {
+      "word": " é",
+      "start": 42.88,
+      "end": 43.0
+    },
+    {
+      "word": " um",
+      "start": 43.0,
+      "end": 43.1
+    },
+    {
+      "word": " desastre",
+      "start": 43.1,
+      "end": 43.72
+    },
+    {
+      "word": " como",
+      "start": 43.72,
+      "end": 44.02
+    },
+    {
+      "word": " fazendeiro.",
+      "start": 44.02,
+      "end": 44.58
+    },
+    {
+      "word": " Você",
+      "start": 45.24,
+      "end": 45.58
+    },
+    {
+      "word": " acaba",
+      "start": 45.58,
+      "end": 45.74
+    },
+    {
+      "word": " voltando",
+      "start": 45.74,
+      "end": 46.34
+    },
+    {
+      "word": " para",
+      "start": 46.34,
+      "end": 46.5
+    },
+    {
+      "word": " a",
+      "start": 46.5,
+      "end": 46.54
+    },
+    {
+      "word": " escola",
+      "start": 46.54,
+      "end": 46.9
+    },
+    {
+      "word": " e",
+      "start": 46.9,
+      "end": 47.38
+    },
+    {
+      "word": " anos",
+      "start": 47.38,
+      "end": 47.7
+    },
+    {
+      "word": " depois",
+      "start": 47.7,
+      "end": 48.02
+    },
+    {
+      "word": " consegue",
+      "start": 48.02,
+      "end": 48.76
+    },
+    {
+      "word": " entrar",
+      "start": 48.76,
+      "end": 49.16
+    },
+    {
+      "word": " na",
+      "start": 49.16,
+      "end": 49.36
+    },
+    {
+      "word": " universidade",
+      "start": 49.36,
+      "end": 49.94
+    },
+    {
+      "word": " de",
+      "start": 49.94,
+      "end": 50.24
+    },
+    {
+      "word": " Cambridge.",
+      "start": 50.24,
+      "end": 50.64
+    },
+    {
+      "word": " Mas",
+      "start": 51.35,
+      "end": 51.66
+    },
+    {
+      "word": " quando",
+      "start": 51.66,
+      "end": 51.86
+    },
+    {
+      "word": " parece",
+      "start": 51.86,
+      "end": 52.16
+    },
+    {
+      "word": " que",
+      "start": 52.16,
+      "end": 52.36
+    },
+    {
+      "word": " sua",
+      "start": 52.36,
+      "end": 52.5
+    },
+    {
+      "word": " vida",
+      "start": 52.5,
+      "end": 52.76
+    },
+    {
+      "word": " finalmente",
+      "start": 52.76,
+      "end": 53.3
+    },
+    {
+      "word": " está",
+      "start": 53.3,
+      "end": 53.8
+    },
+    {
+      "word": " entrando",
+      "start": 53.8,
+      "end": 54.16
+    },
+    {
+      "word": " nos",
+      "start": 54.16,
+      "end": 54.42
+    },
+    {
+      "word": " eixos,",
+      "start": 54.42,
+      "end": 54.84
+    },
+    {
+      "word": " uma",
+      "start": 55.3,
+      "end": 55.6
+    },
+    {
+      "word": " epidemia",
+      "start": 55.6,
+      "end": 56.16
+    },
+    {
+      "word": " mortal",
+      "start": 56.16,
+      "end": 56.76
+    },
+    {
+      "word": " começa",
+      "start": 56.76,
+      "end": 57.18
+    },
+    {
+      "word": " a",
+      "start": 57.18,
+      "end": 57.52
+    },
+    {
+      "word": " devastar",
+      "start": 57.52,
+      "end": 58.04
+    },
+    {
+      "word": " em",
+      "start": 58.04,
+      "end": 58.16
+    },
+    {
+      "word": " Glaterra.",
+      "start": 58.16,
+      "end": 58.66
+    },
+    {
+      "word": " A",
+      "start": 59.2,
+      "end": 59.48
+    },
+    {
+      "word": " peste",
+      "start": 59.48,
+      "end": 59.86
+    },
+    {
+      "word": " se",
+      "start": 59.86,
+      "end": 60.1
+    },
+    {
+      "word": " espalha,",
+      "start": 60.1,
+      "end": 60.58
+    },
+    {
+      "word": " milhares",
+      "start": 61.34,
+      "end": 61.94
+    },
+    {
+      "word": " morrem,",
+      "start": 61.94,
+      "end": 62.42
+    },
+    {
+      "word": " e",
+      "start": 63.1,
+      "end": 63.3
+    },
+    {
+      "word": " a",
+      "start": 63.3,
+      "end": 63.34
+    },
+    {
+      "word": " universidade",
+      "start": 63.34,
+      "end": 63.84
+    },
+    {
+      "word": " fecha",
+      "start": 63.84,
+      "end": 64.32
+    },
+    {
+      "word": " suas",
+      "start": 64.32,
+      "end": 64.56
+    },
+    {
+      "word": " portas.",
+      "start": 64.56,
+      "end": 65.02
+    },
+    {
+      "word": " Você",
+      "start": 65.92,
+      "end": 66.16
+    },
+    {
+      "word": " é",
+      "start": 66.16,
+      "end": 66.28
+    },
+    {
+      "word": " obrigado",
+      "start": 66.28,
+      "end": 66.6
+    },
+    {
+      "word": " a",
+      "start": 66.6,
+      "end": 66.86
+    },
+    {
+      "word": " voltar",
+      "start": 66.86,
+      "end": 67.04
+    },
+    {
+      "word": " para",
+      "start": 67.04,
+      "end": 67.34
+    },
+    {
+      "word": " a",
+      "start": 67.34,
+      "end": 67.5
+    },
+    {
+      "word": " casa.",
+      "start": 67.5,
+      "end": 67.6
+    },
+    {
+      "word": " Só",
+      "start": 68.5,
+      "end": 68.64
+    },
+    {
+      "word": " que,",
+      "start": 68.64,
+      "end": 68.76
+    },
+    {
+      "word": " justamente",
+      "start": 68.78,
+      "end": 69.16
+    },
+    {
+      "word": " ali,",
+      "start": 69.16,
+      "end": 69.44
+    },
+    {
+      "word": " longe",
+      "start": 69.88,
+      "end": 70.14
+    },
+    {
+      "word": " das",
+      "start": 70.14,
+      "end": 70.36
+    },
+    {
+      "word": " salas",
+      "start": 70.36,
+      "end": 70.64
+    },
+    {
+      "word": " de",
+      "start": 70.64,
+      "end": 70.82
+    },
+    {
+      "word": " aula,",
+      "start": 70.82,
+      "end": 71.0
+    },
+    {
+      "word": " que",
+      "start": 71.34,
+      "end": 71.48
+    },
+    {
+      "word": " você",
+      "start": 71.48,
+      "end": 71.7
+    },
+    {
+      "word": " começa",
+      "start": 71.7,
+      "end": 71.96
+    },
+    {
+      "word": " a",
+      "start": 71.96,
+      "end": 72.14
+    },
+    {
+      "word": " investigar",
+      "start": 72.14,
+      "end": 72.62
+    },
+    {
+      "word": " uma",
+      "start": 72.62,
+      "end": 72.78
+    },
+    {
+      "word": " pergunta",
+      "start": 72.78,
+      "end": 73.16
+    },
+    {
+      "word": " extraordinária.",
+      "start": 73.16,
+      "end": 74.46
+    },
+    {
+      "word": " Se",
+      "start": 75.0,
+      "end": 75.52
+    },
+    {
+      "word": " a",
+      "start": 75.52,
+      "end": 75.66
+    },
+    {
+      "word": " Terra",
+      "start": 75.66,
+      "end": 75.88
+    },
+    {
+      "word": " consegue",
+      "start": 75.88,
+      "end": 76.44
+    },
+    {
+      "word": " puxar",
+      "start": 76.44,
+      "end": 76.92
+    },
+    {
+      "word": " uma",
+      "start": 76.92,
+      "end": 77.1
+    },
+    {
+      "word": " maçã,",
+      "start": 77.1,
+      "end": 77.48
+    },
+    {
+      "word": " porque",
+      "start": 78.26,
+      "end": 78.58
+    },
+    {
+      "word": " a",
+      "start": 78.58,
+      "end": 78.76
+    },
+    {
+      "word": " Lua",
+      "start": 78.76,
+      "end": 79.08
+    },
+    {
+      "word": " não",
+      "start": 79.08,
+      "end": 79.24
+    },
+    {
+      "word": " cai",
+      "start": 79.24,
+      "end": 79.52
+    },
+    {
+      "word": " sobre",
+      "start": 79.52,
+      "end": 79.8
+    },
+    {
+      "word": " nossas",
+      "start": 79.8,
+      "end": 80.1
+    },
+    {
+      "word": " cabeças?",
+      "start": 80.1,
+      "end": 80.6
+    },
+    {
+      "word": " A",
+      "start": 81.18,
+      "end": 81.58
+    },
+    {
+      "word": " resposta",
+      "start": 81.58,
+      "end": 81.92
+    },
+    {
+      "word": " é",
+      "start": 81.92,
+      "end": 82.2
+    },
+    {
+      "word": " que",
+      "start": 82.2,
+      "end": 82.3
+    },
+    {
+      "word": " a",
+      "start": 82.3,
+      "end": 82.4
+    },
+    {
+      "word": " Lua",
+      "start": 82.4,
+      "end": 82.7
+    },
+    {
+      "word": " também",
+      "start": 82.7,
+      "end": 83.2
+    },
+    {
+      "word": " está",
+      "start": 83.2,
+      "end": 83.62
+    },
+    {
+      "word": " caindo,",
+      "start": 83.62,
+      "end": 84.02
+    },
+    {
+      "word": " mas",
+      "start": 84.58,
+      "end": 84.92
+    },
+    {
+      "word": " ela",
+      "start": 84.92,
+      "end": 85.08
+    },
+    {
+      "word": " se",
+      "start": 85.08,
+      "end": 85.24
+    },
+    {
+      "word": " move",
+      "start": 85.24,
+      "end": 85.44
+    },
+    {
+      "word": " tão",
+      "start": 85.44,
+      "end": 85.76
+    },
+    {
+      "word": " rapidamente",
+      "start": 85.76,
+      "end": 86.34
+    },
+    {
+      "word": " para",
+      "start": 86.34,
+      "end": 86.56
+    },
+    {
+      "word": " os",
+      "start": 86.56,
+      "end": 86.68
+    },
+    {
+      "word": " lados",
+      "start": 86.68,
+      "end": 86.92
+    },
+    {
+      "word": " que",
+      "start": 86.92,
+      "end": 87.56
+    },
+    {
+      "word": " continua",
+      "start": 87.56,
+      "end": 88.04
+    },
+    {
+      "word": " contornando",
+      "start": 88.04,
+      "end": 88.74
+    },
+    {
+      "word": " a",
+      "start": 88.74,
+      "end": 88.88
+    },
+    {
+      "word": " Terra",
+      "start": 88.88,
+      "end": 89.14
+    },
+    {
+      "word": " sem",
+      "start": 89.14,
+      "end": 89.6
+    },
+    {
+      "word": " atingir",
+      "start": 89.6,
+      "end": 90.02
+    },
+    {
+      "word": " sua",
+      "start": 90.02,
+      "end": 90.18
+    },
+    {
+      "word": " superfície.",
+      "start": 90.18,
+      "end": 90.78
+    },
+    {
+      "word": " E",
+      "start": 91.56,
+      "end": 91.7
+    },
+    {
+      "word": " a",
+      "start": 91.7,
+      "end": 91.78
+    },
+    {
+      "word": " Terra",
+      "start": 91.78,
+      "end": 92.0
+    },
+    {
+      "word": " faz",
+      "start": 92.0,
+      "end": 92.24
+    },
+    {
+      "word": " algo",
+      "start": 92.24,
+      "end": 92.5
+    },
+    {
+      "word": " semelhante",
+      "start": 92.5,
+      "end": 93.08
+    },
+    {
+      "word": " ao",
+      "start": 93.08,
+      "end": 93.2
+    },
+    {
+      "word": " redor",
+      "start": 93.2,
+      "end": 93.5
+    },
+    {
+      "word": " do",
+      "start": 93.5,
+      "end": 93.68
+    },
+    {
+      "word": " Sol.",
+      "start": 93.68,
+      "end": 93.94
+    },
+    {
+      "word": " Você",
+      "start": 94.72,
+      "end": 95.0
+    },
+    {
+      "word": " percebe",
+      "start": 95.0,
+      "end": 95.56
+    },
+    {
+      "word": " que",
+      "start": 95.56,
+      "end": 95.82
+    },
+    {
+      "word": " a",
+      "start": 95.82,
+      "end": 96.24
+    },
+    {
+      "word": " mesma",
+      "start": 96.24,
+      "end": 96.58
+    },
+    {
+      "word": " gravidade",
+      "start": 96.58,
+      "end": 97.14
+    },
+    {
+      "word": " que",
+      "start": 97.14,
+      "end": 97.42
+    },
+    {
+      "word": " derruba",
+      "start": 97.42,
+      "end": 97.74
+    },
+    {
+      "word": " uma",
+      "start": 97.74,
+      "end": 97.94
+    },
+    {
+      "word": " simples",
+      "start": 97.94,
+      "end": 98.36
+    },
+    {
+      "word": " maçã",
+      "start": 98.36,
+      "end": 98.96
+    },
+    {
+      "word": " também",
+      "start": 98.96,
+      "end": 99.72
+    },
+    {
+      "word": " governa",
+      "start": 99.72,
+      "end": 100.44
+    },
+    {
+      "word": " ao",
+      "start": 100.44,
+      "end": 100.56
+    },
+    {
+      "word": " movimento",
+      "start": 100.56,
+      "end": 100.94
+    },
+    {
+      "word": " dos",
+      "start": 100.94,
+      "end": 101.28
+    },
+    {
+      "word": " planetas.",
+      "start": 101.28,
+      "end": 101.94
+    },
+    {
+      "word": " Você",
+      "start": 102.7,
+      "end": 103.06
+    },
+    {
+      "word": " é",
+      "start": 103.06,
+      "end": 103.2
+    },
+    {
+      "word": " Isaac",
+      "start": 103.2,
+      "end": 103.5
+    },
+    {
+      "word": " Newton.",
+      "start": 103.5,
+      "end": 103.92
+    },
+    {
+      "word": " E",
+      "start": 104.46,
+      "end": 104.9
+    },
+    {
+      "word": " ajudou",
+      "start": 104.9,
+      "end": 105.36
+    },
+    {
+      "word": " a",
+      "start": 105.36,
+      "end": 105.48
+    },
+    {
+      "word": " humanidade",
+      "start": 105.48,
+      "end": 105.98
+    },
+    {
+      "word": " a",
+      "start": 105.98,
+      "end": 106.54
+    },
+    {
+      "word": " descobrir",
+      "start": 106.54,
+      "end": 106.88
+    },
+    {
+      "word": " que",
+      "start": 106.88,
+      "end": 107.16
+    },
+    {
+      "word": " a",
+      "start": 107.16,
+      "end": 107.28
+    },
+    {
+      "word": " Terra",
+      "start": 107.28,
+      "end": 107.62
+    },
+    {
+      "word": " e",
+      "start": 107.62,
+      "end": 108.2
+    },
+    {
+      "word": " o",
+      "start": 108.2,
+      "end": 108.3
+    },
+    {
+      "word": " céu",
+      "start": 108.3,
+      "end": 108.78
+    },
+    {
+      "word": " obedecem",
+      "start": 108.78,
+      "end": 109.76
+    },
+    {
+      "word": " as",
+      "start": 109.76,
+      "end": 109.96
+    },
+    {
+      "word": " mesmas",
+      "start": 109.96,
+      "end": 110.54
+    },
+    {
+      "word": " leis.",
+      "start": 110.54,
+      "end": 110.98
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.28,
+      "text": " Imagine que você está sentado de baixo de uma árvore.",
+      "words": [
+        {
+          "word": " Imagine",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": " que",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "word": " você",
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "word": " está",
+          "start": 0.98,
+          "end": 1.2
+        },
+        {
+          "word": " sentado",
+          "start": 1.2,
+          "end": 2.06
+        },
+        {
+          "word": " de",
+          "start": 2.06,
+          "end": 2.26
+        },
+        {
+          "word": " baixo",
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "word": " de",
+          "start": 2.58,
+          "end": 2.74
+        },
+        {
+          "word": " uma",
+          "start": 2.74,
+          "end": 2.9
+        },
+        {
+          "word": " árvore.",
+          "start": 2.9,
+          "end": 3.28
+        }
+      ]
+    },
+    {
+      "start": 3.86,
+      "end": 9.66,
+      "text": " Quando, de repente, uma maçã cai bem na sua cabeça e, por mais absurdo que pareça,",
+      "words": [
+        {
+          "word": " Quando,",
+          "start": 3.86,
+          "end": 4.24
+        },
+        {
+          "word": " de",
+          "start": 4.32,
+          "end": 4.36
+        },
+        {
+          "word": " repente,",
+          "start": 4.36,
+          "end": 4.7
+        },
+        {
+          "word": " uma",
+          "start": 5.08,
+          "end": 5.22
+        },
+        {
+          "word": " maçã",
+          "start": 5.22,
+          "end": 5.76
+        },
+        {
+          "word": " cai",
+          "start": 5.76,
+          "end": 6.1
+        },
+        {
+          "word": " bem",
+          "start": 6.1,
+          "end": 6.54
+        },
+        {
+          "word": " na",
+          "start": 6.54,
+          "end": 6.68
+        },
+        {
+          "word": " sua",
+          "start": 6.68,
+          "end": 6.82
+        },
+        {
+          "word": " cabeça",
+          "start": 6.82,
+          "end": 7.14
+        },
+        {
+          "word": " e,",
+          "start": 7.14,
+          "end": 7.82
+        },
+        {
+          "word": " por",
+          "start": 7.88,
+          "end": 8.12
+        },
+        {
+          "word": " mais",
+          "start": 8.12,
+          "end": 8.32
+        },
+        {
+          "word": " absurdo",
+          "start": 8.32,
+          "end": 9.02
+        },
+        {
+          "word": " que",
+          "start": 9.02,
+          "end": 9.18
+        },
+        {
+          "word": " pareça,",
+          "start": 9.18,
+          "end": 9.66
+        }
+      ]
+    },
+    {
+      "start": 10.22,
+      "end": 15.42,
+      "text": " aquele pequeno acidente vai levar você a uma pergunta que mudaria a ciência para sempre.",
+      "words": [
+        {
+          "word": " aquele",
+          "start": 10.22,
+          "end": 10.42
+        },
+        {
+          "word": " pequeno",
+          "start": 10.42,
+          "end": 10.94
+        },
+        {
+          "word": " acidente",
+          "start": 10.94,
+          "end": 11.3
+        },
+        {
+          "word": " vai",
+          "start": 11.3,
+          "end": 11.7
+        },
+        {
+          "word": " levar",
+          "start": 11.7,
+          "end": 11.94
+        },
+        {
+          "word": " você",
+          "start": 11.94,
+          "end": 12.36
+        },
+        {
+          "word": " a",
+          "start": 12.36,
+          "end": 12.48
+        },
+        {
+          "word": " uma",
+          "start": 12.48,
+          "end": 12.62
+        },
+        {
+          "word": " pergunta",
+          "start": 12.62,
+          "end": 13.0
+        },
+        {
+          "word": " que",
+          "start": 13.0,
+          "end": 13.4
+        },
+        {
+          "word": " mudaria",
+          "start": 13.4,
+          "end": 13.94
+        },
+        {
+          "word": " a",
+          "start": 13.94,
+          "end": 14.2
+        },
+        {
+          "word": " ciência",
+          "start": 14.2,
+          "end": 14.64
+        },
+        {
+          "word": " para",
+          "start": 14.64,
+          "end": 14.88
+        },
+        {
+          "word": " sempre.",
+          "start": 14.88,
+          "end": 15.42
+        }
+      ]
+    },
+    {
+      "start": 16.22,
+      "end": 18.32,
+      "text": " Mas sua história começa muito antes disso.",
+      "words": [
+        {
+          "word": " Mas",
+          "start": 16.22,
+          "end": 16.48
+        },
+        {
+          "word": " sua",
+          "start": 16.48,
+          "end": 16.64
+        },
+        {
+          "word": " história",
+          "start": 16.64,
+          "end": 16.88
+        },
+        {
+          "word": " começa",
+          "start": 16.88,
+          "end": 17.2
+        },
+        {
+          "word": " muito",
+          "start": 17.2,
+          "end": 17.6
+        },
+        {
+          "word": " antes",
+          "start": 17.6,
+          "end": 17.96
+        },
+        {
+          "word": " disso.",
+          "start": 17.96,
+          "end": 18.32
+        }
+      ]
+    },
+    {
+      "start": 19.2,
+      "end": 22.34,
+      "text": " Você nasce na Inglaterra, em 1643.",
+      "words": [
+        {
+          "word": " Você",
+          "start": 19.2,
+          "end": 19.44
+        },
+        {
+          "word": " nasce",
+          "start": 19.44,
+          "end": 19.82
+        },
+        {
+          "word": " na",
+          "start": 19.82,
+          "end": 19.92
+        },
+        {
+          "word": " Inglaterra,",
+          "start": 19.92,
+          "end": 20.56
+        },
+        {
+          "word": " em",
+          "start": 20.9,
+          "end": 20.96
+        },
+        {
+          "word": " 1643.",
+          "start": 20.96,
+          "end": 22.34
+        }
+      ]
+    },
+    {
+      "start": 23.34,
+      "end": 25.46,
+      "text": " Seu pai morreu antes mesmo de você nascer.",
+      "words": [
+        {
+          "word": " Seu",
+          "start": 23.34,
+          "end": 23.54
+        },
+        {
+          "word": " pai",
+          "start": 23.54,
+          "end": 23.66
+        },
+        {
+          "word": " morreu",
+          "start": 23.66,
+          "end": 24.02
+        },
+        {
+          "word": " antes",
+          "start": 24.02,
+          "end": 24.4
+        },
+        {
+          "word": " mesmo",
+          "start": 24.4,
+          "end": 24.78
+        },
+        {
+          "word": " de",
+          "start": 24.78,
+          "end": 24.92
+        },
+        {
+          "word": " você",
+          "start": 24.92,
+          "end": 25.14
+        },
+        {
+          "word": " nascer.",
+          "start": 25.14,
+          "end": 25.46
+        }
+      ]
+    },
+    {
+      "start": 26.18,
+      "end": 31.06,
+      "text": " Ao três anos, sua mãe se casa novamente e vai embora, deixando você com sua avó.",
+      "words": [
+        {
+          "word": " Ao",
+          "start": 25.96,
+          "end": 26.28
+        },
+        {
+          "word": " três",
+          "start": 26.28,
+          "end": 26.54
+        },
+        {
+          "word": " anos,",
+          "start": 26.54,
+          "end": 26.88
+        },
+        {
+          "word": " sua",
+          "start": 27.22,
+          "end": 27.38
+        },
+        {
+          "word": " mãe",
+          "start": 27.38,
+          "end": 27.56
+        },
+        {
+          "word": " se",
+          "start": 27.56,
+          "end": 27.78
+        },
+        {
+          "word": " casa",
+          "start": 27.78,
+          "end": 27.98
+        },
+        {
+          "word": " novamente",
+          "start": 27.98,
+          "end": 28.32
+        },
+        {
+          "word": " e",
+          "start": 28.32,
+          "end": 28.94
+        },
+        {
+          "word": " vai",
+          "start": 28.94,
+          "end": 29.1
+        },
+        {
+          "word": " embora,",
+          "start": 29.1,
+          "end": 29.5
+        },
+        {
+          "word": " deixando",
+          "start": 29.86,
+          "end": 30.18
+        },
+        {
+          "word": " você",
+          "start": 30.18,
+          "end": 30.46
+        },
+        {
+          "word": " com",
+          "start": 30.46,
+          "end": 30.64
+        },
+        {
+          "word": " sua",
+          "start": 30.64,
+          "end": 30.84
+        },
+        {
+          "word": " avó.",
+          "start": 30.84,
+          "end": 31.06
+        }
+      ]
+    },
+    {
+      "start": 31.94,
+      "end": 35.9,
+      "text": " Anos depois ela retorna, mas não para apoiar seus sonhos.",
+      "words": [
+        {
+          "word": " Anos",
+          "start": 31.94,
+          "end": 32.22
+        },
+        {
+          "word": " depois",
+          "start": 32.22,
+          "end": 32.52
+        },
+        {
+          "word": " ela",
+          "start": 32.52,
+          "end": 32.9
+        },
+        {
+          "word": " retorna,",
+          "start": 32.9,
+          "end": 33.4
+        },
+        {
+          "word": " mas",
+          "start": 33.96,
+          "end": 34.34
+        },
+        {
+          "word": " não",
+          "start": 34.34,
+          "end": 34.5
+        },
+        {
+          "word": " para",
+          "start": 34.5,
+          "end": 34.7
+        },
+        {
+          "word": " apoiar",
+          "start": 34.7,
+          "end": 35.16
+        },
+        {
+          "word": " seus",
+          "start": 35.16,
+          "end": 35.38
+        },
+        {
+          "word": " sonhos.",
+          "start": 35.38,
+          "end": 35.9
+        }
+      ]
+    },
+    {
+      "start": 36.48,
+      "end": 40.0,
+      "text": " Ela quer que você abandone os estudos e cuide da fazenda da família.",
+      "words": [
+        {
+          "word": " Ela",
+          "start": 36.48,
+          "end": 36.66
+        },
+        {
+          "word": " quer",
+          "start": 36.66,
+          "end": 36.78
+        },
+        {
+          "word": " que",
+          "start": 36.78,
+          "end": 36.88
+        },
+        {
+          "word": " você",
+          "start": 36.88,
+          "end": 37.1
+        },
+        {
+          "word": " abandone",
+          "start": 37.1,
+          "end": 37.62
+        },
+        {
+          "word": " os",
+          "start": 37.62,
+          "end": 37.8
+        },
+        {
+          "word": " estudos",
+          "start": 37.8,
+          "end": 38.34
+        },
+        {
+          "word": " e",
+          "start": 38.34,
+          "end": 38.62
+        },
+        {
+          "word": " cuide",
+          "start": 38.62,
+          "end": 38.96
+        },
+        {
+          "word": " da",
+          "start": 38.96,
+          "end": 39.1
+        },
+        {
+          "word": " fazenda",
+          "start": 39.1,
+          "end": 39.44
+        },
+        {
+          "word": " da",
+          "start": 39.44,
+          "end": 39.62
+        },
+        {
+          "word": " família.",
+          "start": 39.62,
+          "end": 40.0
+        }
+      ]
+    },
+    {
+      "start": 40.76,
+      "end": 41.82,
+      "text": " Só que existe um problema.",
+      "words": [
+        {
+          "word": " Só",
+          "start": 40.76,
+          "end": 40.98
+        },
+        {
+          "word": " que",
+          "start": 40.98,
+          "end": 41.12
+        },
+        {
+          "word": " existe",
+          "start": 41.12,
+          "end": 41.34
+        },
+        {
+          "word": " um",
+          "start": 41.34,
+          "end": 41.46
+        },
+        {
+          "word": " problema.",
+          "start": 41.46,
+          "end": 41.82
+        }
+      ]
+    },
+    {
+      "start": 42.62,
+      "end": 44.58,
+      "text": " Você é um desastre como fazendeiro.",
+      "words": [
+        {
+          "word": " Você",
+          "start": 42.62,
+          "end": 42.88
+        },
+        {
+          "word": " é",
+          "start": 42.88,
+          "end": 43.0
+        },
+        {
+          "word": " um",
+          "start": 43.0,
+          "end": 43.1
+        },
+        {
+          "word": " desastre",
+          "start": 43.1,
+          "end": 43.72
+        },
+        {
+          "word": " como",
+          "start": 43.72,
+          "end": 44.02
+        },
+        {
+          "word": " fazendeiro.",
+          "start": 44.02,
+          "end": 44.58
+        }
+      ]
+    },
+    {
+      "start": 45.24,
+      "end": 50.64,
+      "text": " Você acaba voltando para a escola e anos depois consegue entrar na universidade de Cambridge.",
+      "words": [
+        {
+          "word": " Você",
+          "start": 45.24,
+          "end": 45.58
+        },
+        {
+          "word": " acaba",
+          "start": 45.58,
+          "end": 45.74
+        },
+        {
+          "word": " voltando",
+          "start": 45.74,
+          "end": 46.34
+        },
+        {
+          "word": " para",
+          "start": 46.34,
+          "end": 46.5
+        },
+        {
+          "word": " a",
+          "start": 46.5,
+          "end": 46.54
+        },
+        {
+          "word": " escola",
+          "start": 46.54,
+          "end": 46.9
+        },
+        {
+          "word": " e",
+          "start": 46.9,
+          "end": 47.38
+        },
+        {
+          "word": " anos",
+          "start": 47.38,
+          "end": 47.7
+        },
+        {
+          "word": " depois",
+          "start": 47.7,
+          "end": 48.02
+        },
+        {
+          "word": " consegue",
+          "start": 48.02,
+          "end": 48.76
+        },
+        {
+          "word": " entrar",
+          "start": 48.76,
+          "end": 49.16
+        },
+        {
+          "word": " na",
+          "start": 49.16,
+          "end": 49.36
+        },
+        {
+          "word": " universidade",
+          "start": 49.36,
+          "end": 49.94
+        },
+        {
+          "word": " de",
+          "start": 49.94,
+          "end": 50.24
+        },
+        {
+          "word": " Cambridge.",
+          "start": 50.24,
+          "end": 50.64
+        }
+      ]
+    },
+    {
+      "start": 51.44,
+      "end": 54.84,
+      "text": " Mas quando parece que sua vida finalmente está entrando nos eixos,",
+      "words": [
+        {
+          "word": " Mas",
+          "start": 51.35,
+          "end": 51.66
+        },
+        {
+          "word": " quando",
+          "start": 51.66,
+          "end": 51.86
+        },
+        {
+          "word": " parece",
+          "start": 51.86,
+          "end": 52.16
+        },
+        {
+          "word": " que",
+          "start": 52.16,
+          "end": 52.36
+        },
+        {
+          "word": " sua",
+          "start": 52.36,
+          "end": 52.5
+        },
+        {
+          "word": " vida",
+          "start": 52.5,
+          "end": 52.76
+        },
+        {
+          "word": " finalmente",
+          "start": 52.76,
+          "end": 53.3
+        },
+        {
+          "word": " está",
+          "start": 53.3,
+          "end": 53.8
+        },
+        {
+          "word": " entrando",
+          "start": 53.8,
+          "end": 54.16
+        },
+        {
+          "word": " nos",
+          "start": 54.16,
+          "end": 54.42
+        },
+        {
+          "word": " eixos,",
+          "start": 54.42,
+          "end": 54.84
+        }
+      ]
+    },
+    {
+      "start": 55.3,
+      "end": 58.66,
+      "text": " uma epidemia mortal começa a devastar em Glaterra.",
+      "words": [
+        {
+          "word": " uma",
+          "start": 55.3,
+          "end": 55.6
+        },
+        {
+          "word": " epidemia",
+          "start": 55.6,
+          "end": 56.16
+        },
+        {
+          "word": " mortal",
+          "start": 56.16,
+          "end": 56.76
+        },
+        {
+          "word": " começa",
+          "start": 56.76,
+          "end": 57.18
+        },
+        {
+          "word": " a",
+          "start": 57.18,
+          "end": 57.52
+        },
+        {
+          "word": " devastar",
+          "start": 57.52,
+          "end": 58.04
+        },
+        {
+          "word": " em",
+          "start": 58.04,
+          "end": 58.16
+        },
+        {
+          "word": " Glaterra.",
+          "start": 58.16,
+          "end": 58.66
+        }
+      ]
+    },
+    {
+      "start": 59.2,
+      "end": 65.02,
+      "text": " A peste se espalha, milhares morrem, e a universidade fecha suas portas.",
+      "words": [
+        {
+          "word": " A",
+          "start": 59.2,
+          "end": 59.48
+        },
+        {
+          "word": " peste",
+          "start": 59.48,
+          "end": 59.86
+        },
+        {
+          "word": " se",
+          "start": 59.86,
+          "end": 60.1
+        },
+        {
+          "word": " espalha,",
+          "start": 60.1,
+          "end": 60.58
+        },
+        {
+          "word": " milhares",
+          "start": 61.34,
+          "end": 61.94
+        },
+        {
+          "word": " morrem,",
+          "start": 61.94,
+          "end": 62.42
+        },
+        {
+          "word": " e",
+          "start": 63.1,
+          "end": 63.3
+        },
+        {
+          "word": " a",
+          "start": 63.3,
+          "end": 63.34
+        },
+        {
+          "word": " universidade",
+          "start": 63.34,
+          "end": 63.84
+        },
+        {
+          "word": " fecha",
+          "start": 63.84,
+          "end": 64.32
+        },
+        {
+          "word": " suas",
+          "start": 64.32,
+          "end": 64.56
+        },
+        {
+          "word": " portas.",
+          "start": 64.56,
+          "end": 65.02
+        }
+      ]
+    },
+    {
+      "start": 65.92,
+      "end": 67.6,
+      "text": " Você é obrigado a voltar para a casa.",
+      "words": [
+        {
+          "word": " Você",
+          "start": 65.92,
+          "end": 66.16
+        },
+        {
+          "word": " é",
+          "start": 66.16,
+          "end": 66.28
+        },
+        {
+          "word": " obrigado",
+          "start": 66.28,
+          "end": 66.6
+        },
+        {
+          "word": " a",
+          "start": 66.6,
+          "end": 66.86
+        },
+        {
+          "word": " voltar",
+          "start": 66.86,
+          "end": 67.04
+        },
+        {
+          "word": " para",
+          "start": 67.04,
+          "end": 67.34
+        },
+        {
+          "word": " a",
+          "start": 67.34,
+          "end": 67.5
+        },
+        {
+          "word": " casa.",
+          "start": 67.5,
+          "end": 67.6
+        }
+      ]
+    },
+    {
+      "start": 68.5,
+      "end": 71.0,
+      "text": " Só que, justamente ali, longe das salas de aula,",
+      "words": [
+        {
+          "word": " Só",
+          "start": 68.5,
+          "end": 68.64
+        },
+        {
+          "word": " que,",
+          "start": 68.64,
+          "end": 68.76
+        },
+        {
+          "word": " justamente",
+          "start": 68.78,
+          "end": 69.16
+        },
+        {
+          "word": " ali,",
+          "start": 69.16,
+          "end": 69.44
+        },
+        {
+          "word": " longe",
+          "start": 69.88,
+          "end": 70.14
+        },
+        {
+          "word": " das",
+          "start": 70.14,
+          "end": 70.36
+        },
+        {
+          "word": " salas",
+          "start": 70.36,
+          "end": 70.64
+        },
+        {
+          "word": " de",
+          "start": 70.64,
+          "end": 70.82
+        },
+        {
+          "word": " aula,",
+          "start": 70.82,
+          "end": 71.0
+        }
+      ]
+    },
+    {
+      "start": 71.34,
+      "end": 74.46,
+      "text": " que você começa a investigar uma pergunta extraordinária.",
+      "words": [
+        {
+          "word": " que",
+          "start": 71.34,
+          "end": 71.48
+        },
+        {
+          "word": " você",
+          "start": 71.48,
+          "end": 71.7
+        },
+        {
+          "word": " começa",
+          "start": 71.7,
+          "end": 71.96
+        },
+        {
+          "word": " a",
+          "start": 71.96,
+          "end": 72.14
+        },
+        {
+          "word": " investigar",
+          "start": 72.14,
+          "end": 72.62
+        },
+        {
+          "word": " uma",
+          "start": 72.62,
+          "end": 72.78
+        },
+        {
+          "word": " pergunta",
+          "start": 72.78,
+          "end": 73.16
+        },
+        {
+          "word": " extraordinária.",
+          "start": 73.16,
+          "end": 74.46
+        }
+      ]
+    },
+    {
+      "start": 75.0,
+      "end": 77.48,
+      "text": " Se a Terra consegue puxar uma maçã,",
+      "words": [
+        {
+          "word": " Se",
+          "start": 75.0,
+          "end": 75.52
+        },
+        {
+          "word": " a",
+          "start": 75.52,
+          "end": 75.66
+        },
+        {
+          "word": " Terra",
+          "start": 75.66,
+          "end": 75.88
+        },
+        {
+          "word": " consegue",
+          "start": 75.88,
+          "end": 76.44
+        },
+        {
+          "word": " puxar",
+          "start": 76.44,
+          "end": 76.92
+        },
+        {
+          "word": " uma",
+          "start": 76.92,
+          "end": 77.1
+        },
+        {
+          "word": " maçã,",
+          "start": 77.1,
+          "end": 77.48
+        }
+      ]
+    },
+    {
+      "start": 78.28,
+      "end": 80.6,
+      "text": " porque a Lua não cai sobre nossas cabeças?",
+      "words": [
+        {
+          "word": " porque",
+          "start": 78.26,
+          "end": 78.58
+        },
+        {
+          "word": " a",
+          "start": 78.58,
+          "end": 78.76
+        },
+        {
+          "word": " Lua",
+          "start": 78.76,
+          "end": 79.08
+        },
+        {
+          "word": " não",
+          "start": 79.08,
+          "end": 79.24
+        },
+        {
+          "word": " cai",
+          "start": 79.24,
+          "end": 79.52
+        },
+        {
+          "word": " sobre",
+          "start": 79.52,
+          "end": 79.8
+        },
+        {
+          "word": " nossas",
+          "start": 79.8,
+          "end": 80.1
+        },
+        {
+          "word": " cabeças?",
+          "start": 80.1,
+          "end": 80.6
+        }
+      ]
+    },
+    {
+      "start": 81.18,
+      "end": 84.02,
+      "text": " A resposta é que a Lua também está caindo,",
+      "words": [
+        {
+          "word": " A",
+          "start": 81.18,
+          "end": 81.58
+        },
+        {
+          "word": " resposta",
+          "start": 81.58,
+          "end": 81.92
+        },
+        {
+          "word": " é",
+          "start": 81.92,
+          "end": 82.2
+        },
+        {
+          "word": " que",
+          "start": 82.2,
+          "end": 82.3
+        },
+        {
+          "word": " a",
+          "start": 82.3,
+          "end": 82.4
+        },
+        {
+          "word": " Lua",
+          "start": 82.4,
+          "end": 82.7
+        },
+        {
+          "word": " também",
+          "start": 82.7,
+          "end": 83.2
+        },
+        {
+          "word": " está",
+          "start": 83.2,
+          "end": 83.62
+        },
+        {
+          "word": " caindo,",
+          "start": 83.62,
+          "end": 84.02
+        }
+      ]
+    },
+    {
+      "start": 84.58,
+      "end": 86.92,
+      "text": " mas ela se move tão rapidamente para os lados",
+      "words": [
+        {
+          "word": " mas",
+          "start": 84.58,
+          "end": 84.92
+        },
+        {
+          "word": " ela",
+          "start": 84.92,
+          "end": 85.08
+        },
+        {
+          "word": " se",
+          "start": 85.08,
+          "end": 85.24
+        },
+        {
+          "word": " move",
+          "start": 85.24,
+          "end": 85.44
+        },
+        {
+          "word": " tão",
+          "start": 85.44,
+          "end": 85.76
+        },
+        {
+          "word": " rapidamente",
+          "start": 85.76,
+          "end": 86.34
+        },
+        {
+          "word": " para",
+          "start": 86.34,
+          "end": 86.56
+        },
+        {
+          "word": " os",
+          "start": 86.56,
+          "end": 86.68
+        },
+        {
+          "word": " lados",
+          "start": 86.68,
+          "end": 86.92
+        }
+      ]
+    },
+    {
+      "start": 86.92,
+      "end": 90.78,
+      "text": " que continua contornando a Terra sem atingir sua superfície.",
+      "words": [
+        {
+          "word": " que",
+          "start": 86.92,
+          "end": 87.56
+        },
+        {
+          "word": " continua",
+          "start": 87.56,
+          "end": 88.04
+        },
+        {
+          "word": " contornando",
+          "start": 88.04,
+          "end": 88.74
+        },
+        {
+          "word": " a",
+          "start": 88.74,
+          "end": 88.88
+        },
+        {
+          "word": " Terra",
+          "start": 88.88,
+          "end": 89.14
+        },
+        {
+          "word": " sem",
+          "start": 89.14,
+          "end": 89.6
+        },
+        {
+          "word": " atingir",
+          "start": 89.6,
+          "end": 90.02
+        },
+        {
+          "word": " sua",
+          "start": 90.02,
+          "end": 90.18
+        },
+        {
+          "word": " superfície.",
+          "start": 90.18,
+          "end": 90.78
+        }
+      ]
+    },
+    {
+      "start": 91.56,
+      "end": 93.94,
+      "text": " E a Terra faz algo semelhante ao redor do Sol.",
+      "words": [
+        {
+          "word": " E",
+          "start": 91.56,
+          "end": 91.7
+        },
+        {
+          "word": " a",
+          "start": 91.7,
+          "end": 91.78
+        },
+        {
+          "word": " Terra",
+          "start": 91.78,
+          "end": 92.0
+        },
+        {
+          "word": " faz",
+          "start": 92.0,
+          "end": 92.24
+        },
+        {
+          "word": " algo",
+          "start": 92.24,
+          "end": 92.5
+        },
+        {
+          "word": " semelhante",
+          "start": 92.5,
+          "end": 93.08
+        },
+        {
+          "word": " ao",
+          "start": 93.08,
+          "end": 93.2
+        },
+        {
+          "word": " redor",
+          "start": 93.2,
+          "end": 93.5
+        },
+        {
+          "word": " do",
+          "start": 93.5,
+          "end": 93.68
+        },
+        {
+          "word": " Sol.",
+          "start": 93.68,
+          "end": 93.94
+        }
+      ]
+    },
+    {
+      "start": 94.72,
+      "end": 98.96,
+      "text": " Você percebe que a mesma gravidade que derruba uma simples maçã",
+      "words": [
+        {
+          "word": " Você",
+          "start": 94.72,
+          "end": 95.0
+        },
+        {
+          "word": " percebe",
+          "start": 95.0,
+          "end": 95.56
+        },
+        {
+          "word": " que",
+          "start": 95.56,
+          "end": 95.82
+        },
+        {
+          "word": " a",
+          "start": 95.82,
+          "end": 96.24
+        },
+        {
+          "word": " mesma",
+          "start": 96.24,
+          "end": 96.58
+        },
+        {
+          "word": " gravidade",
+          "start": 96.58,
+          "end": 97.14
+        },
+        {
+          "word": " que",
+          "start": 97.14,
+          "end": 97.42
+        },
+        {
+          "word": " derruba",
+          "start": 97.42,
+          "end": 97.74
+        },
+        {
+          "word": " uma",
+          "start": 97.74,
+          "end": 97.94
+        },
+        {
+          "word": " simples",
+          "start": 97.94,
+          "end": 98.36
+        },
+        {
+          "word": " maçã",
+          "start": 98.36,
+          "end": 98.96
+        }
+      ]
+    },
+    {
+      "start": 98.96,
+      "end": 101.94,
+      "text": " também governa ao movimento dos planetas.",
+      "words": [
+        {
+          "word": " também",
+          "start": 98.96,
+          "end": 99.72
+        },
+        {
+          "word": " governa",
+          "start": 99.72,
+          "end": 100.44
+        },
+        {
+          "word": " ao",
+          "start": 100.44,
+          "end": 100.56
+        },
+        {
+          "word": " movimento",
+          "start": 100.56,
+          "end": 100.94
+        },
+        {
+          "word": " dos",
+          "start": 100.94,
+          "end": 101.28
+        },
+        {
+          "word": " planetas.",
+          "start": 101.28,
+          "end": 101.94
+        }
+      ]
+    },
+    {
+      "start": 102.7,
+      "end": 103.92,
+      "text": " Você é Isaac Newton.",
+      "words": [
+        {
+          "word": " Você",
+          "start": 102.7,
+          "end": 103.06
+        },
+        {
+          "word": " é",
+          "start": 103.06,
+          "end": 103.2
+        },
+        {
+          "word": " Isaac",
+          "start": 103.2,
+          "end": 103.5
+        },
+        {
+          "word": " Newton.",
+          "start": 103.5,
+          "end": 103.92
+        }
+      ]
+    },
+    {
+      "start": 104.72,
+      "end": 108.78,
+      "text": " E ajudou a humanidade a descobrir que a Terra e o céu",
+      "words": [
+        {
+          "word": " E",
+          "start": 104.46,
+          "end": 104.9
+        },
+        {
+          "word": " ajudou",
+          "start": 104.9,
+          "end": 105.36
+        },
+        {
+          "word": " a",
+          "start": 105.36,
+          "end": 105.48
+        },
+        {
+          "word": " humanidade",
+          "start": 105.48,
+          "end": 105.98
+        },
+        {
+          "word": " a",
+          "start": 105.98,
+          "end": 106.54
+        },
+        {
+          "word": " descobrir",
+          "start": 106.54,
+          "end": 106.88
+        },
+        {
+          "word": " que",
+          "start": 106.88,
+          "end": 107.16
+        },
+        {
+          "word": " a",
+          "start": 107.16,
+          "end": 107.28
+        },
+        {
+          "word": " Terra",
+          "start": 107.28,
+          "end": 107.62
+        },
+        {
+          "word": " e",
+          "start": 107.62,
+          "end": 108.2
+        },
+        {
+          "word": " o",
+          "start": 108.2,
+          "end": 108.3
+        },
+        {
+          "word": " céu",
+          "start": 108.3,
+          "end": 108.78
+        }
+      ]
+    },
+    {
+      "start": 108.78,
+      "end": 110.98,
+      "text": " obedecem as mesmas leis.",
+      "words": [
+        {
+          "word": " obedecem",
+          "start": 108.78,
+          "end": 109.76
+        },
+        {
+          "word": " as",
+          "start": 109.76,
+          "end": 109.96
+        },
+        {
+          "word": " mesmas",
+          "start": 109.96,
+          "end": 110.54
+        },
+        {
+          "word": " leis.",
+          "start": 110.54,
+          "end": 110.98
+        }
+      ]
+    }
+  ]
+}
