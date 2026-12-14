@@ -15,6 +15,10 @@
 - Os cenários e adereços adicionais são fontes procedurais de produção nesta revisão, ainda não modelos GLB aprovados na biblioteca persistente. Não promover revisões nem atualizar o arquivo narrativo histórico como episódio aprovado.
 - A prévia local serve para avaliação privada. Não publicar vídeo, spoilers ou resultados da votação; **não executar push público** sem permissão.
 - O pré-teste incremental de figurantes (`crowd` + `buildCharacter`, detalhe `far`) montou 10/25/50 instâncias com 239/601/1197 meshes em 18/24/35 ms respectivamente no Node deste Codespace. **Isto mede apenas construção em CPU, não FPS de WebGL nem draw calls**; o render real de 5 s exibiu avisos de stall de leitura da GPU. A produção usa 10 figurantes na universidade e 32 no pátio, sem carregar o acervo inteiro.
+- Check do projeto após as correções finais: **0 erros**, runtime/layout/craft/audio sem avisos. Restam **cinco avisos estruturais** de lint (`timeline_track_too_dense` e quatro `nested_structure_needs_subcomposition`): overlays e grupo de legendas estão editáveis porém montados no documento principal; refatoração em subcomposições é recomendada na revisão seguinte, não é aprovação de arte.
+- Inspeção dos snapshots 0,8/1,6/70/81 s: mão alcança o despertador, tela apaga; mão flutuante foi removida da revelação no pátio; alerta foi estreitado para manter texto na safe area. Ainda há limites de rig/figurantes; não confundir check técnico com aprovação.
+- Inspeção adicional do roteiro por palavra revelou que a primeira legenda de L01 começava 0,86 s após a palavra real: em `build-episode.mjs` a primeira legenda de cada fala passa a ser ancorada à primeira palavra **medida** do WAV, mesmo se o ASR não reconhecer sua grafia.
+- A ficha de vistas `styleframe/character-views.html` mostra frente, perfil e ¾ de cada identidade. A primeira inspeção confirmou que o cabelo de Clara parecia curto e todos os rostos se assemelhavam demais; o gerador copiado **apenas para este episódio** recebeu volumes de cabelo longo e dedos de primeiro plano. A biblioteca original não foi sobrescrita nem canonizada.
 
 ## Evidência
 

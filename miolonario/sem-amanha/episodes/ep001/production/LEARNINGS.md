@@ -1,0 +1,9 @@
+# EP001 — aprendizados verificados e limites
+
+- A síntese agrupada por personagem com `gemini-3.8-flash-tts` gerou um WAV original por voz (Lucas, Dante, Clara); a transcrição automática de fala informal não preservou todas as grafias do roteiro. `L01` teve a primeira palavra transcrita diferente e inicialmente cortada pelo alinhamento; foi necessário incluir o início medido da emissão (0,69 s). Não usar correspondência lexical perfeita como único gate.
+- A montagem por `adelay` + `amix` + `alimiter` ficou 0,005 s deslocada em relação à entrada dos cortes; o pico do mix atingiu -0,8 dBFS. A correlação de janelas confirmou início de todos os vinte cortes, sem substituir audição humana.
+- No Chrome headless deste ambiente, o teste 3D de 5 s em 720×1280/30 fps teve aviso de GPU stall ao ler pixels. O primeiro comando foi cancelado por timeout externo de 120 s; com timeout ampliado e dois workers, renderizou 5,000 s em MP4 com áudio. A causa foi o limite da execução, não perda de frames.
+- Em POV, um antebraço de rig simplificado parece desanexado quando sobreposto a uma tomada ampla. Após inspeção, a mão ficou restrita à ação de desligar o celular. Isto é uma correção **deste take**, não regra geral contra mãos em POV.
+- A prévia do pátio misturava infectados e cidade no mesmo quadro e antecipava a escala antes da fala de Dante; separar o plano da cidade do posterior tilt para o pátio tornou a revelação coerente com a ordem do roteiro.
+- O lint de HyperFrames não mede a qualidade da atuação nem detecta silhuetas de manequim. Mesmo com check técnico sem erros, rig, arquitetura modular e movimento ainda carecem de aprovação artística e temporal.
+- Artefatos auxiliares (snapshots, teste de 5 s) não substituem o episódio integral. Roteiro, escolha e continuidade não se tornam cânone apenas por estarem em código ou num render de rascunho.

@@ -141,7 +141,10 @@ function captionsFor(l){
   const segments=[];
   for(let i=0;i<official.length;i+=3){
     const j=Math.min(official.length,i+3),indices=map.slice(i,j);
-    const first=heard[Math.min(...indices)],last=heard[Math.max(...indices)];
+    // A misrecognized *first* word must not delay the opening caption:
+    // anchor the initial group to the first measured word, not its first exact
+    // lexical match (e.g. "Engraçado" transcribed as "Engraçada").
+    const first=heard[i===0?0:Math.min(...indices)],last=heard[Math.max(...indices)];
     if(!first||!last)continue;
     const start=Math.max(l.start,l.start+first.start-l.startInOriginal);
     const finish=Math.min(l.start+l.measuredCutDuration,

@@ -30,14 +30,24 @@ function buildCharacter(T,d,{detail="near"}={}) {
  ell(head,"mouth",0,.045,.104,.037,.007,.009,0x754e42);
  if(d.hairStyle!=="bald"){
  ell(head,"hair-base",0,.215,-.015,.124,.075,.115,d.hair);
- if(d.hairStyle==="long")ell(head,"back-hair",0,.075,-.077,.118,.19,.07,d.hair);
+  if(d.hairStyle==="long"){
+   ell(head,"back-hair",0,.035,-.065,.145,.30,.095,d.hair);
+   for(const side of [-1,1]){
+    ell(head,"face-framing-hair",side*.115,.047,.065,.044,.21,.058,d.hair);
+    ell(head,"shoulder-hair",side*.12,-.10,-.015,.055,.16,.073,d.hair);
+   }
+   ell(head,"fringe",0,.218,.074,.108,.040,.064,d.hair);
+  }
  const r=rng(d.id+":hair"),n=detail==="far"?0:d.hairStyle==="curly"?26:12;
  for(let i=0;i<n;i++){const a=r()*Math.PI*2,rad=Math.sqrt(r())*.096;let m=ell(head,"hair-lock",Math.cos(a)*rad,.23+r()*.028,Math.sin(a)*rad-.012,.026+r()*.024,.021+r()*.029,.028+r()*.025,d.hair);m.rotation.z=r()-.5;}
  }
  for(const s of [-1,1]){
  const side=s<0?"L":"R";
  const arm=joint(torso,"arm"+side,s*.20*b,.41,0);ell(arm,"sleeve",s*.028,-.065,0,.081,.119,.078,shirt);ell(arm,"upperArm",s*.036,-.16,0,.052,.13,.052,skin);
- const elbow=joint(arm,"elbow"+side,s*.04,-.25,0);ell(elbow,"forearm",0,-.115,0,.046,.13,.046,skin);ell(elbow,"hand",0,-.245,0,.044,.061,.032,skin);arm.rotation.z=s*.12;
+  const elbow=joint(arm,"elbow"+side,s*.04,-.25,0);ell(elbow,"forearm",0,-.115,0,.046,.13,.046,skin);ell(elbow,"hand",0,-.245,0,.044,.061,.032,skin);
+  if(detail!=="far")for(let finger=0;finger<4;finger++)
+   ell(elbow,"finger",-.032+finger*.021,-.299,0,.009,.030-(finger===3?.007:0),.012,skin);
+  arm.rotation.z=s*.12;
  const leg=joint(pelvis,"leg"+side,s*.095*b,-.025,0);ell(leg,"thigh",0,-.20,0,.082,.225,.09,pants);const knee=joint(leg,"knee"+side,0,-.41,0);ell(knee,"shin",0,-.19,0,.063,.21,.067,pants);ell(knee,"shoe",0,-.41,.045,.074,.064,.126,0x292927);
  }
  group.scale.setScalar(d.height/1.80);return group;

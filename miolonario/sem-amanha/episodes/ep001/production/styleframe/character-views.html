@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sem Amanhã · vistas de elenco · estudo não aprovado</title>
+<style>
+html,body{margin:0;background:#182420;color:#e8e8da;font-family:Arial,sans-serif}
+#root{position:relative;width:720px;height:1280px;overflow:hidden}
+canvas{display:block;width:720px;height:1280px}
+.label{position:absolute;left:48px;font-size:22px;font-weight:700;letter-spacing:.08em}
+.views{position:absolute;top:48px;left:80px;right:75px;display:flex;justify-content:space-between;font-size:19px;font-weight:700}
+.footer{position:absolute;bottom:64px;left:48px;right:48px;font-size:19px;color:#d5d8cf}
+#lucas{top:162px}#dante{top:508px}#clara{top:852px}
+</style></head>
+<body><div id="root" data-composition-id="ep001-cast-views" data-no-timeline data-start="0" data-duration="1" data-width="720" data-height="1280" data-fps="30">
+<canvas id="cast-canvas" data-layout-allow-overflow width="720" height="1280" aria-label="Vistas frontal, lateral e três quartos dos personagens Lucas, Dante e Clara"></canvas>
+<div class="views"><span>FRENTE</span><span>PERFIL</span><span>¾</span></div>
+<div id="lucas" class="label">LUCAS</div><div id="dante" class="label">DANTE</div><div id="clara" class="label">CLARA</div>
+<div class="footer">ELENCO 3D · VISTAS EXPLORATÓRIAS · NÃO APROVADO</div>
+</div>
+<script type="module">
+import * as T from './assets/runtime/three.module.js';
+import {buildCast} from './engine/wardrobe.mjs';
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('#cast-canvas'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(720,1280,false);renderer.setPixelRatio(1);
+renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.4;
+const scene=new T.Scene();scene.background=new T.Color(0x273832);
+const camera=new T.OrthographicCamera(-3.1,3.1,5.5,-5.5,.1,40);
+camera.position.set(0,.5,16);camera.lookAt(0,.5,0);
+scene.add(new T.HemisphereLight(0xffffff,0x5a7770,2.1));
+const key=new T.DirectionalLight(0xffe7cb,2.2);key.position.set(-4,7,5);scene.add(key);
+const fill=new T.DirectionalLight(0xb3d3db,1.0);fill.position.set(4,3,-3);scene.add(fill);
+const ground=new T.MeshStandardMaterial({color:0x384b43,roughness:.9});
+for(const [row,id] of ['lucas','dante','clara'].entries()){
+  const y=3.1-row*3.0;
+  const plinth=new T.Mesh(new T.BoxGeometry(6.5,.12,1.3),ground);
+  plinth.position.set(0,y-.12,0);scene.add(plinth);
+  for(const [col,angle] of [0,Math.PI/2,-Math.PI/4].entries()){
+    const c=buildCast(T,id,{detail:'near'});
+    c.position.set(-2.0+col*2.0,y,0);
+    c.rotation.y=angle;scene.add(c);
+  }
+}
+function draw(){renderer.render(scene,camera)}
+window.addEventListener('hf-seek',draw);draw();
+</script></body></html>
