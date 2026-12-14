@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "episode": "ep001",
+  "status": "production drafts; GLB registration awaits artistic approval",
+  "units": "metres",
+  "up": "+Y",
+  "source": "production/episode-world.mjs",
+  "license": "original series production; third-party runtime licenses retained separately",
+  "castSource": "production/styleframe/engine/characters.mjs + wardrobe.mjs; original wardrobe identities retained, exploratory hair/finger improvements local to episode",
+  "assets": [
+    {
+      "id": "ep001-home-room",
+      "revision": "draft-01",
+      "category": "locations",
+      "dimensions": [6, 3.3, 7],
+      "anchors": {"bed": "left", "phone": "bedside table", "entry": "right"},
+      "registeredInLibrary": false
+    },
+    {
+      "id": "ep001-street-sector",
+      "revision": "draft-01",
+      "category": "locations",
+      "dimensions": [31, 14, 68],
+      "anchors": {"roadAxis": "-Z", "ambulance": "enters foreground"},
+      "registeredInLibrary": false
+    },
+    {
+      "id": "ep001-university-entrance",
+      "revision": "draft-01",
+      "category": "locations",
+      "dimensions": [19, 8.4, 3],
+      "anchors": {"entrance": "north", "bench": "right of POV", "corridor": "beyond entrance"},
+      "registeredInLibrary": false
+    },
+    {
+      "id": "ep001-classroom",
+      "revision": "draft-01",
+      "category": "locations",
+      "dimensions": [9, 3.3, 11],
+      "anchors": {"corridorDoor": "back-left", "board": "back wall", "desks": "3 rows"},
+      "registeredInLibrary": false
+    },
+    {
+      "id": "ep001-escape-corridor",
+      "revision": "draft-01",
+      "category": "locations",
+      "dimensions": [5.1, 3.2, 35],
+      "anchors": {"from": "classroom", "to": "shelter"},
+      "registeredInLibrary": false
+    },
+    {
+      "id": "ep001-shelter",
+      "revision": "draft-01",
+      "category": "locations",
+      "dimensions": [9, 3.3, 10],
+      "anchors": {
+        "mainDoor": [-3.1, 0, 5],
+        "serviceDoor": [3.1, 0, 5],
+        "cityWindow": [0, 1.1, -5],
+        "courtyard": "outside city window"
+      },
+      "registeredInLibrary": false
+    }
+  ],
+  "crowds": [
+    {"id": "ep001-morning-pedestrians", "count": 10, "detail": "far"},
+    {"id": "ep001-campus-entry", "count": 10, "detail": "far"},
+    {"id": "ep001-classroom-students", "count": 6, "detail": "far"},
+    {"id": "ep001-corridor-infected", "count": 10, "detail": "far"},
+    {"id": "ep001-courtyard-infected", "count": 32, "detail": "far"},
+    {"id": "ep001-city-runners", "count": 5, "detail": "far"}
+  ],
+  "runtime": [
+    {"id": "three", "version": "r184", "path": "production/styleframe/assets/runtime/three.module.js", "license": "production/styleframe/assets/runtime/LICENSE"},
+    {"id": "gsap", "version": "3.15.1", "path": "assets/runtime/gsap.min.js", "license": "GSAP standard license noted in vendored file header"}
+  ]
+}
