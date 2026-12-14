@@ -62,3 +62,6 @@ A cartela [referencias/titulo.html](referencias/titulo.html) inclui "(minisséri
 
 ## Carregamento seletivo por episódio
 Para cada produção, abrir exclusivamente `episodes/epNNN/prompt.md` e `episodes/epNNN/roteiro.md` do episódio explicitamente solicitado, além dos guias e recursos técnicos pertinentes. Não percorrer, indexar, resumir ou ler prompts e roteiros de episódios anteriores ou futuros por padrão. Não carregar o arquivo narrativo na memória do agente. O recorte de continuidade necessário deve vir no prompt atual. O roteiro operacional é a fonte de produção; o arquivo narrativo é a cópia histórica do roteirista, atualizada quando houver revisão aprovada.
+
+## Identidade dramática permanente
+Sem Amanhã é ficção dramática cinematográfica em POV, não uma apresentação de assets. A ação deve ser visível, com progressão, geografia compreensível, subtexto, atuação e consequências. Palavrões naturais e pontuais, nunca quota ou exagero: Lucas introspectivo e mais contido, Dante informal e impulsivo, Clara espontânea e direta. Usar silêncio, respiração, ritmo, som espacial, luz e reações para transmitir tensão. Cada episódio entrega acontecimentos significativos antes do gancho; decisões não são resolvidas sem aprovação. Duração conforme história e áudio, sem preenchimento artificial. Manter os limites de desempenho, continuidade e validação visual.
