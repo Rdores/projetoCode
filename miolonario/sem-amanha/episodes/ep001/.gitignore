@@ -1,0 +1,5 @@
+# Engineering-only render; regenerate with --start 44.66 --end 49.66.
+production/smoke-*.mp4
+# HyperFrames transactional intermediates must not become episode assets.
+production/.smoke-*.hf-transaction-*/
+production/work-*/
