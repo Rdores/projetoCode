@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "episode": "ep001",
+  "status": "script-only; audio and timestamps pending",
+  "characters": {
+    "lucas": {
+      "voice": "Zubenelgenubi",
+      "lines": [
+        {"id": "L01", "mode": "thought", "text": "Engraçado. A gente passa tanto tempo preocupado com o amanhã que acaba esquecendo de viver o hoje."},
+        {"id": "L02", "mode": "thought", "text": "Tenho 20 anos, faço faculdade, comecei a trabalhar recentemente e ainda não faço ideia do que quero da vida."},
+        {"id": "L03", "mode": "thought", "text": "Mas eu tinha tempo pra descobrir. Pelo menos era o que eu pensava."},
+        {"id": "L04", "mode": "dialogue", "text": "Quase. Segunda-feira devia ser crime."},
+        {"id": "L05", "mode": "dialogue", "text": "Trabalho, estudo, pago conta. Repete tudo no dia seguinte."},
+        {"id": "L06", "mode": "dialogue", "text": "Tem que ter alguém lá fora ajudando."},
+        {"id": "L07", "mode": "dialogue", "text": "Caralho..."}
+      ]
+    },
+    "dante": {
+      "voice": "Fenrir",
+      "lines": [
+        {"id": "D01", "text": "Até que enfim, desgraçado. Achei que tu tinha morrido."},
+        {"id": "D02", "text": "E o trabalho novo?"},
+        {"id": "D03", "text": "Tu pensa demais, cara."},
+        {"id": "D04", "text": "Mano, olha isso aqui."},
+        {"id": "D05", "text": "Lucas, vem!"},
+        {"id": "D06", "text": "Não sei! Corre!"},
+        {"id": "D07", "text": "Lucas... olha pra baixo."},
+        {"id": "D08", "text": "Tenta de novo, porra!"}
+      ]
+    },
+    "clara": {
+      "voice": "Leda",
+      "lines": [
+        {"id": "C01", "text": "Professor, ele tá passando mal!"},
+        {"id": "C02", "text": "Que porra tá acontecendo?!"},
+        {"id": "C03", "text": "Não tá chamando. Ninguém atende."},
+        {"id": "C04", "text": "Eu tô tentando!"},
+        {"id": "C05", "text": "A gente precisa sair daqui. Agora."}
+      ]
+    }
+  },
+  "scriptOrder": [
+    "L01", "L02", "L03", "D01", "L04", "D02", "L05", "D03",
+    "D04", "C01", "D05", "C02", "D06", "L06", "D07", "L07",
+    "C03", "D08", "C04", "C05"
+  ]
+}
