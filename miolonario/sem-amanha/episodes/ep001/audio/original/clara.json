@@ -1,0 +1,265 @@
+{
+  "text": "Professor, ele tá passando mal!\n\nQue porra tá acontecendo?!\n\nNão tá chamando. Ninguém atende.\n\nEu tô tentando!\n\nA gente precisa sair daqui. Agora.",
+  "voice": "Leda",
+  "style": "Brazilian Portuguese, young adult female, spontaneous, direct and natural. Escalate from concern to fear to frustrated urgency, then a quiet urgent warning. Same character throughout, not childish or a narrator. Speak only the supplied lines.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "/workspaces/projetoCode/miolonario/sem-amanha/episodes/ep001/audio/original/clara.wav",
+  "duration": 14.66,
+  "duration_ms": 14660,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Professor,",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": " ele",
+      "start": 1.06,
+      "end": 1.38
+    },
+    {
+      "word": " está",
+      "start": 1.38,
+      "end": 1.52
+    },
+    {
+      "word": " passando",
+      "start": 1.52,
+      "end": 1.86
+    },
+    {
+      "word": " mal,",
+      "start": 1.86,
+      "end": 2.12
+    },
+    {
+      "word": " que",
+      "start": 2.5,
+      "end": 3.68
+    },
+    {
+      "word": " porra",
+      "start": 3.68,
+      "end": 4.12
+    },
+    {
+      "word": " está",
+      "start": 4.12,
+      "end": 4.28
+    },
+    {
+      "word": " acontecendo!",
+      "start": 4.28,
+      "end": 5.04
+    },
+    {
+      "word": " Não",
+      "start": 6.04,
+      "end": 6.8
+    },
+    {
+      "word": " está",
+      "start": 6.8,
+      "end": 6.94
+    },
+    {
+      "word": " chamando.",
+      "start": 6.94,
+      "end": 7.34
+    },
+    {
+      "word": " Ninguém",
+      "start": 8.0,
+      "end": 8.26
+    },
+    {
+      "word": " atende.",
+      "start": 8.26,
+      "end": 8.78
+    },
+    {
+      "word": " Eu",
+      "start": 9.76,
+      "end": 10.0
+    },
+    {
+      "word": " estou",
+      "start": 10.0,
+      "end": 10.14
+    },
+    {
+      "word": " tentando.",
+      "start": 10.14,
+      "end": 10.76
+    },
+    {
+      "word": " A",
+      "start": 11.72,
+      "end": 12.2
+    },
+    {
+      "word": " gente",
+      "start": 12.2,
+      "end": 12.28
+    },
+    {
+      "word": " precisa",
+      "start": 12.28,
+      "end": 12.78
+    },
+    {
+      "word": " sair",
+      "start": 12.78,
+      "end": 13.06
+    },
+    {
+      "word": " daqui.",
+      "start": 13.06,
+      "end": 13.3
+    },
+    {
+      "word": " Agora.",
+      "start": 14.08,
+      "end": 14.3
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.04,
+      "text": " Professor, ele está passando mal, que porra está acontecendo!",
+      "words": [
+        {
+          "word": " Professor,",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": " ele",
+          "start": 1.06,
+          "end": 1.38
+        },
+        {
+          "word": " está",
+          "start": 1.38,
+          "end": 1.52
+        },
+        {
+          "word": " passando",
+          "start": 1.52,
+          "end": 1.86
+        },
+        {
+          "word": " mal,",
+          "start": 1.86,
+          "end": 2.12
+        },
+        {
+          "word": " que",
+          "start": 2.5,
+          "end": 3.68
+        },
+        {
+          "word": " porra",
+          "start": 3.68,
+          "end": 4.12
+        },
+        {
+          "word": " está",
+          "start": 4.12,
+          "end": 4.28
+        },
+        {
+          "word": " acontecendo!",
+          "start": 4.28,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "start": 6.04,
+      "end": 10.76,
+      "text": " Não está chamando. Ninguém atende. Eu estou tentando.",
+      "words": [
+        {
+          "word": " Não",
+          "start": 6.04,
+          "end": 6.8
+        },
+        {
+          "word": " está",
+          "start": 6.8,
+          "end": 6.94
+        },
+        {
+          "word": " chamando.",
+          "start": 6.94,
+          "end": 7.34
+        },
+        {
+          "word": " Ninguém",
+          "start": 8.0,
+          "end": 8.26
+        },
+        {
+          "word": " atende.",
+          "start": 8.26,
+          "end": 8.78
+        },
+        {
+          "word": " Eu",
+          "start": 9.76,
+          "end": 10.0
+        },
+        {
+          "word": " estou",
+          "start": 10.0,
+          "end": 10.14
+        },
+        {
+          "word": " tentando.",
+          "start": 10.14,
+          "end": 10.76
+        }
+      ]
+    },
+    {
+      "start": 11.72,
+      "end": 14.3,
+      "text": " A gente precisa sair daqui. Agora.",
+      "words": [
+        {
+          "word": " A",
+          "start": 11.72,
+          "end": 12.2
+        },
+        {
+          "word": " gente",
+          "start": 12.2,
+          "end": 12.28
+        },
+        {
+          "word": " precisa",
+          "start": 12.28,
+          "end": 12.78
+        },
+        {
+          "word": " sair",
+          "start": 12.78,
+          "end": 13.06
+        },
+        {
+          "word": " daqui.",
+          "start": 13.06,
+          "end": 13.3
+        },
+        {
+          "word": " Agora.",
+          "start": 14.08,
+          "end": 14.3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "text": "Até que enfim, desgraçado. Achei que tu tinha morrido.\n\nE o trabalho novo?\n\nTu pensa demais, cara.\n\nMano, olha isso aqui.\n\nLucas, vem!\n\nNão sei! Corre!\n\nLucas... olha pra baixo.\n\nTenta de novo, porra!",
+  "voice": "Fenrir",
+  "style": "Brazilian Portuguese, young adult male, informal, energetic and impulsive. Begin teasing and conversational; grow alarmed and urgent; finish incredulous and impatient. Natural acting with vulnerability beneath the urgency; not a commercial or a narrator. Speak only the supplied lines.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "/workspaces/projetoCode/miolonario/sem-amanha/episodes/ep001/audio/original/dante.wav",
+  "duration": 17.77,
+  "duration_ms": 17770,
+  "language": "pt",
+  "words": [
+    {
+      "word": " Até",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": " que,",
+      "start": 0.44,
+      "end": 0.72
+    },
+    {
+      "word": " enfim,",
+      "start": 0.74,
+      "end": 1.08
+    },
+    {
+      "word": " desgraçado,",
+      "start": 1.64,
+      "end": 2.6
+    },
+    {
+      "word": " eu",
+      "start": 2.68,
+      "end": 2.68
+    },
+    {
+      "word": " achei",
+      "start": 2.68,
+      "end": 2.78
+    },
+    {
+      "word": " que",
+      "start": 2.78,
+      "end": 2.9
+    },
+    {
+      "word": " tu",
+      "start": 2.9,
+      "end": 2.98
+    },
+    {
+      "word": " tinha",
+      "start": 2.98,
+      "end": 3.16
+    },
+    {
+      "word": " morrido.",
+      "start": 3.16,
+      "end": 3.72
+    },
+    {
+      "word": " E",
+      "start": 4.2,
+      "end": 4.72
+    },
+    {
+      "word": " o",
+      "start": 4.72,
+      "end": 4.74
+    },
+    {
+      "word": " trabalho",
+      "start": 4.74,
+      "end": 4.96
+    },
+    {
+      "word": " é",
+      "start": 4.96,
+      "end": 5.04
+    },
+    {
+      "word": " novo.",
+      "start": 5.04,
+      "end": 5.3
+    },
+    {
+      "word": " Tu",
+      "start": 6.14,
+      "end": 6.4
+    },
+    {
+      "word": " pensa",
+      "start": 6.4,
+      "end": 6.7
+    },
+    {
+      "word": " demais,",
+      "start": 6.7,
+      "end": 7.08
+    },
+    {
+      "word": " cara.",
+      "start": 7.34,
+      "end": 7.52
+    },
+    {
+      "word": " Mano,",
+      "start": 9.16,
+      "end": 9.68
+    },
+    {
+      "word": " olha",
+      "start": 9.92,
+      "end": 10.02
+    },
+    {
+      "word": " isso",
+      "start": 10.02,
+      "end": 10.12
+    },
+    {
+      "word": " aqui.",
+      "start": 10.12,
+      "end": 10.32
+    },
+    {
+      "word": " Lucas,",
+      "start": 11.08,
+      "end": 11.24
+    },
+    {
+      "word": " vem.",
+      "start": 11.74,
+      "end": 11.82
+    },
+    {
+      "word": " Não",
+      "start": 12.64,
+      "end": 12.9
+    },
+    {
+      "word": " sei,",
+      "start": 12.9,
+      "end": 13.14
+    },
+    {
+      "word": " corre.",
+      "start": 13.44,
+      "end": 13.58
+    },
+    {
+      "word": " Lucas,",
+      "start": 14.42,
+      "end": 14.78
+    },
+    {
+      "word": " olha",
+      "start": 15.22,
+      "end": 15.4
+    },
+    {
+      "word": " pra",
+      "start": 15.4,
+      "end": 15.52
+    },
+    {
+      "word": " baixo.",
+      "start": 15.52,
+      "end": 15.8
+    },
+    {
+      "word": " Tenta",
+      "start": 16.52,
+      "end": 16.82
+    },
+    {
+      "word": " de",
+      "start": 16.82,
+      "end": 17.0
+    },
+    {
+      "word": " novo,",
+      "start": 17.0,
+      "end": 17.24
+    },
+    {
+      "word": " porra.",
+      "start": 17.4,
+      "end": 17.68
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": " Até que, enfim, desgraçado, eu achei que tu tinha morrido.",
+      "words": [
+        {
+          "word": " Até",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "word": " que,",
+          "start": 0.44,
+          "end": 0.72
+        },
+        {
+          "word": " enfim,",
+          "start": 0.74,
+          "end": 1.08
+        },
+        {
+          "word": " desgraçado,",
+          "start": 1.64,
+          "end": 2.6
+        },
+        {
+          "word": " eu",
+          "start": 2.68,
+          "end": 2.68
+        },
+        {
+          "word": " achei",
+          "start": 2.68,
+          "end": 2.78
+        },
+        {
+          "word": " que",
+          "start": 2.78,
+          "end": 2.9
+        },
+        {
+          "word": " tu",
+          "start": 2.9,
+          "end": 2.98
+        },
+        {
+          "word": " tinha",
+          "start": 2.98,
+          "end": 3.16
+        },
+        {
+          "word": " morrido.",
+          "start": 3.16,
+          "end": 3.72
+        }
+      ]
+    },
+    {
+      "start": 4.2,
+      "end": 5.3,
+      "text": " E o trabalho é novo.",
+      "words": [
+        {
+          "word": " E",
+          "start": 4.2,
+          "end": 4.72
+        },
+        {
+          "word": " o",
+          "start": 4.72,
+          "end": 4.74
+        },
+        {
+          "word": " trabalho",
+          "start": 4.74,
+          "end": 4.96
+        },
+        {
+          "word": " é",
+          "start": 4.96,
+          "end": 5.04
+        },
+        {
+          "word": " novo.",
+          "start": 5.04,
+          "end": 5.3
+        }
+      ]
+    },
+    {
+      "start": 6.14,
+      "end": 7.52,
+      "text": " Tu pensa demais, cara.",
+      "words": [
+        {
+          "word": " Tu",
+          "start": 6.14,
+          "end": 6.4
+        },
+        {
+          "word": " pensa",
+          "start": 6.4,
+          "end": 6.7
+        },
+        {
+          "word": " demais,",
+          "start": 6.7,
+          "end": 7.08
+        },
+        {
+          "word": " cara.",
+          "start": 7.34,
+          "end": 7.52
+        }
+      ]
+    },
+    {
+      "start": 9.16,
+      "end": 10.32,
+      "text": " Mano, olha isso aqui.",
+      "words": [
+        {
+          "word": " Mano,",
+          "start": 9.16,
+          "end": 9.68
+        },
+        {
+          "word": " olha",
+          "start": 9.92,
+          "end": 10.02
+        },
+        {
+          "word": " isso",
+          "start": 10.02,
+          "end": 10.12
+        },
+        {
+          "word": " aqui.",
+          "start": 10.12,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "start": 11.08,
+      "end": 11.82,
+      "text": " Lucas, vem.",
+      "words": [
+        {
+          "word": " Lucas,",
+          "start": 11.08,
+          "end": 11.24
+        },
+        {
+          "word": " vem.",
+          "start": 11.74,
+          "end": 11.82
+        }
+      ]
+    },
+    {
+      "start": 12.64,
+      "end": 13.58,
+      "text": " Não sei, corre.",
+      "words": [
+        {
+          "word": " Não",
+          "start": 12.64,
+          "end": 12.9
+        },
+        {
+          "word": " sei,",
+          "start": 12.9,
+          "end": 13.14
+        },
+        {
+          "word": " corre.",
+          "start": 13.44,
+          "end": 13.58
+        }
+      ]
+    },
+    {
+      "start": 14.42,
+      "end": 15.8,
+      "text": " Lucas, olha pra baixo.",
+      "words": [
+        {
+          "word": " Lucas,",
+          "start": 14.42,
+          "end": 14.78
+        },
+        {
+          "word": " olha",
+          "start": 15.22,
+          "end": 15.4
+        },
+        {
+          "word": " pra",
+          "start": 15.4,
+          "end": 15.52
+        },
+        {
+          "word": " baixo.",
+          "start": 15.52,
+          "end": 15.8
+        }
+      ]
+    },
+    {
+      "start": 16.52,
+      "end": 17.68,
+      "text": " Tenta de novo, porra.",
+      "words": [
+        {
+          "word": " Tenta",
+          "start": 16.52,
+          "end": 16.82
+        },
+        {
+          "word": " de",
+          "start": 16.82,
+          "end": 17.0
+        },
+        {
+          "word": " novo,",
+          "start": 17.0,
+          "end": 17.24
+        },
+        {
+          "word": " porra.",
+          "start": 17.4,
+          "end": 17.68
+        }
+      ]
+    }
+  ]
+}

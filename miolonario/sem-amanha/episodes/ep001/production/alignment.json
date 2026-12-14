@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "source": "measured Gemini originals + faster-whisper words",
+  "lines": [
+    {
+      "id": "L01",
+      "character": "lucas",
+      "mode": "thought",
+      "text": "Engraçado. A gente passa tanto tempo preocupado com o amanhã que acaba esquecendo de viver o hoje.",
+      "startInOriginal": 0.69,
+      "endInOriginal": 6.44,
+      "matchedFraction": 0.765,
+      "duration": 5.75,
+      "measuredCutDuration": 5.75
+    },
+    {
+      "id": "L02",
+      "character": "lucas",
+      "mode": "thought",
+      "text": "Tenho 20 anos, faço faculdade, comecei a trabalhar recentemente e ainda não faço ideia do que quero da vida.",
+      "startInOriginal": 7.13,
+      "endInOriginal": 13.0,
+      "matchedFraction": 1.0,
+      "duration": 5.87,
+      "measuredCutDuration": 5.87
+    },
+    {
+      "id": "L03",
+      "character": "lucas",
+      "mode": "thought",
+      "text": "Mas eu tinha tempo pra descobrir. Pelo menos era o que eu pensava.",
+      "startInOriginal": 14.13,
+      "endInOriginal": 18.48,
+      "matchedFraction": 0.923,
+      "duration": 4.35,
+      "measuredCutDuration": 4.35
+    },
+    {
+      "id": "D01",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Até que enfim, desgraçado. Achei que tu tinha morrido.",
+      "startInOriginal": 0,
+      "endInOriginal": 3.84,
+      "matchedFraction": 1.0,
+      "duration": 3.84,
+      "measuredCutDuration": 3.84
+    },
+    {
+      "id": "L04",
+      "character": "lucas",
+      "mode": "dialogue",
+      "text": "Quase. Segunda-feira devia ser crime.",
+      "startInOriginal": 20.61,
+      "endInOriginal": 23.58,
+      "matchedFraction": 0.5,
+      "duration": 2.97,
+      "measuredCutDuration": 2.97
+    },
+    {
+      "id": "D02",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "E o trabalho novo?",
+      "startInOriginal": 4.11,
+      "endInOriginal": 5.42,
+      "matchedFraction": 1.0,
+      "duration": 1.31,
+      "measuredCutDuration": 1.31
+    },
+    {
+      "id": "L05",
+      "character": "lucas",
+      "mode": "dialogue",
+      "text": "Trabalho, estudo, pago conta. Repete tudo no dia seguinte.",
+      "startInOriginal": 24.53,
+      "endInOriginal": 28.78,
+      "matchedFraction": 1.0,
+      "duration": 4.25,
+      "measuredCutDuration": 4.25
+    },
+    {
+      "id": "D03",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Tu pensa demais, cara.",
+      "startInOriginal": 6.05,
+      "endInOriginal": 7.64,
+      "matchedFraction": 1.0,
+      "duration": 1.59,
+      "measuredCutDuration": 1.59
+    },
+    {
+      "id": "D04",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Mano, olha isso aqui.",
+      "startInOriginal": 9.07,
+      "endInOriginal": 10.44,
+      "matchedFraction": 1.0,
+      "duration": 1.37,
+      "measuredCutDuration": 1.37
+    },
+    {
+      "id": "C01",
+      "character": "clara",
+      "mode": "dialogue",
+      "text": "Professor, ele tá passando mal!",
+      "startInOriginal": 0,
+      "endInOriginal": 2.24,
+      "matchedFraction": 0.8,
+      "duration": 2.24,
+      "measuredCutDuration": 2.24
+    },
+    {
+      "id": "D05",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Lucas, vem!",
+      "startInOriginal": 10.99,
+      "endInOriginal": 11.94,
+      "matchedFraction": 1.0,
+      "duration": 0.95,
+      "measuredCutDuration": 0.95
+    },
+    {
+      "id": "C02",
+      "character": "clara",
+      "mode": "dialogue",
+      "text": "Que porra tá acontecendo?!",
+      "startInOriginal": 2.41,
+      "endInOriginal": 5.16,
+      "matchedFraction": 0.75,
+      "duration": 2.75,
+      "measuredCutDuration": 2.75
+    },
+    {
+      "id": "D06",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Não sei! Corre!",
+      "startInOriginal": 12.55,
+      "endInOriginal": 13.7,
+      "matchedFraction": 1.0,
+      "duration": 1.15,
+      "measuredCutDuration": 1.15
+    },
+    {
+      "id": "L06",
+      "character": "lucas",
+      "mode": "dialogue",
+      "text": "Tem que ter alguém lá fora ajudando.",
+      "startInOriginal": 30.05,
+      "endInOriginal": 32.64,
+      "matchedFraction": 1.0,
+      "duration": 2.59,
+      "measuredCutDuration": 2.59
+    },
+    {
+      "id": "D07",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Lucas... olha pra baixo.",
+      "startInOriginal": 14.33,
+      "endInOriginal": 15.92,
+      "matchedFraction": 1.0,
+      "duration": 1.59,
+      "measuredCutDuration": 1.59
+    },
+    {
+      "id": "L07",
+      "character": "lucas",
+      "mode": "dialogue",
+      "text": "Caralho...",
+      "startInOriginal": 33.49,
+      "endInOriginal": 34.22,
+      "matchedFraction": 1.0,
+      "duration": 0.73,
+      "measuredCutDuration": 0.73
+    },
+    {
+      "id": "C03",
+      "character": "clara",
+      "mode": "dialogue",
+      "text": "Não tá chamando. Ninguém atende.",
+      "startInOriginal": 5.95,
+      "endInOriginal": 8.9,
+      "matchedFraction": 0.8,
+      "duration": 2.95,
+      "measuredCutDuration": 2.95
+    },
+    {
+      "id": "D08",
+      "character": "dante",
+      "mode": "dialogue",
+      "text": "Tenta de novo, porra!",
+      "startInOriginal": 16.43,
+      "endInOriginal": 17.75,
+      "matchedFraction": 1.0,
+      "duration": 1.32,
+      "measuredCutDuration": 1.32
+    },
+    {
+      "id": "C04",
+      "character": "clara",
+      "mode": "dialogue",
+      "text": "Eu tô tentando!",
+      "startInOriginal": 9.67,
+      "endInOriginal": 10.88,
+      "matchedFraction": 0.667,
+      "duration": 1.21,
+      "measuredCutDuration": 1.21
+    },
+    {
+      "id": "C05",
+      "character": "clara",
+      "mode": "dialogue",
+      "text": "A gente precisa sair daqui. Agora.",
+      "startInOriginal": 11.63,
+      "endInOriginal": 14.42,
+      "matchedFraction": 1.0,
+      "duration": 2.79,
+      "measuredCutDuration": 2.79
+    }
+  ]
+}
