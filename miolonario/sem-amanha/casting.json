@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "series": "Sem Amanhã",
+  "language": "pt-BR",
+  "tts_model": "gemini-3.8-flash-tts",
+  "status": "casting escolhido; audição pendente",
+  "characters": [
+    {
+      "id": "lucas",
+      "role": "protagonist",
+      "name": "Lucas",
+      "age": 20,
+      "voice": "Zubenelgenubi",
+      "style": "Brazilian Portuguese, young adult male, casual, introspective, initially tired and discouraged; natural conversational delivery, no announcer voice.",
+      "profile": "Recém-empregado e universitário; preocupado com o futuro, desanimado."
+    },
+    {
+      "id": "dante",
+      "role": "best-friend",
+      "name": "Dante",
+      "age": 21,
+      "voice": "Fenrir",
+      "style": "Brazilian Portuguese, young adult male, energetic, impulsive, emotionally intense, vulnerable underneath; natural conversational delivery.",
+      "profile": "Amigo de Lucas; preso ao passado, age impulsivamente e tem dificuldade de formar novas amizades."
+    },
+    {
+      "id": "clara",
+      "role": "girl",
+      "name": "Clara",
+      "age": 19,
+      "voice": "Leda",
+      "style": "Brazilian Portuguese, young adult female, lively, adventurous and spontaneous, natural conversational delivery, not childish.",
+      "profile": "Universitária desconhecida inicialmente; vive o presente e subestima consequências futuras."
+    }
+  ]
+}
