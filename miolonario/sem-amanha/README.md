@@ -56,3 +56,6 @@ A cartela [referencias/titulo.html](referencias/titulo.html) inclui "(minisséri
 - Não substituir direção artística por montagem de caixas: usar protótipos como base, melhorar silhueta, materiais, junções e desgaste apenas onde a câmera pede. Priorizar atuação, continuidade, áudio e enquadramento. Não antecipar personagens ou eventos ainda não aprovados.
 - Para POV, manter altura de câmera consistente com Lucas; usar mãos e objetos coerentes, evitar clipping, balanço excessivo e mudanças bruscas de FOV. Escolhas em tela legíveis sem cobrir a ação.
 - Gate de 5 s: validar uma fala e reação, personagem próximo, alguns figurantes distantes, cenário, câmera e efeito; medir desempenho no Codespaces antes de aumentar quantidade. Nenhum dos novos modelos foi visualmente aprovado; não afirmar que render final já funciona. 
+
+## Arquivo narrativo do roteirista
+[arquivo-narrativo/README.md](arquivo-narrativo/README.md) define o arquivo histórico de roteiros integrais e acontecimentos por episódio. Não carregar esse acervo inteiro no OpenCode. A produção recebe somente o roteiro corrente em episodes/epNNN/roteiro.json e o recorte de continuidade necessário. O histórico é mantido pelo roteirista após aprovação; não inventar acontecimentos já ocorridos. Repositório público: segredos e spoilers futuros ficam fora dele.
