@@ -19,6 +19,9 @@
 - Inspeção dos snapshots 0,8/1,6/70/81 s: mão alcança o despertador, tela apaga; mão flutuante foi removida da revelação no pátio; alerta foi estreitado para manter texto na safe area. Ainda há limites de rig/figurantes; não confundir check técnico com aprovação.
 - Inspeção adicional do roteiro por palavra revelou que a primeira legenda de L01 começava 0,86 s após a palavra real: em `build-episode.mjs` a primeira legenda de cada fala passa a ser ancorada à primeira palavra **medida** do WAV, mesmo se o ASR não reconhecer sua grafia.
 - A ficha de vistas `styleframe/character-views.html` mostra frente, perfil e ¾ de cada identidade. A primeira inspeção confirmou que o cabelo de Clara parecia curto e todos os rostos se assemelhavam demais; o gerador copiado **apenas para este episódio** recebeu volumes de cabelo longo e dedos de primeiro plano. A biblioteca original não foi sobrescrita nem canonizada.
+- Seek fora de ordem testado em `91 → 0,8 → 70 s` contra `0,8 → 70 → 91 s`: os três PNGs correspondentes têm hashes SHA-256 idênticos, confirmando estado visual determinístico nesses pontos (não equivale a revisão temporal integral).
+- **Render integral privado concluído:** `out/sem-amanha-ep001_v03.mp4`, H.264 720 × 1280/30 fps, 2.906 quadros, 96,866667 s, 22.060.318 bytes; áudio AAC estéreo 48 kHz, pico decodificado -1,2 dBFS e nível médio -18,7 dB. `ffmpeg` decodificou vídeo e áudio até o fim sem erros. Frames extraídos do próprio MP4 em 0,8/48,33/70/81/91 s foram inspecionados: início, perseguição, multidão, alerta e escolha estão presentes, sem tela preta. A iluminação/cenários e, sobretudo, os personagens e multidão ainda têm aparência de protótipo; o vídeo **não recebeu aprovação artística**. Há avisos de desempenho `GPU stall due to ReadPixels`, sem impedir a conclusão do arquivo.
+- `npm test` após a montagem: 31 testes aprovados, 0 falhas. O último check HyperFrames antes do render teve 0 erros, 5 avisos estruturais de lint e nenhum aviso de runtime, layout, craft ou áudio.
 
 ## Evidência
 
@@ -31,18 +34,16 @@
 | Critério | Estado | Evidência / correção necessária |
 | --- | --- | --- |
 | POV, lente e altura | parcial | Mão e manga presentes em primeiro plano; checar proporção e contato em movimento. |
-| Elenco e continuidade de roupa | parcial | Paletas do gerador mantidas; silhuetas ainda têm aspecto de boneco composto por ovais, mãos sem dedos, ombros soltos. Refinar rosto, juntas e peso antes de canonizar. |
+| Elenco e continuidade de roupa | parcial | Paletas do gerador mantidas; dedos simples foram adicionados nas vistas próximas, mas silhuetas ainda parecem bonecos compostos por ovais e ombros soltos. Refinar rosto, juntas e peso antes de canonizar. |
 | Universidade viva | reprovado | Dez figurantes e entrada reconhecível, mas arquitetura repetitiva e ação estática; ainda parece apresentação de modelos. Requer blocking cotidiano, materiais, expressão, atuação e composição cinematográfica. |
 | Profundidade e iluminação | parcial | Profundidade geométrica e sombra presentes, mas fachada ocupa muito espaço e falta hierarquia entre sujeito e fundo; reduzir repetição, criar vida real no espaço. |
 | Áudio e sincronização | parcial | Três WAVs originais, cortes e mix presentes; durações e deslocamento medidos, mas atuação e pronúncia dependem de audição humana. |
 | Gate 5 s e seek fora de ordem | parcial | MP4 5 s renderizado com áudio; snapshots de tempos não monotônicos gerados. Revisão temporal/artística pendente. |
-| Episódio completo e revisão temporal | em andamento | Composição pronta e mix medido; render integral e inspeção final pendentes. |
+| Episódio completo e revisão temporal | técnico concluído; arte pendente | MP4 integral decodificado sem erros e cinco quadros reais inspecionados; falta assistir integralmente em velocidade normal, avaliar vozes/atuação e aprovar arte. |
 
 ## Próximos gates obrigatórios
 
-1. Inspecionar os snapshots finais e reexecutar o check após as correções de safe area.
-2. Renderizar o episódio integral 720 × 1280/30 fps e conferir ffprobe + frames extraídos do MP4, sem publicar.
-3. Ouvir os três WAVs e a versão final em velocidade normal; corrigir qualquer interpretação, palavra ou junção problemática preservando o original e identidade vocal.
-4. Refinar a modelagem/atuação após feedback visual e temporal; não canonizar geometria ou decisões ainda provisórias.
+1. Assistir ao MP4 integral em velocidade normal e ouvir os três WAVs e o mix; corrigir qualquer interpretação, palavra ou junção problemática preservando o original e identidade vocal.
+2. Refinar a modelagem/atuação após feedback visual e temporal; não canonizar geometria ou decisões ainda provisórias.
 
 HyperFrames CLI em uso: 0.10.15; 0.10.44 aparece como atualização disponível, mas a instalação raiz foi modificada por trabalho pré-existente e não foi alterada nesta etapa.
