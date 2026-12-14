@@ -11,7 +11,9 @@
 ## Gate técnico e artístico
 
 - `npm test`: 31/31 testes.
-- `npm run check -- miolonario/videos/missao-impossivel-01 --no-browser-gpu`: nenhum erro ou aviso no primeiro passe; repetir após a última alteração.
+- `npm run check -- miolonario/videos/missao-impossivel-01 --no-browser-gpu`: dois passes, ambos sem erros ou avisos.
+- Render sem vinheta: 98,600 s, 720 × 1280, 30 fps, H.264/AAC estéreo; decodificação integral via FFmpeg sem erros. Conferidos frames exportados em 14,73, 44, 85 e 92 s.
+- Versão final: 106,800 s, 720 × 1280, 30 fps, H.264/AAC estéreo. Decodificação integral via FFmpeg sem erros. O frame exportado de 105,7 s exibe “Segue Miolonário” com o personagem e quadro da assinatura oficial; o frame de 98,7 s mostra a entrada suave da vinheta. Fonte compartilhada: `miolonario/branding/encerramento/segue-miolonario.mp4` (SHA-256 `89079fc8b66870e526b57add4c8b99da0b64d90856b0e41edc8ec1e13e778698`).
 - Legibilidade e enquadramento verificados por snapshots; a cena 85 s usa oclusão como passagem por profundidade, sem afirmar efeito real.
 - Revisão em velocidade normal com audição humana: **pendente** (frames estáticos não substituem assistir/ouvir o MP4). Não declarar aprovação temporal ou artística humana.
 
