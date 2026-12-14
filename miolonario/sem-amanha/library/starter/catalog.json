@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "units": "metres",
+  "up": "+Y",
+  "status": "prototype; render pending",
+  "assets": [
+    {
+      "id": "mesa-universitaria",
+      "path": "library/starter/mesa-universitaria.gltf",
+      "triangles": 60,
+      "bytes": 5908,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "cadeira-universitaria",
+      "path": "library/starter/cadeira-universitaria.gltf",
+      "triangles": 96,
+      "bytes": 8519,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "armario",
+      "path": "library/starter/armario.gltf",
+      "triangles": 60,
+      "bytes": 6652,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "porta",
+      "path": "library/starter/porta.gltf",
+      "triangles": 60,
+      "bytes": 6561,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "mochila",
+      "path": "library/starter/mochila.gltf",
+      "triangles": 60,
+      "bytes": 5934,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "caixa-suprimentos",
+      "path": "library/starter/caixa-suprimentos.gltf",
+      "triangles": 48,
+      "bytes": 5722,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "barreira-cenografica",
+      "path": "library/starter/barreira-cenografica.gltf",
+      "triangles": 48,
+      "bytes": 5044,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    },
+    {
+      "id": "arma-ficticia-longa",
+      "path": "library/starter/arma-ficticia-longa.gltf",
+      "triangles": 48,
+      "bytes": 5069,
+      "usage": "Adereço visual fictício, sem partes internas ou funcionalidade."
+    },
+    {
+      "id": "arma-ficticia-curta",
+      "path": "library/starter/arma-ficticia-curta.gltf",
+      "triangles": 24,
+      "bytes": 3371,
+      "usage": "Adereço visual fictício, sem partes internas ou funcionalidade."
+    },
+    {
+      "id": "carro-abandonado",
+      "path": "library/starter/carro-abandonado.gltf",
+      "triangles": 276,
+      "bytes": 25912,
+      "usage": "Modelo-base editável; validar estilo e escala na cena."
+    }
+  ]
+}
