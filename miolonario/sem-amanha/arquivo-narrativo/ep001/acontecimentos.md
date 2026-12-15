@@ -1,11 +1,4 @@
-# Episódio 01 — acontecimentos
-Status: não produzido. Nenhum evento deste episódio foi confirmado em vídeo.
-
-## Premissas definidas antes da produção
-- A história começa na manhã de Lucas, em casa e na rua, e segue para a universidade.
-- Lucas e Dante já se conhecem.
-- Clara ainda não integra o grupo inicialmente; os três serão obrigados a conviver pelas circunstâncias.
-- A história é narrada em primeira pessoa, com escolhas.
-
-## Registro pós-produção
-A preencher com ordem dos acontecimentos efetivos, personagens, local e revisão, estado físico/emocional, objetos, escolhas apresentadas, decisão canônica e consequências. Não antecipar nem tratar as propostas do roteiro como fatos consumados.
+# Episódio 01 — acontecimentos e status
+V03: render técnico integral anterior entregue, rejeitado artisticamente pelo criador; não canonizar automaticamente. Microteste POV de 5 s: corredor e corrida elogiados pelo criador, não canônico; relatório técnico aponta deslizamento dos pés e fala não confirmada. 
+V04: revisão autorizada para produção integral, ainda não renderizada. Premissas e escolha final preservadas. Propostas de ações constam em roteiro.md; não tratá-las como acontecimentos confirmados. 
+Após produção, registrar versão, acontecimentos observáveis em ordem, estado dos três personagens, locais/porta principal e alternativa, escolhas exibidas e decisão canônica apenas quando autor aprovar. Não antecipar segredos nem decisão.
