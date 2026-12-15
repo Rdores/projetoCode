@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sem Amanhã — EP001 V04.1</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#243039;font:22px Arial,sans-serif}
+#root{position:relative;width:720px;height:1280px;overflow:hidden;color:#fff;background:#d4d3b8}
+#world{position:absolute;inset:0;width:720px;height:1280px;display:block}
+.clip{position:absolute}.title,.choice,.alert,.black{inset:0}
+.title{display:grid;place-items:center;background:#121a19;z-index:2}
+.title-inner{text-align:center;width:80%}.title h1{letter-spacing:.15em;font-size:80px;line-height:.98;margin:0}
+.title span{color:#c76859;letter-spacing:.24em;font-size:21px}
+.alert{display:grid;place-items:center;z-index:3;pointer-events:none}
+.alert-inner{background:#f1f0db;color:#1b272a;border-left:9px solid #be5748;width:500px;padding:26px;font-size:26px;line-height:1.25;box-shadow:0 8px 35px #13232399}
+.alert-inner strong{font-size:20px;letter-spacing:.06em}
+.choice{display:grid;align-items:end;z-index:3;background:linear-gradient(0deg,#0d2024f8,#0d2024cc 55%,#0d202420);pointer-events:none}
+.choice-inner{padding:90px 95px 200px}.choice h1{font-size:36px;line-height:1.15}
+.choice p{font-size:24px;line-height:1.32;padding:18px;background:#2b4e4d;border:1px solid #abc5b5}
+.choice strong{color:#ffc271}.choice small{font-size:24px;line-height:1.35}
+.black{z-index:4;background:#131716}
+</style></head><body>
+<div id="root" data-composition-id="sem-amanha-v04" data-width="720" data-height="1280" data-fps="30" data-duration="132">
+<canvas id="world" class="clip" data-start="0" data-duration="132" width="720" height="1280" data-layout-allow-overflow></canvas>
+<div id="title" class="clip title" data-start="22" data-duration="2"><div class="title-inner"><span>MIOLONÁRIO APRESENTA</span><h1>SEM<br>AMANHÃ</h1><span>(minissérie interativa)<br>EPISÓDIO 01</span></div></div>
+<div id="alert" class="clip alert" data-start="119" data-duration="3.2"><div class="alert-inner"><strong>ALERTA DE EMERGÊNCIA</strong><p>Permaneçam abrigados. Não se aproximem de pessoas infectadas. Aguardem instruções.</p></div></div>
+<div id="choice" class="clip choice" data-start="124" data-duration="7.2"><div class="choice-inner"><h1>Você é Lucas.<br>O que vai fazer?</h1><p><strong>A — </strong>Permanecer na universidade e aguardar o resgate.</p><p><strong>B — </strong>Tentar escapar antes que os infectados invadam a sala.</p><small>Comente A ou B. O destino dos três está nas suas mãos.</small></div></div>
+<div id="end" class="clip black" data-start="131.2" data-duration=".8"></div>
+<audio id="lucas-breath" class="clip" src="assets/lucas-breath.wav" data-start="0" data-duration="132" data-track-kind="sfx" data-volume=".38"></audio>
+</div>
+<script src="assets/gsap.min.js"></script><script>
+window.__timelines=window.__timelines||{};
+const state={t:0},timeline=gsap.timeline({paused:true});
+timeline.to(state,{t:132,duration:132,ease:"none",onUpdate:()=>window.__v04World?.seek(state.t)},0);
+window.__timelines["sem-amanha-v04"]=timeline;
+window.__hf=window.__hf||{};
+window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady["v04-world"]=new Promise((resolve,reject)=>{
+  window.__v04ReadyResolve=resolve;
+  window.__v04ReadyReject=reject;
+});
+</script>
+<script type="module" src="bootstrap.mjs"></script>
+</body></html>

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "status": "prototype action clock; revise after dialogue cuts and motion QA",
+  "duration": 132,
+  "events": {
+    "professor_hears_corridor_scream": 60,
+    "professor_reaches_student": 67,
+    "attack_contact": 68,
+    "lucas_stands_to_flee": 71,
+    "p207_crossed_by_lucas": 74,
+    "stairs_first_tread": 80.4,
+    "stairs_landing": 86.4,
+    "stairs_last_tread": 91,
+    "p1_opening": 96,
+    "lucas_crosses_p1": 99,
+    "p1_latches_after_lucas": 99.4,
+    "lucas_reaches_window": 104
+  }
+}
