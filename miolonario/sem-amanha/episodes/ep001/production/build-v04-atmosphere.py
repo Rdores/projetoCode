@@ -37,7 +37,7 @@ def main():
                              rng.standard_normal(length).astype(np.float32))
     room = sosfilt(butter(2, 105, btype="lowpass", fs=RATE, output="sos"),
                    rng.standard_normal(length).astype(np.float32))
-    street = smooth(9.7, 11, time) * (1 - smooth(21.8, 23, time))
+    street = smooth(17.7, 18.2, time) * (1 - smooth(21.8, 23, time))
     campus = smooth(23.8, 24.4, time) * (1 - smooth(45, 46, time))
     classroom = smooth(46, 47, time) * (1 - smooth(68, 70, time))
     escape = smooth(68, 72, time) * (1 - smooth(98, 100, time))
