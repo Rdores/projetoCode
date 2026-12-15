@@ -1,0 +1,15 @@
+{
+  "status": "exploratory, not canonical",
+  "identity": "clara",
+  "age": 19,
+  "voice": "Leda",
+  "height_m_target": 1.66,
+  "source_model": "Quaternius Universal Base Characters Standard, female",
+  "source_animation": "Quaternius Universal Animation Library Standard, in-place jog and sprint",
+  "source_license": "CC0-1.0",
+  "source_code": "library/pov-chase-rig/build.mjs",
+  "up": "+Y",
+  "forward": "+Z after scene rig orientation is validated",
+  "wardrobe_target": {"hair": "long brown", "shirt": "warm amber", "pants": "charcoal"},
+  "review": "This is a test revision; do not replace the established episodic costume or face without approval."
+}

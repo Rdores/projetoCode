@@ -1,0 +1,61 @@
+{
+  "text": "O que que é isso?!",
+  "voice": "Leda",
+  "style": "Brazilian Portuguese, young adult woman, natural youthful conversational voice, startled and frightened after running, a short sharp question to a friend while still moving; urgent and breathy but intelligible, not childish, not theatrical, exactly one utterance.",
+  "engine": "gemini-3.8-flash-tts",
+  "audio": "/workspaces/projetoCode/miolonario/sem-amanha/tests/pov-chase/audio/clara.wav",
+  "duration": 0.88,
+  "duration_ms": 880,
+  "language": "pt",
+  "words": [
+    {
+      "word": " O",
+      "start": 0.0,
+      "end": 0.12
+    },
+    {
+      "word": " que",
+      "start": 0.12,
+      "end": 0.24
+    },
+    {
+      "word": " que",
+      "start": 0.24,
+      "end": 0.4
+    },
+    {
+      "word": " isso?",
+      "start": 0.4,
+      "end": 0.62
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.62,
+      "text": " O que que isso?",
+      "words": [
+        {
+          "word": " O",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "word": " que",
+          "start": 0.12,
+          "end": 0.24
+        },
+        {
+          "word": " que",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "word": " isso?",
+          "start": 0.4,
+          "end": 0.62
+        }
+      ]
+    }
+  ]
+}
