@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 const root=resolve(fileURLToPath(new URL('..',import.meta.url)));
 const workspace=resolve(root,'../../../..');
 const spec=JSON.parse(readFileSync(resolve(root,'production/v04-dialogue.json'),'utf8'));
-const fixes=['L01','L02','L03','L04','L06','L07','C01','C03','C04'];
+const fixes=['L01','L02','L03','L04','L06','L07','C01','C03','C04','L02-v2'];
 const out=resolve(root,'audio/retakes-v04');
 const statePath=resolve(out,'retry-state.json');
 mkdirSync(out,{recursive:true});
@@ -26,11 +26,12 @@ if(state.nextAttemptAt&&now<Date.parse(state.nextAttemptAt)){
   process.exit(0);
 }
 const id=pending[0];
+const sourceId=id.replace(/-v\d+$/,'');
 const [actor,character]=Object.entries(spec.characters)
-  .find(([,record])=>record.lines.some(line=>line.id===id));
-const line=character.lines.find(item=>item.id===id);
+  .find(([,record])=>record.lines.some(line=>line.id===sourceId));
+const line=character.lines.find(item=>item.id===sourceId);
 const target=resolve(out,`${id}.wav`);
-const style=`Brazilian Portuguese; ${actor}, young adult, ${character.voice} voice identity. Natural fiction acting, not narration. Speak exactly the supplied words, including the informal contractions and articles. Do not add words, translate, explain, or change tense. ${line.mode==='thought'?'Intimate first-person inner voice.':'Conversational dramatic line.'}`;
+const style=`Brazilian Portuguese; ${actor}, young adult, ${character.voice} voice identity. Natural fiction acting, not narration. Speak exactly the supplied words, including the informal contractions and articles. Do not add words, translate, explain, or change tense. ${sourceId==='L02'?'Hold a small pause before the final sentence. Say “E ainda não faço ideia” as written; do not say “Gente”.':''} ${line.mode==='thought'?'Intimate first-person inner voice.':'Conversational dramatic line.'}`;
 const child=spawnSync(resolve(workspace,'.venv/bin/python'),[
   resolve(workspace,'scripts/audio_pipeline.py'),line.text,target,
   '--voice',character.voice,'--style',style

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "status": "prototype action clock; revise after dialogue cuts and motion QA",
-  "duration": 132,
+  "duration": 134,
   "events": {
     "professor_hears_corridor_scream": 60,
     "professor_reaches_student": 67,

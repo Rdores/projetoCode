@@ -1,6 +1,6 @@
 // Run from this directory. Copies versioned series resources into the
 // standalone HyperFrames project without requiring network or loose paths.
-import {copyFileSync,mkdirSync} from 'node:fs';
+import {copyFileSync,mkdirSync,readFileSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const here=dirname(fileURLToPath(import.meta.url));
@@ -13,4 +13,13 @@ for(const [source,target] of [
   ['library/characters/lucas/rig-v1/model.glb','lucas.glb']
 ])copyFileSync(resolve(series,source),resolve(out,target));
 copyFileSync(resolve(episode,'assets/runtime/gsap.min.js'),resolve(out,'gsap.min.js'));
-console.log('V04 project-local runtime, GSAP, and Quaternius rigs prepared');
+const voices=resolve(out,'voice');mkdirSync(voices,{recursive:true});
+const cuts=JSON.parse(readFileSync(resolve(episode,'production/v04-measured-cuts.json'),'utf8'));
+for(const cut of cuts.cuts)copyFileSync(resolve(episode,cut.path),
+  resolve(voices,`${cut.id}.wav`));
+const effects=resolve(out,'sfx');mkdirSync(effects,{recursive:true});
+for(const id of ['impacto-transicao','sinal-escolar','vibracao-celular',
+  'porta-fechar','pancada-porta','toque-tela','alarme-celular']){
+  copyFileSync(resolve(series,`library/audio/wav/${id}.wav`),resolve(effects,`${id}.wav`));
+}
+console.log('V04 runtime, rigs, and 20 private measured voice cuts prepared (not audition-approved)');

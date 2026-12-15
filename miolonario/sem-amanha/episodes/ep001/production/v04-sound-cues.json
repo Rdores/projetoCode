@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "revision": "V04.1",
+  "status": "provisional edit; source rights local/original; final audition, loudness and sync pending",
+  "sources": {
+    "voice": "audio/original-v04 + audio/retakes-v04; Gemini 3.8 Flash TTS, private local audition pending",
+    "breath": "production/build-lucas-breath.py, original synthetic, assets/lucas-breath-v2.wav",
+    "atmosphere": "production/build-v04-atmosphere.py, original synthetic filtered noise, assets/atmosphere-v1.wav",
+    "foley": "library/audio/wav, original deterministic synthesis; no external samples"
+  },
+  "cues": [
+    {"id":"alarm","time":0.55,"asset":"alarme-celular","emitter":"Lucas/phone","gain":0.22},
+    {"id":"alarmOff","time":2.05,"asset":"toque-tela","emitter":"Lucas/phone","gain":0.15},
+    {"id":"transition","time":22.5,"asset":"impacto-transicao","emitter":"editorial","gain":0.27},
+    {"id":"bell","time":23.95,"asset":"sinal-escolar","emitter":"campus","gain":0.23},
+    {"id":"DantePhone","time":56.2,"asset":"vibracao-celular","emitter":"dante/hand","gain":0.17},
+    {"id":"P1Close","time":99.15,"asset":"porta-fechar","emitter":"A01/P1","gain":0.35},
+    {"id":"P1Knock1","time":120.9,"asset":"pancada-porta","emitter":"A01/P1","gain":0.32},
+    {"id":"P1Knock2","time":123.5,"asset":"pancada-porta","emitter":"A01/P1","gain":0.28},
+    {"id":"P1KnockLast","time":132.9,"asset":"pancada-porta","emitter":"A01/P1","gain":0.36}
+  ],
+  "notYetImplemented": [
+    "foot contact / stairs foley",
+    "offscreen isolated scream and post-contact class reaction",
+    "sirens with spatial trajectory",
+    "functional occlusion / reverberation across P1",
+    "voices from crowds not used without verified nonverbal content"
+  ]
+}

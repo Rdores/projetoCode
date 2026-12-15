@@ -46,7 +46,24 @@ box("H01 bed",49,.39,0,2.2,.65,3.7,wood);
 box("H01 linen mattress",49,.73,0,2.03,.19,3.35,mat(0xe8dbb6));
 box("H01 blue cover",49,.85,.9,2.03,.12,1.5,cyan);
 box("H01 bedside table",51.15,.52,-1.5,.65,1.03,.62,wood);
-const alarmDisplay=sign("06:30",51.1,1.16,-1.5,0);
+const homePhone=new T.Group();scene.add(homePhone);
+box("Lucas phone shell",0,0,0,.115,.22,.015,mat(0x182b31),homePhone);
+const phoneScreens=[];
+for(const [message,sub] of [
+  ["06:30","SEGUNDA-FEIRA"],["08:00","AULA · BLOCO C"]]){
+  const screen=document.createElement("canvas");screen.width=256;screen.height=512;
+  const c=screen.getContext("2d");c.fillStyle="#12303c";c.fillRect(0,0,256,512);
+  c.fillStyle="#98c8b9";c.fillRect(16,21,224,7);
+  c.fillStyle="#fff1d8";c.font="bold 61px Arial";c.fillText(message,28,222);
+  c.font="bold 20px Arial";c.fillText(sub,25,282);
+  c.fillStyle="#397073";c.fillRect(24,360,208,73);
+  c.fillStyle="#fff1d8";c.font="19px Arial";
+  c.fillText("NOTIFICAÇÕES",36,403);
+  const texture=new T.CanvasTexture(screen);texture.colorSpace=T.SRGBColorSpace;
+  const mesh=new T.Mesh(new T.PlaneGeometry(.105,.205),
+    new T.MeshBasicMaterial({map:texture,side:T.DoubleSide}));
+  mesh.position.z=.009;homePhone.add(mesh);phoneScreens.push(mesh);
+}
 box("H01 window frame",53.45,2.06,-1.1,.12,1.45,1.7,amber);
 box("H01 glass",53.4,2.06,-1.1,.02,1.35,1.6,glass);
 for(let i=0;i<5;i++){
@@ -61,6 +78,18 @@ for(let i=0;i<6;i++){
   const canopy=new T.Mesh(new T.IcosahedronGeometry(.85,1),mat(0x5b9f68));
   canopy.position.set(x,2.7,z);scene.add(canopy);
 }
+// Entrance terrace is level with U02 and shares its floor across z=-3.
+// A parapet makes the drop to the ground-floor courtyard unambiguous.
+box("U00 upper entry terrace",0,6.74,-6,8,.12,8,tile);
+box("U00 parapet west",-4,7.25,-6,.14,1,8,wall);
+box("U00 parapet south",0,7.25,-9.93,8,1,.14,wall);
+box("U00 parapet east",4,7.25,-6,.14,1,8,wall);
+for(const x of [-2.9,2.9]){
+  box("U00 planted bed",x,6.95,-7.8,.75,.32,.7,wood);
+  const green=new T.Mesh(new T.IcosahedronGeometry(.43,1),mat(0x518967));
+  green.position.set(x,7.54,-7.8);scene.add(green);
+}
+sign("BLOCO C",1.9,9.28,-2.87,Math.PI);
 // Persistent level 2 hallway. The 207 aperture replaces—not overlaps—the
 // formerly solid east wall. Other rooms are closed and have no interiors.
 box("U02 polished terrazzo",0,6.74,13,5.4,.12,32,tile);
@@ -116,13 +145,18 @@ for(let flight=0;flight<2;flight++)for(let n=0;n<10;n++){
   box(`E01 ${flight+1}:${n+1} tread`,x,y-.085,z,1.7,.17,.32,stairMat);
 }
 box("E01 turning platform",-1.5,5.04,33.9,3.4,.2,1.9,stairMat);
-box("stair railing",-2.23,5.25,31.7,.055,.075,5,trim);
-box("E01 enclosure west",-3.45,6.5,32,.12,7.0,8,wall);
-box("E01 enclosure east",.3,6.5,32,.12,7.0,8,wall);
-box("E01 stair rear", -1.55,6.5,35.5,3.8,7.0,.13,wall);
-box("E01 ceiling",-1.55,10.03,32,3.8,.13,8,wall);
+box("second-flight guard at open edge",-1.15,4.85,32.75,.055,.075,3.6,trim);
+box("E01 shaft base",-2.15,3.34,32,6.7,.12,12,tile);
+box("E01 enclosure west",-5.5,6.5,32,.12,7.0,12,wall);
+box("E01 enclosure east",1.25,6.5,32,.12,7.0,12,wall);
+box("E01 stair rear", -2.15,6.5,37.8,6.7,7.0,.13,wall);
+box("E01 ceiling",-2.15,10.03,32,6.7,.13,12,wall);
+box("E01 balustrade below landing",-1.55,4.65,33.9,3.3,.4,.08,trim);
+box("E01 west handrail",-5.36,6.25,32,.075,.07,9,trim);
+box("E01 rear colour stripe",-2.15,6.12,37.69,6.5,.33,.02,cyan);
+sign("SAÍDA  ↓",-5.35,8.6,32,Math.PI/2);
 for(const z of [30.2,32.3,34.5]){
-  box("E01 luminaire",-1.5,7.05,z,1.3,.03,.18,
+  box("E01 luminaire",-1.5,9.86,z,1.3,.03,.18,
     new T.MeshBasicMaterial({color:0xffdfad}));
 }
 box("lower corridor floor",0,3.34,21.5,5.4,.12,17,tile);
@@ -198,7 +232,7 @@ function dress(mesh,identity,tint){
     original.clone(),mat(tint),mat(identity==="clara"?0x39474a:0x3d484c),
     mat(identity==="clara"?0xc2925a:0x697f79),mat(0x23393c,.48)
   ];
-  if(identity==="infected")mesh.material[0].color.setHex(0x8eae92);
+  if(identity==="pursuer")mesh.material[0].color.setHex(0x8eae92);
 }
 function character(name,asset,x,y,z,scale,tint){
   const model=T.cloneSkinned(asset.scene);
@@ -297,9 +331,12 @@ function path(t,keys){
   return keys.at(-1).slice(1);
 }
 const lucasRoute=[
-  [24,-1.5,8.45,-2],[37,-.2,8.45,8],[46,4.2,8.35,12.2],
+  [24,-1.75,8.45,-8],[28,-1.25,8.45,-5.4],
+  [37,-.2,8.45,8],[40.5,0,8.45,10.9],
+  [42,1.6,8.45,11.6],[43.4,3.2,8.45,11.6],
+  [46,4.2,8.35,12.2],
   [69,4.2,8.35,12.2],[72,3.5,8.27,11.6],[74,0.5,8.47,11.6],
-  [80,-.6,8.48,28.5],[84,-.95,6.9,33.3],[87,-1.95,6.67,33.8],
+  [80,-.6,8.48,28.5],[84,-.85,6.81,33.3],[87,-2.15,6.67,33.8],
   [91,-2.0,5.05,29.5],[96,-1.0,5.05,18.0],
   [99,-4.2,5.05,18],[104,-6.7,5.05,13.5],[132,-6.7,5.05,13.5]
 ];
@@ -310,9 +347,24 @@ function body(model,keys,t,phase=0){
   const dx=ahead[0]-pos[0],dz=ahead[2]-pos[2];
   if(Math.hypot(dx,dz)>.001)model.rotation.y=Math.atan2(dx,dz);
   // A character who is evaluating / listening must not sprint in place.
-  const moving=Math.hypot(dx,dz)> .018 ||
-    Math.abs(ahead[1]-pos[1])>.018;
-  identities[model.name]?.mixer.setTime(moving?t+phase:.34+phase);
+  const moving=Math.hypot(dx,dz)> .006 ||
+    Math.abs(ahead[1]-pos[1])>.006;
+  identities[model.name]?.mixer.setTime(moving?
+    (model.name==="stumbling student"&&t<68?t*.38+phase:
+      t<60?t*.7+phase:t+phase):0);
+  if(!moving)model.traverse(node=>{
+    if(node.isSkinnedMesh)node.skeleton.pose();
+  });
+  if(!moving){
+    const left=model.getObjectByName("upperarm_l");
+    const right=model.getObjectByName("upperarm_r");
+    if(left)left.rotation.z-=1.23+.08*Math.sin(t*.9+phase);
+    if(right)right.rotation.z+=1.23+.08*Math.sin(t*.8+phase);
+    const lForearm=model.getObjectByName("lowerarm_l");
+    const rForearm=model.getObjectByName("lowerarm_r");
+    if(lForearm)lForearm.rotation.z-=.16;
+    if(rForearm)rForearm.rotation.z+=.16;
+  }
   const head=model.getObjectByName("Head");
   if(head){
     let turn=0;
@@ -328,23 +380,61 @@ function body(model,keys,t,phase=0){
   if(arm&&!moving){
     const lecture=model.name==="professor"&&t<60;
     const phone=model.name==="dante"&&t>=57&&t<64;
-    arm.rotation.x+=(lecture?.24:phone?.38:0);
+    arm.rotation.x+=(lecture?.16*Math.sin(t*1.2)+.12:phone?.38:0);
+  }
+  if(model.name==="stumbling student"&&t>=62&&t<71){
+    const vulnerable=E(62,64,t)*(1-E(67.2,68,t));
+    model.rotation.z+=vulnerable*.12*Math.sin(t*4.1);
+    model.rotation.x+=vulnerable*.19;
+    const attack=E(67.15,67.75,t)*(1-E(69,69.7,t));
+    model.rotation.y=T.MathUtils.lerp(model.rotation.y,Math.PI/2,attack);
+    const reach=model.getObjectByName("upperarm_r");
+    if(reach)reach.rotation.x+=attack*.8;
+  }
+  if(model.name==="professor"&&t>=67.8&&t<72){
+    const recoil=E(67.8,68.3,t)*(1-E(70.1,71.4,t));
+    model.rotation.z-=recoil*.28;
+    const brace=model.getObjectByName("upperarm_l");
+    if(brace)brace.rotation.x+=recoil*.75;
+  }
+  if(model.name==="professor"&&t<62){
+    const lectureFacing=Math.PI*(1-E(50,52,t)+E(55,57,t));
+    model.rotation.y=T.MathUtils.lerp(lectureFacing,-Math.PI/2,E(60,62,t));
+  }
+  if(model.name==="clara"&&t>=111){
+    const phone=model.getObjectByName("upperarm_r");
+    if(phone)phone.rotation.x+=.82*(E(110.7,111.6,t)-
+      .28*E(118.8,120.2,t));
+  }
+  if(model.name==="dante"&&t>=116&&t<119){
+    const gesture=model.getObjectByName("upperarm_l");
+    if(gesture)gesture.rotation.x+=.5*E(116.1,116.5,t)*
+      (1-E(118.1,118.8,t));
   }
 }
 const claraRoute=[
-  [0,7.1,6.8,12.9],[46,7.1,6.8,12.9],[66,7.1,6.8,12.9],
+  [0,-1.95,6.8,17],[32,-1.95,6.8,17],
+  [38,-1.85,6.8,11.75],[39.5,3.7,6.8,11.65],
+  [41,5.4,6.8,11.75],[44,6.8,6.8,12.6],
+  [46,7.1,6.8,12.9],[66,7.1,6.8,12.9],
   [69,6.6,6.8,12.0],[72,5,6.8,11.7],[74,-.6,6.8,17],
-  [80,-.5,6.8,29.8],[84,-.9,5.1,34],[88,-2,3.4,31],
+  [80,-.5,6.8,29.8],[84,-2.1,5.1,33.9],[88,-2.25,3.4,31],
   [94,-.8,3.4,17],[97,-6.1,3.4,17.4],[102,-8.4,3.4,18],
   [132,-8.4,3.4,18]
 ];
 const danteRoute=[
-  [0,5.4,6.8,11.8],[46,5.4,6.8,11.8],[68,5.4,6.8,11.8],
-  [72,3.6,6.8,11.5],[74,-.4,6.8,14.1],[80,-.6,6.8,26.9],
-  [84,-.95,6.05,32.4],[88,-2,4.05,33.2],[94,-.8,3.4,20],
+  [0,.85,6.8,-4.5],[25,.85,6.8,-4.5],
+  [28,.8,6.8,-4.3],[32,.8,6.8,-2.5],
+  [38,.3,6.8,7.8],[39.4,.6,6.8,10.9],
+  [40.4,1.9,6.8,11.6],[41.3,3.4,6.8,11.6],
+  [44,5,6.8,11.3],
+  [46,5.4,6.8,11.8],[68,5.4,6.8,11.8],
+  [72,3.6,6.8,11.5],[74,-.4,6.8,14.1],[80,-.55,6.8,26.9],
+  [84,-.55,5.62,32.4],[86,-.55,5.08,33.65],
+  [88,-2.2,4.05,33.2],[94,-.8,3.4,20],
   [96,-4.4,3.4,18],[99,-6.2,3.4,18],[132,-6.2,3.4,18]
 ];
-function seek(t){
+function seek(t,draw=true){
   const segment=t<10?"home":t<22?"street":t<24?"title":
     t<46?"campus":t<74?"classroom":t<99?"flee":"shelter";
   const p=segment==="home"?
@@ -361,17 +451,23 @@ function seek(t){
     [p[0]+velocity[0]/length*4.5,p[1]+velocity[1]*1.5-.13,
       p[2]+velocity[2]/length*4.5]:
     [p[0],p[1]-.1,p[2]+5];
+  const claraAhead=path(t+.25,claraRoute);
+  const stairAttention=E(81.5,83.5,t)*(1-E(86.7,88.6,t));
+  const stairTarget=gaze.map((v,j)=>T.MathUtils.lerp(v,
+    j===1?claraAhead[1]+1.25:claraAhead[j],stairAttention));
+  const danteAhead=path(t+.16,danteRoute);
+  const greeting=1-E(28.6,31.5,t);
+  const campusTarget=gaze.map((v,j)=>T.MathUtils.lerp(v,
+    j===1?danteAhead[1]+1.45:danteAhead[j],greeting));
   const target=segment==="classroom"?
     t<62?[8.1,8.4,15.5]:[3.1,8.0,11.5]:
-    segment==="flee"&&t>=83&&t<85.8?
-      [p[0]-.25,p[1]-.9,p[2]+3]:
-    segment==="flee"&&t>=85.8&&t<87.4?
-      [p[0]-.7,p[1]-.35,p[2]-4]:
+    segment==="campus"&&t<31.5?campusTarget:
+    segment==="flee"&&t>=81.5&&t<88.6?stairTarget:
     segment==="shelter"?
     t<111?[-7.3,4.25,4]:
-      t<115?[-8.3,4.85,17.5]:
-      t<117?[-4.5,4.85,18]:
-      t<122?[-8.3,4.75,17.5]:
+      t<115?[-8.4,4.85,18]:
+      t<117?[-6.2,4.85,18]:
+      t<122?[-8.4,4.75,18]:
       t<128?[-3.1,5.0,18]:[-10.9,5.0,17.4]:
     segment==="home"?[51.15,.94,-1.5]:
     segment==="street"?[p[0]+.3,1.5,p[2]+6]:
@@ -383,28 +479,47 @@ function seek(t){
   arms[0].rotation.x=effort*.24*cadence;
   arms[1].rotation.x=-effort*.23*cadence;
   arms.forEach(a=>a.visible=segment!=="title"&&segment!=="classroom");
+  if(segment==="home"){
+    const reach=E(.9,1.75,t)*(1-E(2.4,3.6,t));
+    arms[1].rotation.x=.64*reach+.45*E(2.8,4,t);
+    arms[1].rotation.y=-.23*reach;
+    camera.updateMatrixWorld(true);
+    const table=new T.Vector3(51.15,1.105,-1.5);
+    const held=arms[1].localToWorld(new T.Vector3(.015,.2,-.83));
+    homePhone.position.copy(table).lerp(held,E(2.0,3.4,t));
+    homePhone.quaternion.copy(camera.quaternion);
+  }
+  homePhone.visible=segment==="home";
+  phoneScreens[0].visible=t<4.2;phoneScreens[1].visible=t>=4.2;
   body(clara,claraRoute,t,.13);body(dante,danteRoute,t,.05);
   body(professor,[[0,8.1,6.8,15.5],[62,8.1,6.8,15.5],
     [67,3.65,6.8,11.9],[70,5.05,6.8,12.8],
     [132,5.05,6.8,12.8]],t,.27);
-  body(student,[[0,1.8,6.8,11.6],[60,1.8,6.8,11.6],
-    [64,2.75,6.8,11.6],[68,3.3,6.8,11.8],
+  body(student,[[0,-1.8,6.8,14],[60,-1.8,6.8,14],
+    [62,-1.55,6.8,11.6],[64,2.75,6.8,11.6],
+    [68,3.3,6.8,11.8],
     [71,3.15,6.8,11.7],[74,1.1,6.8,11.6],
     [81,-1.65,6.8,21],[132,-1.65,6.8,21]],t,.54);
   body(infected,[[0,-1.7,6.8,7.5],[72,-1.7,6.8,7.5],
-    [80,-1.6,6.8,23],[89,-1.6,4.0,30],
-    [103,-1.0,3.4,18.7],[132,-1,3.4,18.7]],t,.8);
+    [80,-1.6,6.8,23],[89,-.65,6.8,29.6],
+    [93,-.6,5.05,33.7],[100,-2.15,3.4,30.8],
+    [108,-1.0,3.4,18.7],[132,-1,3.4,18.7]],t,.8);
   p1.rotation.y=(1-E(98,99.3,t))*-Math.PI*.52;
   classroomDoor.rotation.y=-Math.PI*.57;
   claraPhone.visible=t>=111;
   dantePhone.visible=t>=57&&t<64;
   for(let i=0;i<extras.length;i++){
     const model=extras[i];
-    model.position.x=-15+i%5*3+Math.sin(t*.23+i)*.6;
-    model.position.z=-8+Math.floor(i/5)*5+Math.sin(t*.38+i)*.9;
-    identities[model.name].mixer.setTime(t+i*.35);
+    const x=-15+i%5*3,z=-8+Math.floor(i/5)*5;
+    const start=97+i%5*.65+(i>=6?2.1:0);
+    const dx=i%2?3.8:-2.7;
+    body(model,[[0,x,0,z],[start,x,0,z],
+      [start+5,x+dx,0,z+8+(i%3)*1.1],
+      [start+13,x+dx*1.5,0,z+18+(i%3)*1.1],
+      [134,x+dx*1.5,0,z+18+(i%3)*1.1]],t,i*.35);
   }
-  renderer.render(scene,camera);
+  if(draw)renderer.render(scene,camera);
+  else scene.updateMatrixWorld(true);
 }
 window.__v04World={seek,scene,camera,renderer,identities};
 seek(0);

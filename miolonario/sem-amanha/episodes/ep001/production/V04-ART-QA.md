@@ -1,0 +1,18 @@
+# EP001 V04.1 — QA artístico independente do check
+
+Estado: **REPROVADO**. Os tempos abaixo são do relógio provisório; nenhum MP4 final foi aprovado.
+
+| Tempo | Evidência observada | Risco | Próxima correção/gate |
+|---|---|---|---|
+| 2–6 s | Celular 3D agora substitui placa, mas é pequeno no criado-mudo e, quando erguido, a tela fica parcialmente fora do quadro à direita. Não foi demonstrado contato do dedo com a tela. | Abertura ainda não parece despertar convincente. | Reposicionar telefone e mão com contato, confirmar legibilidade e sincronismo do toque. |
+| 12–19 s | Rua vazia de pessoas/veículo, fachadas como blocos sem detalhe. | Não estabelece cidade viva nem sirene espacial. | Figurantes com objetivos e um veículo crível; som coerente. |
+| 26–44 s | Terraço superior foi acrescentado e Dante inicia à entrada, mas o cenário segue vazio de grupos. A primeira rota para a sala colocava o estudante parado sobre o eixo de Lucas: sua malha ficava a 14 cm da câmera aos 42 s apesar de o teste de distância dos centros indicar zero proximidades. Ele foi reposicionado no corredor; falta snapshot da correção. | Relação e tempo de aula não estabelecidos, clipping corporal ainda não descartado. | Conferir passagem, rotas e aula em frames sucessivos, não só métricas de centros. |
+| 61–68 s | Frames 65–68 mostram professor vindo direto ao primeiro plano (quase contato com POV) e passando; o gesto de amparo e o contato com o aluno não são legíveis. O diagnóstico denso registra professor a 8–35 cm do centro da câmera aos 68–68,7 s. | O ataque e o corpo de Lucas contradizem a cena. | Reencenar distância/rota do professor e ataque, depois validar frames adjacentes e volumes. |
+| 83–87 s | Clara já aparece na escada, mas aos 84–86 s as pernas ficam no ar/intersectam os degraus em diferentes poses; percurso ainda não mostra apoio dos pés confiável. | Plano-sequência reprovado por foot sliding/clipping. | Foot locking por degrau, contatos, swept volumes e revisão temporal. |
+| 98–100 s | P1 gira, mas Dante não fecha com mão e a distância do perseguidor precisa ser testada. | Porta/fechamento não causal. | Mão, maçaneta, trinco, oclusão e passagem dos três. |
+| 104–120 s | Exterior tem pessoas distantes correndo sincronizadas; Dante corre dentro do abrigo mesmo após parar; Clara não apresenta atuação facial ou telefone legível. | O mundo vivo e o conflito humano não convencem. | Caminhos independentes, descanso, mouth/olhar e tela de ligação com gesto. |
+| 125–130 s | Escolha é legível, mas alerta foi um card flutuante e nem pancadas nem a porta B geraram reações naturais. | Clímax parece interface de protótipo. | Alerta diegético e atuação retardada diante de P1/P2. |
+
+**Som:** 20 cortes de voz medidos e preservados localmente; ASR não é audição. Respiração original subjetiva e ambiente sintético candidato montados, biblioteca de foley próprios, sem áudios externos recebidos. **Erro temporal ainda em aberto:** L02 está posicionado de 7,5 a 17,44 s, mas o quarto termina aos 10 s; sua ação com o celular se sobrepõe à rua. Não corrigir com corte de fala. Passos/contato de pés e oclusão ainda não aprovados. Não renderizar como episódio final só porque há trilha.
+
+**Técnico:** check HyperFrames anterior passou; repetir após alterações. `validate-path.mjs` foi corrigido: antes coletava posições de todos os tempos sem chamar `seek(t)`, tornando as contagens de proximidade inválidas. A validação densa corrigida reprova **26 amostras** de proximidade de Lucas com professor/Dante/estudante (68–78 s, 88,4–88,6 s e outros trechos). O teste rápido de raycast axial tinha passado: não detecta corpos fora do centro. Os frames atuais estão em `v04/.hyperframes/artifacts/snapshots/1da43a50-1d97-416a-ada0-47203f915eed/`.
