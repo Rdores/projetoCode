@@ -3,3 +3,6 @@ production/smoke-*.mp4
 # HyperFrames transactional intermediates must not become episode assets.
 production/.smoke-*.hf-transaction-*/
 production/work-*/
+# V04 originals are local review material until performance and distribution
+# rights have been verified; never push by an indiscriminate git add.
+audio/original-v04/
