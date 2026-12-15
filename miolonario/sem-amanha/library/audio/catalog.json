@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "origin": "Síntese original determinística; sem amostras externas",
+  "format": "WAV PCM mono 24 kHz 16 bit",
+  "status": "Validação estrutural e de nível realizada; audição humana e integração pendentes. Foley estilizado, não gravações reais.",
+  "items": [
+    {
+      "id": "sinal-escolar",
+      "duration": 1.65,
+      "description": "Sinal elétrico metálico, três pulsos e cauda; transição da abertura.",
+      "bytes": 79244,
+      "peak": 0.719970703125,
+      "rms": 0.18305370220097433,
+      "file": "wav/sinal-escolar.wav"
+    },
+    {
+      "id": "impacto-transicao",
+      "duration": 0.85,
+      "description": "Impacto grave curto para corte a preto.",
+      "bytes": 40844,
+      "peak": 0.719970703125,
+      "rms": 0.13933533992133146,
+      "file": "wav/impacto-transicao.wav"
+    },
+    {
+      "id": "alarme-celular",
+      "duration": 1.5,
+      "description": "Alarme eletrônico simples, sem melodia protegida.",
+      "bytes": 72044,
+      "peak": 0.719970703125,
+      "rms": 0.29025677519600274,
+      "file": "wav/alarme-celular.wav"
+    },
+    {
+      "id": "vibracao-celular",
+      "duration": 0.85,
+      "description": "Dois pulsos de vibração.",
+      "bytes": 40844,
+      "peak": 0.719970703125,
+      "rms": 0.30510958882002936,
+      "file": "wav/vibracao-celular.wav"
+    },
+    {
+      "id": "toque-tela",
+      "duration": 0.12,
+      "description": "Toque discreto de interface.",
+      "bytes": 5804,
+      "peak": 0.719970703125,
+      "rms": 0.09786281211470295,
+      "file": "wav/toque-tela.wav"
+    },
+    {
+      "id": "porta-trinco",
+      "duration": 0.38,
+      "description": "Clique mecânico sintético de maçaneta.",
+      "bytes": 18284,
+      "peak": 0.719970703125,
+      "rms": 0.06275700207460254,
+      "file": "wav/porta-trinco.wav"
+    },
+    {
+      "id": "porta-fechar",
+      "duration": 0.68,
+      "description": "Fechamento de porta de madeira com trinco.",
+      "bytes": 32684,
+      "peak": 0.719970703125,
+      "rms": 0.10132621037092276,
+      "file": "wav/porta-fechar.wav"
+    },
+    {
+      "id": "pancada-porta",
+      "duration": 0.72,
+      "description": "Uma pancada grave; disparar duas vezes no clímax, sem loop.",
+      "bytes": 34604,
+      "peak": 0.719970703125,
+      "rms": 0.08721045829282087,
+      "file": "wav/pancada-porta.wav"
+    },
+    {
+      "id": "passo-piso-01",
+      "duration": 0.28,
+      "description": "Passo sintético curto em piso duro, variante 1.",
+      "bytes": 13484,
+      "peak": 0.719970703125,
+      "rms": 0.12946238457465697,
+      "file": "wav/passo-piso-01.wav"
+    },
+    {
+      "id": "passo-piso-02",
+      "duration": 0.31,
+      "description": "Passo sintético curto em piso duro, variante 2.",
+      "bytes": 14924,
+      "peak": 0.719970703125,
+      "rms": 0.1204403625259563,
+      "file": "wav/passo-piso-02.wav"
+    },
+    {
+      "id": "cadeira-arrasto",
+      "duration": 0.85,
+      "description": "Arrasto curto de cadeira, estilizado.",
+      "bytes": 40844,
+      "peak": 0.719970703125,
+      "rms": 0.1495751848089718,
+      "file": "wav/cadeira-arrasto.wav"
+    }
+  ]
+}
