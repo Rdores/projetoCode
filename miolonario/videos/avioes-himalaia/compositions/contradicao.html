@@ -1,0 +1,30 @@
+<template>
+<div id="root" data-composition-id="contradicao" data-width="720" data-height="1280" data-duration="8.96">
+<style>
+#root{position:relative;width:720px;height:1280px;overflow:hidden;background:linear-gradient(165deg,#13526d 0%,#1b5564 48%,#102c41 100%)}
+#root svg{position:absolute;inset:0;width:720px;height:1280px;display:block;font-family:Arial,sans-serif;font-weight:700;letter-spacing:-.02em}
+#root .photo{position:absolute;inset:-30px;background-image:linear-gradient(180deg,#0a334d9c 0%,#16384642 42%,#102f42ce 92%),url("assets/himalayas-public-domain.jpg");background-size:cover;background-position:48% center}
+#root .minor{font-weight:500;letter-spacing:.02em}
+#root .title{font-weight:800}
+</style>
+<div data-hero="photo" class="photo"></div><svg viewBox="0 0 720 1280" aria-label="Visualização ilustrativa: contradicao"><g transform="translate(340 485) scale(0.81)"><g data-hero="plane">
+      <path d="M-14 -176 Q-7 -193 0 -197 Q8 -193 14 -176 L18 -69
+        L171 39 Q183 49 175 60 L163 64 L19 12 L17 109
+        L79 154 Q85 160 79 166 L15 145 L11 175 Q7 187 0 189
+        Q-7 187 -11 175 L-15 145 L-79 166 Q-85 160 -79 154
+        L-17 109 L-19 12 L-163 64 L-175 60 Q-183 49 -171 39
+        L-18 -69 Z" fill="#f8fcfb" stroke="#497084" stroke-width="4"/>
+      <path d="M-9 -173 Q0 -189 9 -173 L10 -116 Q0 -128 -10 -116Z" fill="#284d62"/>
+      <path d="M0 -100V171 M-161 52L-25 -49 M161 52L25 -49" fill="none" stroke="#a8cbd2" stroke-width="3"/>
+      <path d="M-27 -30 Q-44 -30 -46 -18 L-45 41 Q-39 52 -28 46Z M27 -30 Q44 -30 46 -18 L45 41 Q39 52 28 46Z" fill="#cbd8da" stroke="#426276" stroke-width="3"/>
+      <path d="M-37 -27L-37 40 M37 -27L37 40" stroke="#29516b" stroke-width="5"/>
+      <path d="M-17 119 L-75 155 M17 119 L75 155" stroke="#2e5870" stroke-width="3"/>
+      <circle cx="-10" cy="-99" r="3" fill="#c1d8db"/><circle cx="10" cy="-99" r="3" fill="#c1d8db"/>
+    </g></g><g><text x="80" y="323" fill="#a7d1c7" font-size="19" class="">MIOLONÁRIO  /  01</text>
+      <text x="80" y="256" fill="#f4faf5" font-size="43" class="title">Acima do Everest.</text></g><g data-hero="scale"><path d="M587 359V886" stroke="#e8f6ed" stroke-width="3"/>
+                <path d="M572 365H603 M572 559H603" stroke="#f5c962" stroke-width="4"/>
+                <path d="M572 828H603" stroke="#f7f9f0" stroke-width="4"/></g><text x="306" y="383" fill="#f9cd69" font-size="23" class="">11.000 m  ·  AVIÃO</text><text x="345" y="590" fill="#eff9fa" font-size="21" class="">8.849 m  ·  EVEREST</text><rect x="289" y="630" width="284" height="61" rx="11" fill="#123b4e" opacity=".9"/><text x="302" y="677" fill="#fff3c9" font-size="26" class="">2.151 m de diferença</text><text x="80" y="1050" fill="#badbd7" font-size="19" class="minor">Altitude de cruzeiro × ponto mais alto</text></svg>
+<script>
+(()=>{const tl=gsap.timeline({paused:true});tl.fromTo("#root [data-hero=photo]",{x:0,scale:1.04},{x:-30,scale:1.11,duration:8.96,ease:"none"},0);tl.fromTo("#root [data-hero=plane]",{x:-25,y:-12},{x:28,y:13,duration:8.96,ease:"sine.inOut"},0);
+window.__timelines=window.__timelines||{};window.__timelines["contradicao"]=tl;})();
+</script></div></template>

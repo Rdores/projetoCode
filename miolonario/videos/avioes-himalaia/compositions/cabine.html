@@ -1,0 +1,18 @@
+<template>
+<div id="root" data-composition-id="cabine" data-width="720" data-height="1280" data-duration="3.5">
+<style>
+#root{position:relative;width:720px;height:1280px;overflow:hidden;background:linear-gradient(165deg,#13526d 0%,#1b5564 48%,#102c41 100%)}
+#root svg{position:absolute;inset:0;width:720px;height:1280px;display:block;font-family:Arial,sans-serif;font-weight:700;letter-spacing:-.02em}
+#root .photo{position:absolute;inset:-30px;background-image:linear-gradient(180deg,#0a334d9c 0%,#16384642 42%,#102f42ce 92%),url("assets/himalayas-public-domain.jpg");background-size:cover;background-position:48% center}
+#root .minor{font-weight:500;letter-spacing:.02em}
+#root .title{font-weight:800}
+</style>
+<svg viewBox="0 0 720 1280" aria-label="Visualização ilustrativa: cabine"><g><text x="80" y="323" fill="#a7d1c7" font-size="19" class="">MIOLONÁRIO  /  03</text>
+      <text x="80" y="256" fill="#f4faf5" font-size="43" class="title">Por dentro da cabine</text></g><g data-hero="cabin">
+        <rect x="79" y="349" width="562" height="640" rx="250" fill="#dcebe6" stroke="#618794" stroke-width="17"/>
+        <rect x="302" y="379" width="116" height="573" rx="53" fill="#849fa1"/>
+        <g transform="translate(190 479)"><rect x="-36" y="-43" width="72" height="88" rx="18" fill="#a9ccd0" stroke="#346273" stroke-width="4"/><rect x="-28" y="-29" width="56" height="45" rx="13" fill="#e3f0e7"/></g><g transform="translate(530 479)"><rect x="-36" y="-43" width="72" height="88" rx="18" fill="#a9ccd0" stroke="#346273" stroke-width="4"/><rect x="-28" y="-29" width="56" height="45" rx="13" fill="#e3f0e7"/></g><g transform="translate(190 637)"><rect x="-36" y="-43" width="72" height="88" rx="18" fill="#a9ccd0" stroke="#346273" stroke-width="4"/><rect x="-28" y="-29" width="56" height="45" rx="13" fill="#e3f0e7"/></g><g transform="translate(530 637)"><rect x="-36" y="-43" width="72" height="88" rx="18" fill="#a9ccd0" stroke="#346273" stroke-width="4"/><rect x="-28" y="-29" width="56" height="45" rx="13" fill="#e3f0e7"/></g><g transform="translate(190 795)"><rect x="-36" y="-43" width="72" height="88" rx="18" fill="#a9ccd0" stroke="#346273" stroke-width="4"/><rect x="-28" y="-29" width="56" height="45" rx="13" fill="#e3f0e7"/></g><g transform="translate(530 795)"><rect x="-36" y="-43" width="72" height="88" rx="18" fill="#a9ccd0" stroke="#346273" stroke-width="4"/><rect x="-28" y="-29" width="56" height="45" rx="13" fill="#e3f0e7"/></g><path d="M103 437H624 M103 899H624" stroke="#f6fded" stroke-width="4" opacity=".7"/></g><text x="84" y="1050" fill="#f6c96f" font-size="23" class="">PRESSÃO INTERNA</text><text x="426" y="1050" fill="#a9d8df" font-size="23" class="">EXTERNA</text></svg>
+<script>
+(()=>{const tl=gsap.timeline({paused:true});tl.fromTo("#root [data-hero=cabin]",{scale:.84,transformOrigin:"50% 50%"},{scale:1,duration:2.8,ease:"power2.out"},0);
+window.__timelines=window.__timelines||{};window.__timelines["cabine"]=tl;})();
+</script></div></template>

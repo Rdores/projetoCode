@@ -1,0 +1,35 @@
+<template>
+<div id="root" data-composition-id="descida" data-width="720" data-height="1280" data-duration="16.14">
+<style>
+#root{position:relative;width:720px;height:1280px;overflow:hidden;background:linear-gradient(165deg,#13526d 0%,#1b5564 48%,#102c41 100%)}
+#root svg{position:absolute;inset:0;width:720px;height:1280px;display:block;font-family:Arial,sans-serif;font-weight:700;letter-spacing:-.02em}
+#root .photo{position:absolute;inset:-30px;background-image:linear-gradient(180deg,#0a334d9c 0%,#16384642 42%,#102f42ce 92%),url("assets/himalayas-public-domain.jpg");background-size:cover;background-position:48% center}
+#root .minor{font-weight:500;letter-spacing:.02em}
+#root .title{font-weight:800}
+</style>
+<svg viewBox="0 0 720 1280" aria-label="Visualização ilustrativa: descida"><g><text x="80" y="323" fill="#a7d1c7" font-size="19" class="">MIOLONÁRIO  /  06</text>
+      <text x="80" y="256" fill="#f4faf5" font-size="43" class="title">A descida impossível?</text></g><g data-hero="profile">
+                <path d="M160 367V943" stroke="#9bbabb" stroke-width="3"/>
+                <path d="M150 386H600 M150 762H600 M150 898H600" stroke="#c5e2db" stroke-width="2" stroke-dasharray="9 10"/>
+                <path data-hero="descent" d="M208 413 C350 469 473 605 534 873" fill="none" stroke="#f6c969" stroke-width="8" stroke-linecap="round"/>
+                <path data-hero="escape" d="M355 542 Q452 552 618 468" fill="none" stroke="#8ce4bd" stroke-width="7" stroke-dasharray="14 10"/>
+                <path data-hero="wall" d="M64 928L154 727 245 806 358 549 447 743 546 626 657 788V1044H64Z" fill="#527d79" stroke="#d8ecdb" stroke-width="4"/>
+                <path data-hero="danger" d="M229 805L358 549 448 743 548 628V850H229Z" fill="#df6860" opacity=".34"/>
+                </g><g transform="translate(212 408) scale(0.42)"><g data-hero="plane">
+      <path d="M-14 -176 Q-7 -193 0 -197 Q8 -193 14 -176 L18 -69
+        L171 39 Q183 49 175 60 L163 64 L19 12 L17 109
+        L79 154 Q85 160 79 166 L15 145 L11 175 Q7 187 0 189
+        Q-7 187 -11 175 L-15 145 L-79 166 Q-85 160 -79 154
+        L-17 109 L-19 12 L-163 64 L-175 60 Q-183 49 -171 39
+        L-18 -69 Z" fill="#f8fcfb" stroke="#497084" stroke-width="4"/>
+      <path d="M-9 -173 Q0 -189 9 -173 L10 -116 Q0 -128 -10 -116Z" fill="#284d62"/>
+      <path d="M0 -100V171 M-161 52L-25 -49 M161 52L25 -49" fill="none" stroke="#a8cbd2" stroke-width="3"/>
+      <path d="M-27 -30 Q-44 -30 -46 -18 L-45 41 Q-39 52 -28 46Z M27 -30 Q44 -30 46 -18 L45 41 Q39 52 28 46Z" fill="#cbd8da" stroke="#426276" stroke-width="3"/>
+      <path d="M-37 -27L-37 40 M37 -27L37 40" stroke="#29516b" stroke-width="5"/>
+      <path d="M-17 119 L-75 155 M17 119 L75 155" stroke="#2e5870" stroke-width="3"/>
+      <circle cx="-10" cy="-99" r="3" fill="#c1d8db"/><circle cx="10" cy="-99" r="3" fill="#c1d8db"/>
+    </g></g><text x="170" y="352" fill="#f6d47e" font-size="28" class="">11.000 m</text><text x="173" y="734" fill="#dcf4e3" font-size="28" class="">3.000 m</text><g data-hero="terrain-label"><text x="361" y="523" fill="#f9e8dd" font-size="27" class="">TERRENO</text><text x="358" y="562" fill="#ffd4c0" font-size="22" class="">&gt; 8.000 m</text></g><text x="80" y="1140" fill="#d8eae3" font-size="19" class="">Esquema vertical · altitudes não em escala</text></svg>
+<script>
+(()=>{const tl=gsap.timeline({paused:true});tl.fromTo("#root [data-hero=plane]",{x:0,y:0,rotation:0},{x:295,y:218,rotation:7,duration:8.2,ease:"power1.inOut"},0);tl.fromTo("#root [data-hero=wall]",{y:850},{y:0,duration:1.15,ease:"power3.out"},9.4);tl.fromTo("#root [data-hero=danger]",{opacity:0},{opacity:.34,duration:.7},9.8);tl.set("#root [data-hero=terrain-label], #root [data-hero=escape]",{opacity:0},0);tl.to("#root [data-hero=terrain-label], #root [data-hero=escape]",{opacity:1,duration:.55},9.8);
+window.__timelines=window.__timelines||{};window.__timelines["descida"]=tl;})();
+</script></div></template>

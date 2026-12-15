@@ -1,0 +1,29 @@
+<template>
+<div id="root" data-composition-id="mascaras" data-width="720" data-height="1280" data-duration="4.66">
+<style>
+#root{position:relative;width:720px;height:1280px;overflow:hidden;background:linear-gradient(165deg,#13526d 0%,#1b5564 48%,#102c41 100%)}
+#root svg{position:absolute;inset:0;width:720px;height:1280px;display:block;font-family:Arial,sans-serif;font-weight:700;letter-spacing:-.02em}
+#root .photo{position:absolute;inset:-30px;background-image:linear-gradient(180deg,#0a334d9c 0%,#16384642 42%,#102f42ce 92%),url("assets/himalayas-public-domain.jpg");background-size:cover;background-position:48% center}
+#root .minor{font-weight:500;letter-spacing:.02em}
+#root .title{font-weight:800}
+</style>
+<svg viewBox="0 0 720 1280" aria-label="Visualização ilustrativa: mascaras"><g><text x="80" y="323" fill="#a7d1c7" font-size="19" class="">MIOLONÁRIO  /  05</text>
+      <text x="80" y="256" fill="#f4faf5" font-size="43" class="title">Oxigênio de emergência</text></g><g data-hero="masks">
+        <rect x="72" y="333" width="576" height="156" rx="35" fill="#587b8b"/>
+        <rect x="94" y="371" width="532" height="76" rx="21" fill="#dae5dc"/>
+        <g data-hero="mask" transform="translate(203 0)">
+          <path d="M0 459V669" stroke="#a9d8d7" stroke-width="7"/>
+          <path d="M-48 663Q0 624 48 663L36 719Q0 741 -36 719Z" fill="#f9cf7c" stroke="#fff3c7" stroke-width="5"/>
+          <path d="M-33 683Q0 703 32 683" stroke="#c17d63" stroke-width="3" fill="none"/></g><g data-hero="mask" transform="translate(360 0)">
+          <path d="M0 459V669" stroke="#a9d8d7" stroke-width="7"/>
+          <path d="M-48 663Q0 624 48 663L36 719Q0 741 -36 719Z" fill="#f9cf7c" stroke="#fff3c7" stroke-width="5"/>
+          <path d="M-33 683Q0 703 32 683" stroke="#c17d63" stroke-width="3" fill="none"/></g><g data-hero="mask" transform="translate(517 0)">
+          <path d="M0 459V669" stroke="#a9d8d7" stroke-width="7"/>
+          <path d="M-48 663Q0 624 48 663L36 719Q0 741 -36 719Z" fill="#f9cf7c" stroke="#fff3c7" stroke-width="5"/>
+          <path d="M-33 683Q0 703 32 683" stroke="#c17d63" stroke-width="3" fill="none"/></g></g><g data-hero="reserve">
+        <rect x="117" y="856" width="488" height="31" rx="15" fill="#6b8381"/>
+        <rect data-hero="fuel" x="117" y="856" width="488" height="31" rx="15" fill="#f5cc70"/></g><text x="154" y="822" fill="#f6d68a" font-size="26" class="">RESERVA LIMITADA</text><text x="80" y="1050" fill="#badbd7" font-size="19" class="minor">O tempo disponível varia conforme o sistema</text></svg>
+<script>
+(()=>{const tl=gsap.timeline({paused:true});tl.fromTo("#root [data-hero=masks]",{y:-120},{y:0,duration:1.4,ease:"power2.out"},.3);tl.fromTo("#root [data-hero=fuel]",{scaleX:1,transformOrigin:"left center"},{scaleX:.26,duration:3.66,ease:"none"},.8);
+window.__timelines=window.__timelines||{};window.__timelines["mascaras"]=tl;})();
+</script></div></template>
