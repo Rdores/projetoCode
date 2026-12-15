@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "pacote": "sem-amanha-audios-recebidos.zip",
+  "diretorio_padrao": "$HOME/sem-amanha-audios/audios",
+  "variavel": "SEM_AMANHA_AUDIO_DIR",
+  "status": "12 originais preservados em ZIP entregue ao autor. Nenhuma duplicata idêntica. Não presentes no GitHub. Uso condicionado a disponibilidade, verificação de conteúdo e licença.",
+  "items": [
+    {
+      "arquivo": "gritos-coletivos.opus",
+      "duracao_segundos": 80.18,
+      "sha256": "ec95ea530c4a697f88ef7e112574321c57439b7c73a2249aa385a8bb6009d228",
+      "origem_indicativa": "Efeito Sonoro Gp",
+      "cenas": "04/05/06",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "rua-diurna.opus",
+      "duracao_segundos": 46.58,
+      "sha256": "2357b9de6650293db437545771fbc1567cd3f1d9ef456f1c2fcc546bd0da0c2f",
+      "origem_indicativa": "Efeitos Sonoros",
+      "cenas": "02",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "ambiente-escolar.opus",
+      "duracao_segundos": 245.58,
+      "sha256": "0e3df661093abaf23bff45189adb994a9c318c690c72d9a492e5bbe1f7874307",
+      "origem_indicativa": "Efeitos Sonoros ASMR",
+      "cenas": "02/03/04",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "sirene-rua.mp3",
+      "duracao_segundos": 7.05,
+      "sha256": "34c868a0cdad128e1529564451b1b9f5639c38f47636dbdb7f7ba6ea466cb720",
+      "origem_indicativa": "ElevenLabs (nome do arquivo)",
+      "cenas": "02",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "multidao-assustada.mp3",
+      "duracao_segundos": 5.04,
+      "sha256": "addbf392715952955d5137c33e77d1a6f6ab3eaf9481a86e8c3cb1f1f567d760",
+      "origem_indicativa": "ElevenLabs (nome do arquivo)",
+      "cenas": "04",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "sirene-distante.mp3",
+      "duracao_segundos": 2.09,
+      "sha256": "2d07752808a671f4834b826545c2089f8fc400ab9d62512396b8f301f283c069",
+      "origem_indicativa": "ElevenLabs (nome do arquivo)",
+      "cenas": "04/06",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "grito-feminino.m4a",
+      "duracao_segundos": 7.89,
+      "sha256": "3aa3ad12ffbc5dd6594381fb776265738c7717d612319fd5adc88f9686cf3096",
+      "origem_indicativa": "Hit Beat; singular/plural incerto",
+      "cenas": "04/05",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "multidao-conversando.opus",
+      "duracao_segundos": 6.08,
+      "sha256": "ab121fea083c11c3e24872be843fd2fe1084e3f930c0685b5a50c51301e06fac",
+      "origem_indicativa": "Sons - Sounds - No Copyright (rótulo não verificado)",
+      "cenas": "02/03",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "respiracao-corrida.opus",
+      "duracao_segundos": 43.16,
+      "sha256": "41670d0aa384186686bcb2f03d6906e3016d73ef1e17c43e21fc710bed6c101b",
+      "origem_indicativa": "Sound Library",
+      "cenas": "05/06",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "zumbis.mp3",
+      "duracao_segundos": 41.43,
+      "sha256": "75455ea4a15efcf881ac46bab5beddc1ae2647e778c6f3b3d592ee429c408732",
+      "origem_indicativa": "artificiallyinspired 629321",
+      "cenas": "04/05/06",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "porta-abrindo.mp3",
+      "duracao_segundos": 2.52,
+      "sha256": "51f4c7de2d4d31c77ec16357ea7931c7150de8e55b6f9cf31875736d9193e7e3",
+      "origem_indicativa": "dragon-studio 454246",
+      "cenas": "04/05",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    },
+    {
+      "arquivo": "passos-escada.mp3",
+      "duracao_segundos": 12.46,
+      "sha256": "88562da23e5accf7ed190f481cf0919911e82e31544177dd392f3c45ae882b03",
+      "origem_indicativa": "freesound_community 86304; rótulo subida",
+      "cenas": "05",
+      "licenca": "não verificada",
+      "conteudo": "classificação pelo nome; audição pendente",
+      "binario": "local, não versionado"
+    }
+  ]
+}

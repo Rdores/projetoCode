@@ -1,4 +1,5 @@
-# Plano de produção V04 — executar apenas o necessário
+# Plano de produção V04.1 — executar apenas o necessário
+Leia também direcao-cena-e-som.md (causalidade e mapa sonoro detalhado). Roteiro V04.1 prevalece. Preserve render V03.
 ## Base real existente
 Commit microteste 002a9f526c24c74e3826c422d7d2b2f922b64342:
 - tests/pov-chase/assets/world.mjs: arquitetura do corredor + atuação e fonte editável; GEOMETRY width 5.4m length 32m eixo +Z, piso/portas/sinalização bloco C, sala 207. Extrair/adaptar arquitetura para módulo reutilizável, preservar visual aprovado; não usar trajetória do teste como roteiro canônico. As paredes e portas do teste eram sólidas/sem passagem funcional: criar abertura real apenas nas entradas visitadas, porta articulada; retirar vidro das portas de salas fechadas sem visita. Janelas exteriores podem permanecer.
@@ -24,9 +25,8 @@ Biblioteca pronta: library/audio/catalog.json e library/audio/wav/*.wav, script 
 06 queda da ambiência, respiração, exterior pela janela, sirene distante e sons de multidão sem loops óbvios. 
 07 toque-tela, vibracao-celular, 2 pancadas-porta em eventos separados, reações. 
 08 última pancada-porta e corte. Sem encobrir diálogos. 
-**Faltantes reais para autor/OpenCode obter/criar** (se houver na biblioteca anterior e licença for válida, reaproveitar):
-- Ambiência de estudantes conversando (15–30 s, várias vozes indistintas), ambiência leve de sala de aula/professor sem palavras claras; buscar CC0/CC-BY ou gravação própria autorizada, sem diálogos identificáveis.
-- Rua diurna (10–20 s), sirene/ambulância em movimento (3–8 s), pânico com gritos e corrida (10–20 s, variações, sem conteúdo gráfico), respiração ofegante (variações), gemidos de infectados (variações não verbais), tecido/cama, passos de escada, ruído de porta abrindo. Foley sintético já existe para passos/portas/cadeira, usar se soar convincente ou substituir por gravação licenciada.
+**12 novos candidatos recebidos**: índice em library/audio/recebidos-catalogo.json; mapa por cena em direcao-cena-e-som.md. ZIP externo ao Git, diretório $HOME/sem-amanha-audios/audios ou SEM_AMANHA_AUDIO_DIR. Não confundir índice com binários. Rua, escola, conversa, sirenes, gritos, respiração, zumbis, porta e escada têm candidatos, ainda não confirmados por audição/licença. Não pedir novamente esses recursos antes de inventariar o pacote. Verificar e substituir se necessário.
+**Faltantes reais ou condicionais**: tecido/cama, professor indistinto/ambiência de aula se nenhum trecho escolar adequado, foley/impacto estilizado adicional caso necessário; fontes próprias ou licenciadas. Não obrigar recursos opcionais. Se os 12 não chegarem ao Codespace, usar alternativas próprias/licenciadas e registrar a limitação; nunca fingir que os arquivos estão disponíveis.
 - 3 WAV de voz original Gemini (Lucas/Dante/Clara, casting fixo); texto revisado. Não existe voz nova gerada nesta revisão. Não usar outro TTS. Se autorização/chave indisponível, preparar restante e reportar.
 - Rig/figurino Dante, professor, NPCs e infectados da mesma família, animações walk/idle/sit/stand/gesticulate/look/door/descend/stumble/recover/face, malha de boca/visemas, mobiliário e interiores/escadas/campus/rua/quarto, geometria exterior. OpenCode cria/adapta conforme roteiro e salva reutilizável; autor pode fornecer modelos/sons licenciados. Não solicitar todos ao usuário como condição, nem transformar em lista de compras obrigatória. 
 ## Gates de QA (antes do render completo)
