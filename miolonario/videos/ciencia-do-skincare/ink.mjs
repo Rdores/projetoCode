@@ -231,14 +231,17 @@ function simpleMolecule(g,kind,p){
     }
     const a=vertices[0],b=vertices[1];
     line(g,[a,[a[0]+4,a[1]-82]],C.dark,5);
-    atom(g,a[0]+4,a[1]-98,29,C.red,'O');text(g,'H',a[0]+35,a[1]-126,26);
+    atom(g,a[0]+4,a[1]-98,29,C.red,'O');
+    line(g,[[a[0]+29,a[1]-108],[a[0]+46,a[1]-117]],C.dark,4);
+    text(g,'H',a[0]+62,a[1]-123,26);
     line(g,[b,[b[0]+86,b[1]-39]],C.dark,5);
     atom(g,b[0]+105,b[1]-47,27,'#c6c4b7','C');
     line(g,[[b[0]+124,b[1]-61],[b[0]+165,b[1]-96]],C.dark,4);
+    line(g,[[b[0]+115,b[1]-70],[b[0]+156,b[1]-105]],C.dark,3);
     atom(g,b[0]+176,b[1]-102,22,C.red,'O');
     line(g,[[b[0]+122,b[1]-26],[b[0]+145,b[1]+8]],C.dark,4);
     atom(g,b[0]+152,b[1]+15,23,C.red,'O');text(g,'H',b[0]+184,b[1]+15,23);
-    tag(g,'ÁCIDO SALICÍLICO  C₇H₆O₃',92,325,C.care);
+    tag(g,'ÁCIDO SALICÍLICO  C₇H₆O₃',92,267,C.care);
     if(p>.42)callout(g,'OH adjacente ao grupo carboxila','bottom',C.care);
   }
 }
