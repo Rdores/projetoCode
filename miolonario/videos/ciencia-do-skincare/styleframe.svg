@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 1280" width="720" height="1280">
+  <!-- Concept frame only; the approved production set must be genuine Three.js geometry. -->
+  <defs>
+    <linearGradient id="wall" x2="0.9" y2="1">
+      <stop stop-color="#f6ebd7"/>
+      <stop offset="1" stop-color="#c5e8e1"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0.6" y2="1">
+      <stop stop-color="#fff9e6" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff9e6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="mirror-clip"><rect x="42" y="354" width="413" height="411"/></clipPath>
+  </defs>
+  <path fill="url(#wall)" d="M0 0H720V1280H0Z"/>
+  <path fill="#afd5cd" d="M0 855L720 757V1280H0Z"/>
+  <path fill="#d7ece4" d="M0 986L720 841V1280H0Z"/>
+  <path d="M482 0V775L720 685V0Z" fill="#e8ecd6" stroke="#7c9f9f" stroke-width="6"/>
+  <path d="M513 40H694V651L513 704Z" fill="#b9e7eb" stroke="#fff8df" stroke-width="16"/>
+  <path d="M517 500L688 411V650L517 696Z" fill="#80c6c6"/>
+  <path d="M513 603L695 562V652L513 700Z" fill="#5aafa4" opacity=".45"/>
+  <path d="M517 50V612L694 567V49Z" fill="url(#light)"/>
+  <path fill="#4d947f" d="M588 702Q550 637 571 594Q598 604 605 676Q618 624 650 617Q659 665 615 699Z"/>
+  <path fill="#ebbb82" d="M557 681H651L642 725H570Z"/>
+  <path fill="#d6e2d9" stroke="#447a79" stroke-width="8" d="M20 410L478 342V874L20 969Z"/>
+  <path fill="#a9dcd5" d="M42 434L455 374V839L42 932Z"/>
+  <path fill="#e7f5e8" opacity=".65" d="M54 445L199 420L54 798Z"/>
+  <path fill="#609f9a" d="M0 945L531 837V895L0 1012Z"/>
+  <path fill="#fff8e8" stroke="#557f83" stroke-width="8" d="M0 994L537 883V1058L0 1159Z"/>
+  <ellipse cx="258" cy="987" rx="111" ry="34" fill="#aed5d0" stroke="#517d82" stroke-width="7"/>
+  <path d="M258 946V886Q259 863 282 862H317" fill="none" stroke="#44848a" stroke-width="17" stroke-linecap="round"/>
+  <path d="M314 859L345 860" stroke="#44848a" stroke-width="16" stroke-linecap="round"/>
+  <ellipse cx="274" cy="873" rx="10" ry="6" fill="#28b8d4"/>
+  <path d="M274 882Q259 917 273 927" fill="none" stroke="#28b8d4" stroke-width="7"/>
+  <path d="M468 962L501 956L505 1002L468 1011Z" fill="#e6f1e6" stroke="#557e81" stroke-width="5"/>
+  <path d="M472 955L495 951V938H472Z" fill="#36b999"/>
+  <ellipse cx="112" cy="1001" rx="145" ry="35" fill="#639e9a" opacity=".24"/>
+  <image xlink:href="personagem.svg" href="personagem.svg" x="58" y="328" width="390" height="585"/>
+  <path d="M456 725Q472 750 498 738" stroke="#28b8d4" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="499" cy="756" rx="8" ry="12" fill="#28b8d4"/>
+  <text x="55" y="103" fill="#263c49" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2">MIOLONÁRIO / CIÊNCIA DO COTIDIANO</text>
+  <text x="53" y="177" fill="#263c49" font-family="Arial,sans-serif" font-size="52" font-weight="800">Água não é</text>
+  <text x="53" y="239" fill="#249788" font-family="Arial,sans-serif" font-size="52" font-weight="800">a história toda.</text>
+  <path d="M53 264H349" stroke="#f2b84a" stroke-width="10" stroke-linecap="round"/>
+  <rect x="59" y="1079" width="604" height="85" rx="23" fill="#263c49"/>
+  <text x="360" y="1133" text-anchor="middle" fill="#f9f1db" font-family="Arial,sans-serif" font-size="29" font-weight="700">FIGURA + ESPAÇO + MECANISMO</text>
+  <text x="58" y="1213" fill="#476b70" font-family="Arial,sans-serif" font-size="19">STYLEFRAME CONCEITUAL · aprovação visual pendente</text>
+</svg>
