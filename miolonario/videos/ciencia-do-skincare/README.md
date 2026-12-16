@@ -1,6 +1,6 @@
 # Miolonário · A ciência por trás do skincare
 
-Produção solicitada: documentário científico animado, 720 × 1280, 30 fps, treze cenas. **Estado: pré-produção / gate de arte estática pendente. Não há vídeo final nem locução aprovada.**
+Produção solicitada: documentário científico animado, 720 × 1280, 30 fps, treze cenas. **Estado: composição completa e locução Gemini gerada; render e avaliação temporal em andamento.** O roteiro verbal é o briefing recebido; não inventar um trecho extra para a frase final cortada.
 
 ## Direção
 
@@ -45,3 +45,17 @@ Pesquisa no catálogo oficial (tier local `words`): `match-cut` (componente, con
 - [ ] Teste de atuação e aprovação auditiva da locução.
 - [ ] Revisão científica dos frames de H₂O, ácido salicílico, micela, estrato córneo e DNA.
 - [ ] Check, snapshots, render e revisão temporal do MP4 final.
+
+## Reconstruir e validar
+
+Após instalar as dependências já usadas na raiz:
+
+```sh
+.venv/bin/python miolonario/videos/ciencia-do-skincare/preparar_audio.py  # só se faltar voz; reutiliza trechos
+node miolonario/videos/ciencia-do-skincare/build.mjs
+.venv/bin/python miolonario/videos/ciencia-do-skincare/qa_science.py
+npm run check -- miolonario/videos/ciencia-do-skincare --no-browser-gpu
+npm run render -- miolonario/videos/ciencia-do-skincare --fps 30 --workers 3 --no-browser-gpu --strict --output out/ciencia-do-skincare.mp4
+```
+
+Se `out/` não tiver espaço suficiente para intermediários, renderizar para `/tmp/opencode/ciencia-do-skincare.mp4`, verificar o resultado e então copiar o MP4 para `out/`. Não eliminar renders antigos para liberar espaço sem autorização. Revisões e limites reais estão em `REVIEW.md`.
