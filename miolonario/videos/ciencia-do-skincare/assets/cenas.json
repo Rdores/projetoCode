@@ -1,0 +1,100 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "voiceDuration": 242.41,
+  "duration": 243.06,
+  "scenes": [
+    {
+      "id": "s001",
+      "title": "A ÁGUA",
+      "start": 0.0,
+      "speechEnd": 7.57,
+      "end": 7.89
+    },
+    {
+      "id": "s002",
+      "title": "SEBO NATURAL",
+      "start": 7.89,
+      "speechEnd": 13.84,
+      "end": 14.16
+    },
+    {
+      "id": "s003",
+      "title": "A ÁGUA É POLAR",
+      "start": 14.16,
+      "speechEnd": 48.98,
+      "end": 49.3
+    },
+    {
+      "id": "s004",
+      "title": "CRAVOS E ESPINHAS",
+      "start": 49.3,
+      "speechEnd": 71.68,
+      "end": 72.0
+    },
+    {
+      "id": "s005",
+      "title": "MICELAS",
+      "start": 72.0,
+      "speechEnd": 93.23,
+      "end": 93.55
+    },
+    {
+      "id": "s006",
+      "title": "BARREIRA CUTÂNEA",
+      "start": 93.55,
+      "speechEnd": 124.48,
+      "end": 124.8
+    },
+    {
+      "id": "s007",
+      "title": "ÁCIDO SALICÍLICO",
+      "start": 124.8,
+      "speechEnd": 149.1,
+      "end": 149.42
+    },
+    {
+      "id": "s008",
+      "title": "GORDURA NÃO É ÁGUA",
+      "start": 149.42,
+      "speechEnd": 158.17,
+      "end": 158.49
+    },
+    {
+      "id": "s009",
+      "title": "HIDRATAÇÃO",
+      "start": 158.49,
+      "speechEnd": 177.42,
+      "end": 177.74
+    },
+    {
+      "id": "s010",
+      "title": "RADIAÇÃO UV",
+      "start": 177.74,
+      "speechEnd": 188.63,
+      "end": 188.95
+    },
+    {
+      "id": "s011",
+      "title": "DNA",
+      "start": 188.95,
+      "speechEnd": 207.48,
+      "end": 207.8
+    },
+    {
+      "id": "s012",
+      "title": "PROTETOR SOLAR",
+      "start": 207.8,
+      "speechEnd": 223.99,
+      "end": 224.31
+    },
+    {
+      "id": "s013",
+      "title": "A RECOMPENSA",
+      "start": 224.31,
+      "speechEnd": 242.41,
+      "end": 243.06
+    }
+  ]
+}

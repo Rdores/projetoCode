@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Miolonário · A ciência por trás do skincare</title>
+  <style>
+    * {box-sizing:border-box}
+    html,body {margin:0;background:#f6ebd7}
+    #skincare {position:relative;width:720px;height:1280px;overflow:hidden;background:#f6ebd7}
+    canvas {position:absolute;inset:0;display:block;width:720px;height:1280px}
+  </style>
+  <script src="assets/runtime/gsap.min.js"></script>
+</head>
+<body>
+  <main id="skincare" data-composition-id="skincare" data-width="720" data-height="1280"
+    data-fps="30" data-duration="243.06" data-start="0">
+    <canvas id="world" class="clip" width="720" height="1280" data-track-index="0"
+      data-track-kind="graphics" data-layout-allow-overflow data-start="0" data-duration="243.06"></canvas>
+    <canvas id="ink" class="clip" width="720" height="1280" data-track-index="1"
+      data-track-kind="graphics" data-layout-allow-overflow data-start="0" data-duration="243.06"></canvas>
+    <canvas id="captions" class="clip" width="720" height="1280" data-track-index="2"
+      data-track-kind="captions" data-layout-allow-overflow data-start="0" data-duration="243.06"></canvas>
+    <audio id="locucao" src="assets/voz.wav" data-start="0" data-duration="242.41"
+      data-track-index="3" data-volume="1"></audio>
+    <audio id="trilha" src="assets/trilha.wav" data-start="0" data-duration="243.06"
+      data-track-index="4" data-volume="0.22"></audio>
+  </main>
+  <script type="module" src="shot.mjs"></script>
+</body>
+</html>

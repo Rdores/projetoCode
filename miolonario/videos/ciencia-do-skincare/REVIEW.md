@@ -1,0 +1,11 @@
+# Revisão técnica e artística · skincare
+
+**Montagem:** 13 cenas, 720 × 1280, 30 fps, locução WAV Gemini 3.8 Flash TTS Charon, 242,410 s; duração da composição 243,060 s. Áudio sintetizado separadamente por cena, 0,32 s entre trechos; palavras extraídas do áudio montado com faster-whisper. Legendas em blocos de até três palavras, guiadas por timestamps medidos. O texto de fala segue o briefing; o encerramento usa a última frase completa recebida, pois a próxima instrução foi cortada.
+
+**QA executado:** `npm test` (31/31), `npm run check -- miolonario/videos/ciencia-do-skincare --no-browser-gpu` (0 erros/avisos), snapshots em 0,5 / 1 / 2 / 5 / 6 / 11 / 25 / 57 / 84 / 108 / 135 / 154 / 169 / 182 / 186,5 / 198 / 217 / 229 / 234 / 238 / 241 / 242,5 s, com inspeção visual dos contact sheets. Defeito crítico corrigido: `camera.lookAt` recebia array em vez de três coordenadas, deixando o cenário 3D vazio; resnapshot confirmou ator e cenário. Outra correção: fase dos três produtos escondia o rosto, agora tem fundo gráfico próprio.
+
+**Ainda pendente enquanto o render é produzido:** ffprobe do MP4 (resolução, fps, duração e áudio); extração de quadros do próprio MP4; escuta integral e revisão em velocidade normal por pessoa. Os snapshots não são prova de aprovação artística ou temporal. Check não mede se a animação está suficiente para o briefing. O elenco vocal Charon foi mantido como candidato narrador; não há fala do personagem.
+
+**Origem do material:** voz sintetizada via Gemini, trilha instrumental e transientes gerados em `score.mjs`, desenho vetorial próprio; runtime Three.js 0.184.0 e GSAP copiados localmente do projeto Newton sem modificá-lo. `match-cut` e `vox-annotate` foram instalados e inspecionados, mas não inseridos: o primeiro tem palco escuro/botão incompatíveis com a pele; o segundo aponta para palavra, não para anatomia 3D. Nada externo foi baixado como imagem de publicação.
+
+**Limites explícitos:** anatomia em corte, moléculas e DNA são esquemas artísticos fora de escala; a cena cotidiana tem profundidade Three.js, mas o protagonista permanece um billboard SVG 2D articulável. Não há simulação química física nem promessa médica. Cenas com mesma pele em corte reaproveitam o diagrama, não uma medição de resposta clínica. Não afirmar visualização integral em velocidade normal por este agente.
