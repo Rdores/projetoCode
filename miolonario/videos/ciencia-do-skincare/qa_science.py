@@ -14,6 +14,9 @@ assert all(a["end"] == b["start"] for a, b in zip(timing["scenes"], timing["scen
 assert all(0 <= s["start"] < s["speechEnd"] <= s["end"] <= timing["duration"]
            for s in timing["scenes"])
 assert all(0 <= w["start"] <= w["end"] <= voice["duration"] for w in voice["words"])
+for scene in timing["scenes"]:
+    assert any(scene["start"] - .15 <= word["start"] <= scene["start"] + .9
+               for word in voice["words"]), f"Sem início transcrito em {scene['id']}"
 assert voice["engine"] == "gemini-3.8-flash-tts"
 assert voice["voice"] == "Charon"
 with wave.open(str(P / "assets/voz.wav")) as w:

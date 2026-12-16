@@ -1,6 +1,6 @@
 # Miolonário · A ciência por trás do skincare
 
-Produção solicitada: documentário científico animado, 720 × 1280, 30 fps, treze cenas. **Estado: composição completa e locução Gemini gerada; render e avaliação temporal em andamento.** O roteiro verbal é o briefing recebido; não inventar um trecho extra para a frase final cortada.
+Produção solicitada: documentário científico animado, 720 × 1280, 30 fps, treze cenas. **Estado: MP4 renderizado em `out/ciencia-do-skincare.mp4` e verificado tecnicamente; revisão humana em velocidade normal pendente.** O roteiro verbal é o briefing recebido; não inventar um trecho extra para a frase final cortada.
 
 ## Direção
 
@@ -41,10 +41,11 @@ Pesquisa no catálogo oficial (tier local `words`): `match-cut` (componente, con
 ## Checklist de aprovação pendente
 
 - [ ] Encerramento completo do briefing (última frase veio truncada).
-- [ ] Aprovação visual do personagem, banheiro e pele em corte; não animar um rig conceitual como se aprovado.
+- [ ] Aprovação humana visual do personagem, banheiro e pele em corte (a composição foi animada a pedido de conclusão sem novas pausas).
 - [ ] Teste de atuação e aprovação auditiva da locução.
 - [ ] Revisão científica dos frames de H₂O, ácido salicílico, micela, estrato córneo e DNA.
-- [ ] Check, snapshots, render e revisão temporal do MP4 final.
+- [x] Check, snapshots, render e verificação técnica do MP4 final.
+- [ ] Revisão humana do MP4 completo em velocidade normal.
 
 ## Reconstruir e validar
 
