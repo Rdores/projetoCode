@@ -169,7 +169,7 @@ function brick(g,p=0,damaged=false,t=0){
       preserved?'rgba(42,163,208,.48)':'rgba(42,163,208,.86)');
   }
   if(morph>.5){
-    tag(g,damaged?'BARREIRA PRESERVADA':'CERAMIDAS · LIPÍDIOS',68,884,C.care);
+    tag(g,damaged?'BARREIRA PRESERVADA':'CERAMIDAS · LIPÍDIOS',68,840,C.care);
     if(damaged)tag(g,'BARREIRA COMPROMETIDA',352,903,C.red,C.cream,20);
     tag(g,'CORNEÓCITOS + LIPÍDIOS',74,286,C.dermis);
   }else tag(g,'TIJOLOS + CIMENTO → ESTRATO CÓRNEO',63,990,C.dermis,C.cream,21);
@@ -213,7 +213,9 @@ function product(g,x,y,kind,label,color){
 function callout(g,s,where='bottom',color=C.dark){
   const y=where==='bottom'?945:214;
   rect(g,48,y,624,82,'rgba(255,248,233,.96)',20);
-  text(g,s,360,y+42,Math.min(30,570/(s.length*.54)),color,'center');
+  g.font='700 30px Arial,sans-serif';
+  const size=Math.min(30,30*570/g.measureText(s).width);
+  text(g,s,360,y+42,size,color,'center');
 }
 function simpleMolecule(g,kind,p){
   if(kind==='water'){
