@@ -1,6 +1,6 @@
 # Miolonário · A ciência por trás do skincare
 
-Produção solicitada: documentário científico animado, 720 × 1280, 30 fps, treze cenas. **Estado: MP4 renderizado em `out/ciencia-do-skincare.mp4` e verificado tecnicamente; revisão humana em velocidade normal pendente.** O roteiro verbal é o briefing recebido; não inventar um trecho extra para a frase final cortada.
+Produção solicitada: documentário científico animado, 720 × 1280, 30 fps, treze cenas. **Estado: V02 em `out/ciencia-do-skincare-v02.mp4` verificada tecnicamente e aguardando revisão humana em velocidade normal.** A V01 permanece em `out/ciencia-do-skincare.mp4`; não está aprovada para publicação. O roteiro verbal é o briefing recebido; não inventar um trecho extra para a frase final cortada.
 
 ## Direção
 
@@ -17,7 +17,7 @@ O personagem em `personagem.svg` é **arte conceitual original, ainda não aprov
 3. **Cortes → motion-mapa → assets:** anotar cortes por quadro a partir do áudio, trajetórias, poses, fontes e licença; aprovar o styleframe integrado antes de animar.
 4. **Motion-render → câmera → sfx:** testar 3–4 segundos do runtime antes de montar as treze cenas; executar check, amostrar snapshots, render, verificar ffprobe e pedir revisão temporal humana caso não seja possível assistir e ouvir a montagem.
 
-Os arquivos em `../isaac-newton/` são referência de arquitetura **somente leitura**. A raiz do repositório contém outras produções e alterações preexistentes; a saída desta produção deve permanecer nesta pasta (render em `out/ciencia-do-skincare.mp4` quando concluído).
+Os arquivos em `../isaac-newton/` são referência de arquitetura **somente leitura**. A raiz do repositório contém outras produções e alterações preexistentes; não sobrescrever a V01 ao gerar novas versões em `out/`.
 
 ## Voz e som
 
@@ -56,7 +56,8 @@ Após instalar as dependências já usadas na raiz:
 node miolonario/videos/ciencia-do-skincare/build.mjs
 .venv/bin/python miolonario/videos/ciencia-do-skincare/qa_science.py
 npm run check -- miolonario/videos/ciencia-do-skincare --no-browser-gpu
-npm run render -- miolonario/videos/ciencia-do-skincare --fps 30 --workers 3 --no-browser-gpu --strict --output out/ciencia-do-skincare.mp4
+npm run render -- miolonario/videos/ciencia-do-skincare --fps 30 --workers 3 --no-browser-gpu --strict --output /tmp/opencode/ciencia-do-skincare-v02.mp4
+.venv/bin/python miolonario/videos/ciencia-do-skincare/qa_render.py /tmp/opencode/ciencia-do-skincare-v02.mp4 out/ciencia-do-skincare-v02.mp4
 ```
 
 Se `out/` não tiver espaço suficiente para intermediários, renderizar para `/tmp/opencode/ciencia-do-skincare.mp4`, verificar o resultado e então copiar o MP4 para `out/`. Não eliminar renders antigos para liberar espaço sem autorização. Revisões e limites reais estão em `REVIEW.md`.

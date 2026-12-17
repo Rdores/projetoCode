@@ -17,3 +17,9 @@
 **Correção científica após ampliar 135 s:** o desenho do ácido salicílico omitia o H da hidroxila fenólica e a segunda ligação C=O da carboxila. Ambos foram adicionados; snapshot 135 s conferido após a alteração, check passou novamente, e o render inicial foi cancelado antes de ser entregue. Somente o render posterior a essa correção pode ser considerado para entrega.
 
 **Pendência de layout não crítica no snapshot de 222,6 s:** o aviso de reaplicação se sobrepõe momentaneamente ao rótulo “PROTEÇÃO UVA + UVB”; esse rótulo aparece sem obstrução antes no mesmo trecho, e “FPS 30+” segue legível. Corrigir no próximo ajuste de edição; não declarar esse quadro aprovado artisticamente.
+
+## V02 — entrega para revisão
+
+V01 preservada em `out/ciencia-do-skincare.mp4`. V02 em `out/ciencia-do-skincare-v02.mp4`: 42.521.406 bytes, 243,066667 s, H.264 720 × 1280 / 30 fps, AAC. A locução `assets/voz.wav` não foi alterada. O arquivo final foi decodificado integralmente (vídeo e áudio) pelo ffmpeg sem erros; áudio AAC medido em −19,4 dBFS de média e −1,0 dBFS de pico. Quadros extraídos do MP4 em 1, 85, 185 e 240 s; amostras inspecionadas na abertura, cena UV e fechamento. `npm test` (31 testes), `qa_science.py` e o último `npm run check -- miolonario/videos/ciencia-do-skincare --no-browser-gpu` passaram antes do render.
+
+**Revisão humana ainda pendente:** assistir e escutar o MP4 completo em velocidade normal. Os quadros e as métricas não comprovam ritmo, atuação, continuidade de todas as transições ou aprovação para publicação. A sobreposição pontual observada em 222,6 s e cortes ainda bruscos devem ser conferidos durante essa revisão.
