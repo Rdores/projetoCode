@@ -138,7 +138,7 @@ function surfactant(g,x,y,a=0,s=1){
   circle(g,0,0,14,C.care,C.dark,3);
   g.restore();
 }
-function brick(g,p=0,damaged=false){
+function brick(g,p=0,damaged=false,t=0){
   background(g);
   const morph=smooth((p-.12)/.38), damage=damaged?smooth((p-.48)/.40):0;
   const wallY=lerp(335,360,morph),wallH=lerp(586,480,morph);
@@ -159,12 +159,14 @@ function brick(g,p=0,damaged=false){
   }
   g.restore();
   // Both sides use the same corneocytes; the impaired side has fewer lipid bridges.
-  for(let i=0;i<25;i++){
-    const x=94+(i*71)%537,fract=((p*1.65+i*.137)%1);
-    const side=x<360,flux=side?.22:(.22+damage*.70);
-    const y=374+fract*440;
-    if(fract<flux)circle(g,x+Math.sin(p*12+i)*9,y,4+2*(i%2),
-      'rgba(42,163,208,.72)');
+  for(let i=0;i<72;i++){
+    const x=94+(i*71)%537,fract=((t*.31+i*.087)%1);
+    const preserved=x<360;
+    if(preserved&&i%5!==0)continue;
+    if(!preserved&&i%3===0&&damage<.35)continue;
+    const y=358+fract*470;
+    circle(g,x+Math.sin(t*2.6+i)*11,y,4+2*(i%2),
+      preserved?'rgba(42,163,208,.48)':'rgba(42,163,208,.86)');
   }
   if(morph>.5){
     tag(g,damaged?'BARREIRA PRESERVADA':'CERAMIDAS · LIPÍDIOS',68,884,C.care);
@@ -414,8 +416,7 @@ export function draw(g,t,index,scene,world){
     }
     case 5:{
       if(p<.15){callout(g,'Problema resolvido?','bottom')}
-       else {brick(g,p,p>.48);
-         if(p>.41&&p<.58)tag(g,'BARREIRA CUTÂNEA',108,275,C.dermis);
+       else {brick(g,p,p>.48,t);
         if(p>.68)callout(g,'Mais perda de água · ressecamento possível','bottom',C.red)}
       break;
     }
@@ -461,7 +462,7 @@ export function draw(g,t,index,scene,world){
         if(p>.37)callout(g,'Ligações de hidrogênio atraem água','bottom',C.water);
       }
       else{
-        brick(g,p,false);
+         brick(g,p,false,t);
         tag(g,'CERAMIDAS = LIPÍDIOS DA BARREIRA',56,278,C.care, C.cream,21);
         callout(g,'Hidratante não comedogênico: opção para acne','bottom');
       }
@@ -519,9 +520,19 @@ export function draw(g,t,index,scene,world){
         line(g,[[71,386],[649,362]],C.care,14);
         for(let i=0;i<12;i++){
           const x=130+i*44,y=235+(i%3)*35,hit=365+(i%3)*8;
-          line(g,[[x,y],[x+20,hit]],C.uv,5);
-          if(i%5!==0)circle(g,x+20,hit,13,C.care);
+          line(g,[[x,y],[x+20,hit]],C.uv,5,[18,14]);
+          const travel=(t*.76+i*.21)%1;
+          circle(g,x+20*travel,lerp(y,hit,travel),5+i%3,
+            'rgba(143,87,196,.78)');
+          if(i%5!==0){
+            circle(g,x+20,hit,10+3*Math.sin(t*4+i),C.care);
+            const rebound=(t*.56+i*.17)%1;
+            circle(g,x+20+rebound*39,hit-rebound*94,4,'rgba(56,185,153,.75)');
+          }
         }
+        const sweep=((t*.21)%1);
+        line(g,[[71+520*sweep,385-23*sweep],[115+520*sweep,380-23*sweep]],
+          'rgba(255,255,255,.8)',6);
         if(p<.74)tag(g,'PROTEÇÃO UVA + UVB',71,984,C.uv);
         if(p>.55)tag(g,'FPS 30+ · AMPLO ESPECTRO',71,p>.74?887:1041,C.uv);
         if(p>.74){
@@ -535,12 +546,14 @@ export function draw(g,t,index,scene,world){
     case 12:{
       if(p<.54){
         for(const [i,label,col] of [[0,'1 · LIMPAR',C.water],[1,'2 · HIDRATAR',C.care],[2,'3 · PROTEGER',C.uv]]){
-          const x=150+i*208,y=546;
+          const rise=smooth((p-i*.045)/.16),x=150+i*208,y=546+(1-rise)*470;
+          g.save();g.globalAlpha=Math.max(.04,rise);
           product(g,x,y,'bottle',label.split(' · ')[1],col);
-          text(g,label,x,756,23,C.dark,'center');
-          if(i===0)surfactant(g,x,903,.1,.8);
-          else if(i===1)water(g,x,881,2);
-          else line(g,[[x-30,879],[x+31,931]],C.uv,6);
+          text(g,label,x,756+(1-rise)*440,23,C.dark,'center');
+          if(i===0)surfactant(g,x,903+(1-rise)*440,Math.sin(t*2)*.15,.8);
+          else if(i===1)water(g,x,881+(1-rise)*440,2,Math.sin(t*1.5)*.12);
+          else line(g,[[x-30,879+(1-rise)*440],[x+31,931+(1-rise)*440]],C.uv,6);
+          g.restore();
         }
       }else{
         if(p<.75){
