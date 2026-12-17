@@ -56,6 +56,9 @@ function bathroom(){
   ball(s,'#f8f5ea',-.25,1.10,-1.02,.48,.042,.26);
   const faucet=cube(s,'#448592',-.25,1.28,-1.59,.10,.33,.10);
   cube(s,'#448592',-.25,1.45,-1.39,.44,.075,.08);
+  const tap=cube(s,'#80c7bc',-.25,1.51,-1.59,.34,.055,.15);
+  const stream=ball(s,'#66d6e9',-.25,1.16,-1.36,.045,.34,.045);
+  s.userData={tap,stream};
   cube(s,'#80c7bc',1.05,1.24,-1.54,.25,.31,.2);
   cube(s,'#f6f7e9',1.05,1.44,-1.54,.21,.09,.19);
   cube(s,'#e5bc81',2.5,.43,-2,.86,.7,.81);
@@ -80,27 +83,90 @@ function street(){
   cube(s,'#83c7cb',-3.1,2.5,-6.30,1,1,.02);
   return s;
 }
+function science(){
+  const s=new THREE.Scene();light(s,'#d9ece8');
+  const sphere=new THREE.SphereGeometry(1,28,20);
+  const material=(color,opacity=1)=>new THREE.MeshPhysicalMaterial({
+    color,roughness:.33,metalness:.07,transparent:opacity<1,opacity,depthWrite:opacity===1,
+    clearcoat:.45,side:THREE.DoubleSide});
+  const red=material('#e76761'),white=material('#fff8e8'),carbon=material('#ad987c'),
+    blue=material('#42bfd1'),cloud=material('#7ebbdc',.14);
+  const group=new THREE.Group();s.add(group);
+  const bead=(parent,mat,x,y,z,r)=>{const m=new THREE.Mesh(sphere,mat);
+    m.position.set(x,y,z);m.scale.setScalar(r);parent.add(m);return m};
+  const bond=(parent,a,b,r=.055,mat=carbon)=>{const d=new THREE.Vector3(...b).sub(new THREE.Vector3(...a));
+    const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,d.length(),12),mat);
+    m.position.copy(new THREE.Vector3(...a).add(new THREE.Vector3(...b)).multiplyScalar(.5));
+    m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());parent.add(m);return m};
+  const water=new THREE.Group();group.add(water);
+  const angle=104.5*Math.PI/180, h1=[-Math.sin(angle/2)*.83,-Math.cos(angle/2)*.83,.11],
+    h2=[Math.sin(angle/2)*.83,-Math.cos(angle/2)*.83,-.11];
+  bead(water,red,0,0,0,.38);
+  for(const h of [h1,h2]){bond(water,[0,0,0],h,.09,white);bead(water,white,...h,.23)}
+  const electron=bead(water,cloud,0,.10,0,.67);
+  electron.scale.set(.73,.64,.68);
+  for(let i=0;i<6;i++){
+    const copy=water.clone(true);copy.position.set(Math.cos(i*2.4)*2.1,Math.sin(i*2.4)*2.2,
+      -.5-(i%3)*.4);copy.scale.setScalar(.48);group.add(copy);
+  }
+  const chain=new THREE.Group();group.add(chain);
+  for(let i=0;i<11;i++){
+    const pt=[(i-5)*.37,Math.sin(i*2.5)*.22,Math.cos(i*1.9)*.22];
+    bead(chain,carbon,...pt,.23);if(i)bond(chain,[(i-6)*.37,Math.sin((i-1)*2.5)*.22,Math.cos((i-1)*1.9)*.22],pt,.09);
+  }
+  const glycerin=new THREE.Group();group.add(glycerin);
+  for(let i=0;i<3;i++){
+    const x=(i-1)*.8,y=(i%2)*.14;
+    bead(glycerin,carbon,x,y,0,.24);
+    if(i)bond(glycerin,[x-.8,(i-1)%2*.14,0],[x,y,0],.085);
+    bond(glycerin,[x,y,0],[x,y-.66,.13],.068);
+    bead(glycerin,red,x,y-.66,.13,.20);
+    bond(glycerin,[x,y-.66,.13],[x+.23,y-.88,.13],.045,white);
+    bead(glycerin,white,x+.23,y-.88,.13,.12);
+    const w=water.clone(true);w.position.set(x-.22,y-1.65,.4);w.scale.setScalar(.35);glycerin.add(w);
+  }
+  const dna=new THREE.Group();group.add(dna);
+  for(let i=0;i<28;i++){
+    const y=(i-13.5)*.19,a=i*.42;
+    const left=[Math.sin(a)*.92,y,Math.cos(a)*.44],right=[-left[0],y,-left[2]];
+    bead(dna,i%3===0?blue:red,...left,.13);
+    bead(dna,i%3===0?white:blue,...right,.13);
+    bond(dna,left,right,.045,i%2?carbon:blue);
+    if(i){
+      const prev=(i-1)*.42,py=y-.19;
+      bond(dna,[Math.sin(prev)*.92,py,Math.cos(prev)*.44],left,.065,blue);
+      bond(dna,[-Math.sin(prev)*.92,py,-Math.cos(prev)*.44],right,.065,red);
+    }
+  }
+  s.userData={group,water,chain,glycerin,dna};return s;
+}
 export function makeWorld(canvas){
   const renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});
-  renderer.setSize(720,1280,false);
+  renderer.setSize(1080,1920,false);
   renderer.setPixelRatio(1);
   const camera=new THREE.PerspectiveCamera(36,720/1280,.1,80);
-  const sets={bath:bathroom(),street:street()};
-  const rig=createSvgBillboard(svg,pivot,{height:2.16,sole:467,paddingX:115,resolution:1.35});
+   const sets={bath:bathroom(),street:street(),science:science()};
+  const rig=createSvgBillboard(svg,pivot,{height:2.16,sole:467,paddingX:115,resolution:4});
   const contact=ball(sets.bath,'#719e99',0,.009,.2,.58,.015,.32);
   const contactStreet=ball(sets.street,'#8caaa5',0,.009,.3,.53,.014,.30);
   return {
     rig,camera,
-    paint(kind,t,pose='neutral'){
-      const s=sets[kind];
+     paint(kind,t,pose='neutral',phase=0){
+       const s=sets[kind];
       sets.bath.remove(rig.actor);sets.street.remove(rig.actor);s.add(rig.actor);
       rig.actor.visible=true;
-      rig.actor.position.set(kind==='bath'?.10:Math.sin(t*.8)*.12,0,kind==='bath'?.32:.30);
-      rig.actor.scale.setScalar(kind==='bath'?1:1.02);
+       const ease=v=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v)};
+       const pulse=(a,b,c)=>ease((phase-a)/(b-a))*(1-ease((phase-b)/(c-b)));
+       const opening=kind==='bath'&&t<14.2;
+       const walk=opening?pulse(.13,.34,.51):pose==='walk'?1:0;
+       const step=Math.sin(t*8)*walk;
+       rig.actor.position.set(kind==='bath'?(opening?-.55+.65*ease((phase-.13)/.38):.10):Math.sin(t*.8)*.12,
+         Math.abs(step)*.035+(opening?-.11*(1-ease(phase/.17)):0),kind==='bath'?.32:.30);
+       rig.actor.scale.setScalar(kind==='bath'?1:1.02);
       contact.visible=kind==='bath';contactStreet.visible=kind==='street';
       Object.keys(rig.joints).forEach(k=>rig.joints[k]=0);
       const q=rig.joints;
-      if(pose==='wash'){q.head=10;q.armL=-39;q.elbowL=-34;q.armR=39;q.elbowR=34;q.handR=-7;q.handL=7;}
+       if(pose==='wash'){q.head=10;q.armL=-39;q.elbowL=-34;q.armR=39;q.elbowR=34;q.handR=-7;q.handL=7;}
       if(pose==='apply'){q.armL=-50;q.elbowL=-39;q.handL=13;q.armR=36;q.elbowR=29;q.browL=-6;q.browR=-6;}
       if(pose==='think'){q.head=-7;q.armR=31;q.elbowR=-62;q.browL=-10;q.browR=11;q.mouth=-7;}
       if(pose==='walk'){
@@ -108,17 +174,64 @@ export function makeWorld(canvas){
         q.hipL=p*13;q.hipR=-p*13;q.kneeL=Math.max(0,-p)*13;q.kneeR=Math.max(0,p)*13;
         q.armL=-p*13;q.armR=p*13;q.head=p*2;
       }
-      if(pose==='happy'){q.head=5;q.armL=-18;q.armR=19;q.browL=5;q.browR=5;q.mouth=8;}
+       if(pose==='happy'){q.head=5;q.armL=-18;q.armR=19;q.browL=5;q.browR=5;q.mouth=8;}
+       if(opening){
+         const tap=pulse(.29,.41,.56), rinse=pulse(.43,.59,.77),thought=pulse(.72,.84,1.04);
+         const face=ease((phase-.50)/.16);
+         q.hipL=step*22;q.hipR=-step*22;
+         q.kneeL=Math.max(0,-step)*28;q.kneeR=Math.max(0,step)*28;
+         q.armL=-step*17-28*tap-145*rinse;
+         q.armR=step*17+52*tap+145*rinse+27*thought;
+         q.elbowL=-10*rinse;q.elbowR=-38*tap+10*rinse-42*thought;
+         q.handL=15*rinse;q.handR=-16*rinse;
+         q.head=-8*(1-ease(phase/.19))+15*rinse-10*thought+4*face;
+         q.eyeL=-7*rinse+3*thought;q.eyeR=-7*rinse+3*thought;
+         q.browL=8*face-12*thought;q.browR=8*face+10*thought;
+         q.mouth=9*face-17*thought;
+         s.userData.tap.rotation.z=.7*tap;
+         s.userData.stream.visible=phase>.40&&phase<.75;
+         s.userData.stream.scale.y=.22+.16*Math.abs(Math.sin(t*18));
+       }
+       q.head+=Math.sin(t*2.4)*1.3;q.browL+=Math.sin(t*3)*1.2;
+       q.browR+=Math.sin(t*3+.4)*1.2;
+       q.eyeL+=Math.sin(t*1.7)*.6;q.eyeR+=Math.sin(t*1.7)*.6;
       const z=kind==='bath'?5.95:7.1;
-      camera.position.set(kind==='bath'?.65:1.2,2.2,z);
+       camera.position.set(kind==='bath'?.65+Math.sin(t*.42)*.07:1.2,2.2+Math.sin(t*.55)*.035,z);
       camera.lookAt(...(kind==='bath'?[0,1.27,-.65]:[0,1.40,-.3]));
       camera.updateMatrixWorld();
       rig.drawFacing(camera);
       renderer.render(s,camera);
     },
-    project(x,y,z){
+     project(x,y,z){
       const p=new THREE.Vector3(x,y,z).project(camera);
-      return [(p.x+1)*360,(1-p.y)*640];
-    },
-  };
+       return [(p.x+1)*360,(1-p.y)*640];
+     },
+     paintScience(mode,t,p){
+       const s=sets.science,{water,chain,glycerin,dna}=s.userData;
+       water.visible=mode==='water';chain.visible=mode==='chain';
+       glycerin.visible=mode==='glycerin';dna.visible=mode==='dna';
+       for(let i=1;i<7;i++)s.userData.group.children[i].visible=mode==='water'&&p>.52;
+       if(mode==='water'){
+         water.scale.setScalar(1.45+.13*Math.sin(t*.8));
+         water.rotation.y=Math.sin(t*.7)*.36;
+         for(let i=1;i<7;i++){
+           const w=s.userData.group.children[i];
+           w.position.x=Math.cos(i*2.4+t*.28)*2.2;
+           w.position.y=Math.sin(i*2.4+t*.28)*2.3;
+           w.rotation.y=t*.43+i;
+         }
+       }
+       if(mode==='chain'){chain.scale.setScalar(1.7);chain.rotation.y=t*.45}
+       if(mode==='glycerin'){
+         glycerin.scale.setScalar(1.38);glycerin.rotation.y=Math.sin(t*.66)*.42;
+         glycerin.children.filter(c=>c.type==='Group').forEach((w,i)=>{
+           w.position.y=(i%2)*.14-1.65+.18*Math.sin(t*1.7+i);
+         });
+       }
+       if(mode==='dna'){dna.scale.setScalar(.94);dna.rotation.y=t*.27;dna.rotation.z=Math.sin(t*.6)*.11}
+       camera.position.set(Math.sin(t*.32)*.25,.12,mode==='dna'?9.5:mode==='glycerin'?9.2:7.7);
+       camera.lookAt(0,0,0);camera.updateMatrixWorld();
+       renderer.render(s,camera);
+     },
+   };
 }

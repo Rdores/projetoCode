@@ -3,11 +3,12 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-SOURCE = Path("/tmp/opencode/ciencia-do-skincare-v2.mp4")
-DESTINATION = ROOT / "out" / "ciencia-do-skincare.mp4"
+SOURCE = Path(sys.argv[1]) if len(sys.argv)>1 else Path("/tmp/opencode/ciencia-do-skincare-v2.mp4")
+DESTINATION = Path(sys.argv[2]) if len(sys.argv)>2 else ROOT / "out" / "ciencia-do-skincare.mp4"
 
 if not SOURCE.is_file():
     raise SystemExit(f"Render ausente: {SOURCE}")
@@ -33,7 +34,7 @@ shutil.copy2(SOURCE, DESTINATION)
 for t in (1, 85, 185, 240):
     subprocess.run(
         ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", str(t),
-         "-i", str(SOURCE), "-frames:v", "1", f"/tmp/opencode/skincare-final-{t}.png"],
+         "-i", str(SOURCE), "-frames:v", "1", f"/tmp/opencode/{DESTINATION.stem}-{t}.png"],
         check=True,
     )
 print(json.dumps({"mp4": str(DESTINATION), "duration": duration, "size": SOURCE.stat().st_size,

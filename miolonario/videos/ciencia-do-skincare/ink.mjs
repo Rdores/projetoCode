@@ -26,7 +26,8 @@ function text(g,s,x,y,size=30,color=C.dark,align='left',weight=700){
   g.textAlign=align;g.textBaseline='middle';g.font=`${weight} ${size}px Arial,sans-serif`;
   g.fillStyle=color;g.fillText(s,x,y);
 }
-function title(g,index,heading){
+function title(g,index,heading,t=0){
+  if(index!==0&&index!==12&&t>.2&&t<.82)return;
   rect(g,44,67,632,91,'rgba(255,248,233,.94)',18);
   rect(g,58,88,7,49,index===9||index===10||index===11?C.uv:C.care,3);
   text(g,String(index+1).padStart(2,'0'),85,113,21,C.dermis);
@@ -72,9 +73,17 @@ function atom(g,x,y,r,color,label=''){
 }
 function skin(g,p=0,mode='healthy'){
   // A longitudinal section, with the opening of a follicle at x=350.
+  g.save();
+  const dolly=mode==='acne'?smooth((p-.12)/.55)*.14:0;
+  g.translate(360,615);g.scale(1+dolly,1+dolly);g.translate(-360,-615);
   const grad=g.createLinearGradient(0,300,0,900);
   grad.addColorStop(0,'#f9cab2');grad.addColorStop(.42,C.skin);grad.addColorStop(1,'#c77975');
   path(g,[[42,410],[242,382],[330,409],[351,400],[378,413],[678,381],[678,922],[42,922]],grad,C.dark,5);
+  for(let i=0;i<10;i++){
+    const x=65+i*68,y=394+Math.sin(i*1.41)*12;
+    circle(g,x,y+16,24,'rgba(255,245,225,.23)');
+    line(g,[[x-15,y+43],[x+10,y+49]],'rgba(128,79,76,.28)',2);
+  }
   path(g,[[42,410],[242,382],[330,409],[351,400],[378,413],[678,381],[678,478],[42,508]],'#f8c7ad',C.dark,4);
   for(let i=0;i<6;i++){
     const x=53+i*102;
@@ -90,16 +99,22 @@ function skin(g,p=0,mode='healthy'){
   // Lobules of the sebaceous gland connect to the channel.
   for(const [x,y,r] of [[440,561,31],[461,607,38],[409,613,33],[435,649,28]])
     circle(g,x,y,r,'#f7bd73','#b77959',3,1.12);
+  for(let j=0;j<22;j++){
+    const x=86+(j*71)%575,y=535+(j*97)%343;
+    circle(g,x,y,9+(j%3)*2,'rgba(255,213,189,.34)','#c2847c',1,.64);
+    circle(g,x-3,y-2,2,'rgba(161,81,84,.35)');
+  }
   line(g,[[416,603],[374,593]],'#b77959',8);
   const grains=mode==='acne'?Math.floor(7+12*smooth(p*1.5)):mode==='clean'?1:3;
   for(let i=0;i<grains;i++){
-    const y=410+i*10,x=348+Math.sin(i*4.8)*13;
+    const progress=mode==='acne'?smooth((p-i*.024)/.60):1;
+    const y=410+i*10*progress,x=348+Math.sin(i*4.8+p*2)*13;
     circle(g,x,y,5+i%3,C.sebum);
     if(mode==='acne')circle(g,x+11,y+5,4,'#fce2be','#ce9881',1);
   }
   if(mode==='acne'&&p>.48){
-    circle(g,353,402,13,'#745247');
-    circle(g,398,413,12,'rgba(217,86,87,.33)');
+    circle(g,353,402,13*smooth((p-.48)/.16),'#745247');
+    circle(g,398,413,12+8*smooth((p-.48)/.4),'rgba(217,86,87,.33)');
     for(let i=0;i<5;i++)circle(g,415+Math.sin(i*4)*24,498+i*23,4,C.red);
   }
   if(mode==='clean'){
@@ -108,6 +123,7 @@ function skin(g,p=0,mode='healthy'){
   // Cutaway side gives section a thickness cue, independent of physical scale.
   path(g,[[678,381],[708,410],[708,963],[678,922]],'#a95d61','#7a5555',3);
   path(g,[[42,922],[678,922],[708,963],[72,963]],'#a66265','#7a5555',3);
+  g.restore();
 }
 function labelsOnSkin(g,mode='base'){
   line(g,[[350,392],[432,300],[568,300]],C.dark,3);
@@ -124,22 +140,37 @@ function surfactant(g,x,y,a=0,s=1){
 }
 function brick(g,p=0,damaged=false){
   background(g);
-  rect(g,63,335,595,586,'#b3746d',24,C.dark,4);
-  for(let row=0;row<5;row++){
-    for(let col=0;col<4;col++){
-      const x=80+col*140+(row%2?-55:0),y=361+row*108;
-      if(x<72||x>640)continue;
-      const loose=damaged&&col===2&&row>=1&&row<=3;
-      rect(g,x+(loose?22*smooth(p):0),y,126,88,'#f2b49c',12,C.dark,3);
-      for(let i=0;i<3;i++)circle(g,x+22+i*30,y+89,4,loose?C.red:C.sebum);
+  const morph=smooth((p-.12)/.38), damage=damaged?smooth((p-.48)/.40):0;
+  const wallY=lerp(335,360,morph),wallH=lerp(586,480,morph);
+  rect(g,62,wallY,596,wallH,morph<.25?'#b3746d':'#c6877b',25,C.dark,3);
+  g.save();g.beginPath();g.rect(72,wallY+10,578,wallH-15);g.clip();
+  for(let row=0;row<6;row++)for(let col=-1;col<5;col++){
+    const x=80+col*137+(row%2?-64:0),y=363+row*82;
+    const loose=damage*(col===2&&row>=1&&row<=4?1:0);
+    g.save();g.translate(x+66,y+41);g.rotate(Math.sin(row*2+col)*.075*morph+loose*.12);
+    rect(g,-62+loose*18,-lerp(40,21,morph),124,lerp(80,42,morph),
+      morph>.5?'#f7b9a5':'#edb29e',lerp(5,21,morph),C.dark,2);
+    if(morph>.04){
+      circle(g,0,0,10*morph,'rgba(174,102,109,.33)');
+      for(let k=0;k<3;k++)circle(g,-40+k*37,35-13*morph,5*morph,
+        loose?'#e18778':'#d7a566');
     }
+    g.restore();
   }
-  for(let i=0;i<9;i++){
-    const t=(i+1)/10,esc=damaged?smooth(p):.1;
-    drop(g,365+Math.sin(i*3.9)*62,440+(1-t)*310-esc*180,C.water);
+  g.restore();
+  // Both sides use the same corneocytes; the impaired side has fewer lipid bridges.
+  for(let i=0;i<25;i++){
+    const x=94+(i*71)%537,fract=((p*1.65+i*.137)%1);
+    const side=x<360,flux=side?.22:(.22+damage*.70);
+    const y=374+fract*440;
+    if(fract<flux)circle(g,x+Math.sin(p*12+i)*9,y,4+2*(i%2),
+      'rgba(42,163,208,.72)');
   }
-  tag(g,'CÉLULAS = TIJOLOS',65,991,C.dermis);
-  tag(g,'LIPÍDIOS = CIMENTO',65,1051,'#ae781a');
+  if(morph>.5){
+    tag(g,damaged?'BARREIRA PRESERVADA':'CERAMIDAS · LIPÍDIOS',68,884,C.care);
+    if(damaged)tag(g,'BARREIRA COMPROMETIDA',352,939,C.red,C.cream,20);
+    tag(g,'CORNEÓCITOS + LIPÍDIOS',74,286,C.dermis);
+  }else tag(g,'TIJOLOS + CIMENTO → ESTRATO CÓRNEO',63,990,C.dermis,C.cream,21);
 }
 function dna(g,p){
   background(g,'cool');
@@ -248,10 +279,11 @@ function simpleMolecule(g,kind,p){
 export function draw(g,t,index,scene,world){
   const p=clamp((t-scene.start)/(scene.end-scene.start));
   g.clearRect(0,0,720,1280);
+  const science=(index===2&&p<.57)||(index===8&&p>=.17&&p<.64)||(index===10&&p>.22);
   const everyday=[0,9].includes(index)||(index===12&&p>=.54)||(index===1&&p<.22)
     ||(index===4&&p<.23)||(index===5&&p<.15)
     ||(index===6&&p<.19)||(index===8&&p<.17)||(index===11&&p<.25);
-  if(!everyday)background(g,index>=9?'cool':'micro');
+  if(!everyday&&!science)background(g,index>=9?'cool':'micro');
   switch(index){
     case 0:{
       if(p<.20){
@@ -262,7 +294,8 @@ export function draw(g,t,index,scene,world){
         rect(g,135,570,431,120,'#fff6e7',48);
         g.save();g.beginPath();g.rect(103,430,520,440);g.clip();
         const bitmap=world.rig.actor.children[0].material.map.image;
-        g.drawImage(bitmap,85,356,550,820);
+        const wake=smooth(p/.20);
+        g.drawImage(bitmap,85-35*wake,356-65*wake,550+70*wake,820+75*wake);
         g.restore();
         rect(g,78,798,580,277,'#75b8b0',40,C.dark,5);
         line(g,[[105,841],[637,842]],'#b8e3d6',7);
@@ -272,13 +305,21 @@ export function draw(g,t,index,scene,world){
       rect(g,496,411,154,104,'#f9f0db',20,C.dark,4);
       text(g,'07:00',573,463,41,C.dark,'center');
       if(p>.3){
-        for(let i=0;i<7;i++)drop(g,410+i*26,671+Math.sin(t*5+i)*21,C.water);
+        for(let i=0;i<13;i++){
+          const period=((p-.30)*5+i*.19)%1;
+          g.save();g.translate(285+i*16+Math.sin(t*4+i)*10,380+period*450);
+          g.scale(.35,.35);drop(g,0,0,C.water);g.restore();
+        }
       }
       if(p>.65){
+        g.save();
+        const pop=smooth((p-.65)/.08);
+        g.translate(362,858);g.scale(pop,pop);g.translate(-362,-858);
         rect(g,68,782,588,134,'#fff8ea',38,C.dark,4);
         text(g,'Comprar produto pra pele?',362,826,29,C.dark,'center');
         text(g,'Isso é coisa de mulher!',362,866,27,C.dermis,'center');
         circle(g,529,924,8,'#fff8ea');circle(g,541,944,5,'#fff8ea');
+        g.restore();
       }
       break;
     }
@@ -290,16 +331,22 @@ export function draw(g,t,index,scene,world){
       break;
     }
     case 2:{
-      if(p<.38)simpleMolecule(g,'water',p/.38);
-      else if(p<.57){
-        tag(g,'GORDURA',74,324,'#946318');
-        for(let i=0;i<8;i++){
-          const x=87+i*70,y=585+Math.sin(i*1.2)*41;
-          if(i)line(g,[[17+(i-1)*70,585+Math.sin((i-1)*1.2)*41],[x,y]],'#b17938',7);
-          atom(g,x,y,21,C.sebum,'C');
+      if(p<.38){
+        if(p>.12){
+          tag(g,'O MAIS ELETRONEGATIVO → δ−',77,355,C.water,C.cream,22);
+          tag(g,'HIDROGÊNIOS → δ+',100,813,C.water);
+          if(p>.24)tag(g,'104,5° · MOLÉCULA NEUTRA',78,904,C.dark);
+          if(p>.29)callout(g,'Densidade eletrônica maior perto do O','bottom',C.water);
         }
+        if(p>.30)for(let i=0;i<5;i++){
+          const x=110+i*115,shift=Math.sin(t*1.3+i)*15;
+          line(g,[[x,750+shift],[x+44,716+shift]],C.water,2,[5,7]);
+        }
+      }
+      else if(p<.57){
+        tag(g,'CADEIA DE GORDURA',74,324,'#946318');
         tag(g,'PREDOMINANTEMENTE APOLAR',94,888,'#946318');
-        callout(g,'Sem a mesma separação de cargas','bottom');
+        callout(g,'A água prefere interagir com a própria água','bottom');
       }else if(p<.80){
         rect(g,90,381,538,496,'rgba(184,224,223,.32)',30,C.dark,6);
         rect(g,100,625,518,243,'rgba(40,184,212,.24)',0);
@@ -318,6 +365,20 @@ export function draw(g,t,index,scene,world){
     }
     case 3:{
       skin(g,p,'acne');labelsOnSkin(g,'acne');
+      for(let i=0;i<14;i++){
+        const progress=smooth((p-.15-i*.025)/.60);
+        if(progress>0){
+          const x=450-101*progress+Math.sin(i*3.2+p*4)*8;
+          const y=548-125*progress+i*5;
+          circle(g,x,y,3+i%3,'#eeba70','#986451',1);
+        }
+      }
+      if(p>.16)for(let i=0;i<20;i++){
+        const phase=((p-.16)*2.2+i*.071)%1;
+        const x=320+phase*115+Math.sin(i*2.7+phase*5)*11;
+        const y=390+phase*230;
+        circle(g,x,y,3+i%3,phase>.75?'#e4aa6a':'#efd0a9');
+      }
       if(p>.28)tag(g,'CRAVO ABERTO',47,988,C.dark);
       if(p>.58)tag(g,'CRAVO FECHADO',394,1047,C.dark);
       if(p>.78)callout(g,'Hormônios + microbiota + inflamação','bottom',C.red);
@@ -332,18 +393,19 @@ export function draw(g,t,index,scene,world){
         tag(g,'CAUDA HIDROFÓBICA',255,865,'#a77420');
         callout(g,'Cabeça na água · cauda na gordura','bottom');
       }else {
-        const count=Math.floor(8+22*smooth((p-.45)*3));
-        circle(g,360,632,147,C.sebum,'#b77b37',5);
-        for(let i=0;i<count;i++){
-          const a=tau*i/count + (p-.45)*.4;
-          const x=360+155*Math.cos(a),y=632+155*Math.sin(a);
+        const grow=smooth((p-.45)/.30),cx=360+85*smooth((p-.79)/.21);
+        circle(g,cx,632,147,'#f1ba57','#b77b37',5);
+        for(let i=0;i<28;i++){
+          const a=tau*i/28+(p-.45)*.13;
+          const radius=155+(1-smooth((p-.45-i*.006)/.22))*235;
+          const x=cx+radius*Math.cos(a),y=632+radius*Math.sin(a);
           surfactant(g,x,y,a+Math.PI/2,.82);
         }
         for(let i=0;i<23;i++){
           const x=(93+i*173)%630+45,y=346+(i*103)%620;
-          if(Math.hypot(x-360,y-632)>237)water(g,x,y,.8,(i%4)*.2);
+          if(Math.hypot(x-cx,y-632)>237)water(g,x+Math.sin(t+i)*12,y,.8,(i%4)*.2);
         }
-        if(p>.61)tag(g,'MICELA',271,1008,C.care);
+        if(p>.61)tag(g,'MICELA · CABEÇAS PARA A ÁGUA',94,1008,C.care);
         if(p>.79){
           for(let i=0;i<8;i++)drop(g,110+i*84,300+(p-.79)*800,C.water);
         }
@@ -352,8 +414,8 @@ export function draw(g,t,index,scene,world){
     }
     case 5:{
       if(p<.15){callout(g,'Problema resolvido?','bottom')}
-      else {brick(g,p,p>.48);
-        if(p>.41)tag(g,'BARREIRA CUTÂNEA',108,275,C.dermis);
+       else {brick(g,p,p>.48);
+         if(p>.41&&p<.58)tag(g,'BARREIRA CUTÂNEA',108,275,C.dermis);
         if(p>.68)callout(g,'Mais perda de água · ressecamento possível','bottom',C.red)}
       break;
     }
@@ -361,10 +423,18 @@ export function draw(g,t,index,scene,world){
       if(p<.19){product(g,491,840,'bottle','FACIAL',C.care);
         tag(g,'LIMPEZA SUAVE',70,348,C.care)}
       else if(p<.48)simpleMolecule(g,'salicylic',p/.48);
-      else{
+       else{
         skin(g,p,'acne');labelsOnSkin(g,'acne');
-        for(let i=0;i<7;i++)circle(g,328+Math.sin(i*2.1+p*8)*26,
-          495+i*19+smoothing(p,.49,.89)*99,8,C.care,C.dark,2);
+        for(let i=0;i<14;i++){
+          const progress=((p-.48)*3.4+i*.096)%1;
+          circle(g,342+Math.sin(i*2.1+p*14)*18,450+progress*255,
+            5+2*(i%2),C.care,C.dark,2);
+          if(i<10&&p>.58){
+            const release=((p-.58)*3+i*.133)%1;
+            circle(g,352+release*165+Math.sin(i*2.6)*8,419+release*190,
+              4+i%3,'#edc493','#bd8771',1);
+          }
+        }
         if(p>.59)tag(g,'USO ADEQUADO · SEMANAS',66,984,C.care);
         if(p>.72)callout(g,'Opcional para acne. Pode causar irritação.','bottom',C.red);
       }break;
@@ -385,7 +455,11 @@ export function draw(g,t,index,scene,world){
     }
     case 8:{
       if(p<.17){product(g,478,846,'bottle','CREME',C.care)}
-      else if(p<.64)simpleMolecule(g,'glycerin',(p-.17)/.47);
+      else if(p<.64){
+        tag(g,'GLICERINA · C₃H₈O₃',151,310,C.care);
+        tag(g,'TRÊS GRUPOS HIDROXILA — OH',75,841,C.water,C.cream,21);
+        if(p>.37)callout(g,'Ligações de hidrogênio atraem água','bottom',C.water);
+      }
       else{
         brick(g,p,false);
         tag(g,'CERAMIDAS = LIPÍDIOS DA BARREIRA',56,278,C.care, C.cream,21);
@@ -418,12 +492,22 @@ export function draw(g,t,index,scene,world){
     }
     case 10:{
       if(p<.22){
+        const zoom=smooth(p/.22);
+        g.save();g.translate(410,710);g.scale(1+zoom*1.9,1+zoom*1.9);
+        g.translate(-410,-710);
         skin(g,p);circle(g,410,730,91,'#f5bdab','#a56d6d',5);
-        circle(g,410,730,46,'#b0a8ba',C.dark,3);
-        tag(g,'CÉLULA → NÚCLEO',70,1010,C.uv);
+        circle(g,410,730,46,'#b0a8ba',C.dark,3);g.restore();
+        tag(g,'PELE → CÉLULA → NÚCLEO',70,1010,C.uv);
       }else{
-        dna(g,p);
-        tag(g,'DNA · BASES NITROGENADAS',76,250,C.uv);
+        tag(g,'DNA · DUPLA HÉLICE',76,250,C.uv);
+        if(p>.43){
+          const danger=smooth((p-.43)/.13);
+          circle(g,443,594,36*danger,'rgba(217,86,87,.32)',C.red,3);
+          line(g,[[443,594],[534,560]],C.red,3);
+          tag(g,'DANO LOCALIZADO',425,522,C.red,C.cream,20);
+          if(p>.68)for(let i=0;i<6;i++)
+            circle(g,445+Math.sin(t*1.8+i*3)*48,598+Math.cos(t+i)*29,5,C.care);
+        }
         if(p>.62)callout(g,'Reparo existe; risco cresce com dano acumulado','bottom',C.uv);
         if(p>.83)tag(g,'UVA · OXIDAÇÃO · COLÁGENO',75,870,C.uv);
       }break;
@@ -438,8 +522,8 @@ export function draw(g,t,index,scene,world){
           line(g,[[x,y],[x+20,hit]],C.uv,5);
           if(i%5!==0)circle(g,x+20,hit,13,C.care);
         }
-        tag(g,'PROTEÇÃO UVA + UVB',71,984,C.uv);
-        if(p>.55)tag(g,'FPS 30+ · AMPLO ESPECTRO',71,1041,C.uv);
+        if(p<.74)tag(g,'PROTEÇÃO UVA + UVB',71,984,C.uv);
+        if(p>.55)tag(g,'FPS 30+ · AMPLO ESPECTRO',71,p>.74?887:1041,C.uv);
         if(p>.74){
           circle(g,565,292,67,C.cream,C.uv,5);
           line(g,[[565,292],[565,251],[597,292]],C.uv,5);
@@ -480,7 +564,7 @@ export function draw(g,t,index,scene,world){
       }break;
     }
   }
-  title(g,index,scene.title);
+   title(g,index,scene.title,p);
   // A diagram's bottom is reserved for the captions host (outside this canvas).
 }
 function smoothing(v,start,end){return smooth((v-start)/(end-start))}

@@ -20,6 +20,22 @@ export function createScore(duration,timing){
       const dt=t-starts[j];
       if(dt>=0&&dt<.34)value+=.058*Math.exp(-dt*24)*Math.sin(tau*(135-36*dt)*dt);
     }
+    // Local Foley keyed to physical beats, not to randomly changing text.
+    if(t>2.9&&t<6.4){
+      const flow=Math.sin(t*tau*860)*.006+Math.sin(t*tau*1367)*.004;
+      value+=flow*(Math.min(1,(t-2.9)*3,(6.4-t)*3));
+      const splash=(t-3.3)%.37;
+      if(splash>=0)value+=Math.sin(tau*(790-450*splash)*splash)*.023*Math.exp(-splash*19);
+    }
+    for(const beat of [2.75,6.18,24.3,80.8,109.8,132.5,167.2,193.2,217.6,231.5]){
+      const dt=t-beat;
+      if(dt>=0&&dt<.32)
+        value+=Math.sin(tau*(beat<8?355:510-290*dt)*dt)*.025*Math.exp(-dt*16);
+    }
+    if(t>6.1&&t<6.9){
+      const dt=t-6.1;
+      value+=.017*Math.sin(tau*(620+130*dt)*dt)*Math.exp(-dt*4);
+    }
     value*=Math.min(1,t*2,Math.max(0,(duration-t)*3));
     out.writeInt16LE(Math.round(Math.max(-1,Math.min(1,value))*32767),44+i*2);
   }

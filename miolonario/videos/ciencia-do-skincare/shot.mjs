@@ -5,6 +5,8 @@ import {draw,drawCaptions} from './ink.mjs';
 const W=makeWorld(document.querySelector('#world'));
 const ink=document.querySelector('#ink').getContext('2d');
 const captions=document.querySelector('#captions').getContext('2d');
+ink.setTransform(2,0,0,2,0,0);
+captions.setTransform(2,0,0,2,0,0);
 const groups=[];
 for(let i=0;i<words.length;){
   const group=[words[i++]];
@@ -19,8 +21,8 @@ function paint(){
   const scene=timing.scenes[index];
   const p=(t-scene.start)/(scene.end-scene.start);
   let kind=null,pose='neutral';
-  if(index===0){kind='bath';pose=p<.19?'think':p<.66?'wash':'happy'}
-  else if(index===1&&p<.22){kind='bath';pose='think'}
+  if(index===0){kind='bath';pose='neutral'}
+  else if(index===1&&p<.22){kind='bath';pose='wash'}
   else if(index===4&&p<.23){kind='bath';pose='happy'}
   else if(index===5&&p<.15){kind='bath';pose='happy'}
   else if(index===6&&p<.19){kind='bath';pose='think'}
@@ -28,7 +30,10 @@ function paint(){
   else if(index===9){kind='street';pose='walk'}
   else if(index===11&&p<.25){kind='street';pose='apply'}
   else if(index===12){kind=p<.54?'bath':'bath';pose=p<.54?'happy':p<.75?'think':'apply'}
-  if(kind)W.paint(kind,t,pose);
+  if(kind)W.paint(kind,t,pose,p);
+  else if(index===2&&p<.57)W.paintScience(p<.38?'water':'chain',t,p<.38?p/.38:(p-.38)/.19);
+  else if(index===8&&p>=.17&&p<.64)W.paintScience('glycerin',t,(p-.17)/.47);
+  else if(index===10&&p>.22)W.paintScience('dna',t,(p-.22)/.78);
   draw(ink,t,index,scene,W);
   drawCaptions(captions,t,groups);
 }
