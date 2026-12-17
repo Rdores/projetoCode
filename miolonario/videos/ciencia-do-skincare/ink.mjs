@@ -170,7 +170,7 @@ function brick(g,p=0,damaged=false,t=0){
   }
   if(morph>.5){
     tag(g,damaged?'BARREIRA PRESERVADA':'CERAMIDAS · LIPÍDIOS',68,884,C.care);
-    if(damaged)tag(g,'BARREIRA COMPROMETIDA',352,939,C.red,C.cream,20);
+    if(damaged)tag(g,'BARREIRA COMPROMETIDA',352,903,C.red,C.cream,20);
     tag(g,'CORNEÓCITOS + LIPÍDIOS',74,286,C.dermis);
   }else tag(g,'TIJOLOS + CIMENTO → ESTRATO CÓRNEO',63,990,C.dermis,C.cream,21);
 }
@@ -328,7 +328,7 @@ export function draw(g,t,index,scene,world){
     case 1:{
       if(p<.22){drop(g,438,466+p*650,C.water)}
       else {skin(g,p);labelsOnSkin(g);
-        if(p>.55){tag(g,'SEBO — GORDURA NATURAL',72,1032,'#9f7220');
+         if(p>.55){tag(g,'SEBO — GORDURA NATURAL',72,865,'#9f7220');
           callout(g,'O sebo também ajuda a proteger a pele','bottom',C.dark)}}
       break;
     }
@@ -382,7 +382,7 @@ export function draw(g,t,index,scene,world){
         circle(g,x,y,3+i%3,phase>.75?'#e4aa6a':'#efd0a9');
       }
       if(p>.28)tag(g,'CRAVO ABERTO',47,988,C.dark);
-      if(p>.58)tag(g,'CRAVO FECHADO',394,1047,C.dark);
+       if(p>.58)tag(g,'CRAVO FECHADO',394,878,C.dark);
       if(p>.78)callout(g,'Hormônios + microbiota + inflamação','bottom',C.red);
       break;
     }
