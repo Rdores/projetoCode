@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Miolonário — Estudo de movimento</title>
+  <script src="assets/runtime/vendor/gsap.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: white; }
+    #estudio-de-bolso { position: relative; width: 1280px; height: 720px; overflow: hidden; background: white; }
+    #editor, #world, #seed-layer { position: absolute; inset: 0; display: block; }
+    .caption { font: 19px "DejaVu Sans Mono", monospace; letter-spacing: 2px; fill: #343042; }
+    .edition { font: 700 20px "DejaVu Sans", sans-serif; letter-spacing: -0.7px; }
+    .word { text-anchor: middle; }
+    #paper-word { font: italic 700 100px "DejaVu Serif", serif; fill: url(#ink); }
+    #chrome-word { font: 700 103px "DejaVu Sans Mono", monospace; fill: url(#chrome); stroke: #40335f; stroke-width: 1.6; }
+    #locked-word { font: 700 104px "DejaVu Sans", sans-serif; fill: #18132f; }
+  </style>
+</head>
+<body>
+  <main id="estudio-de-bolso" data-composition-id="estudio-de-bolso" data-start="0" data-duration="5"
+    data-width="1280" data-height="720" data-fps="30">
+    <canvas id="world" class="clip" width="1280" height="720" data-start="0" data-duration="5"
+      data-track-index="0" data-track-kind="graphics" aria-label="Nokia ligado a módulos por cabos luminosos"></canvas>
+    <svg id="editor" class="clip" viewBox="0 0 1280 720" width="1280" height="720" data-start="0"
+      data-duration="3" data-track-index="1" data-track-kind="graphics" aria-label="Composição tipográfica interativa">
+      <defs>
+        <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+          <path d="M32 0H0V32" fill="none" stroke="#514068" stroke-opacity=".15"/>
+        </pattern>
+        <pattern id="ink" width="8" height="8" patternUnits="userSpaceOnUse">
+          <rect width="8" height="8" fill="#7a221e"/>
+          <path d="M1 0v2m4 2v2m2 1v1" stroke="#c87358" stroke-opacity=".75"/>
+          <path d="M1 5h1m4-4h1" stroke="#3d171d"/>
+        </pattern>
+        <linearGradient id="chrome" x1="0" x2=".17" y1="0" y2="1" gradientUnits="objectBoundingBox">
+          <stop stop-color="#2a204a"/><stop offset=".21" stop-color="#726198"/>
+          <stop offset=".46" stop-color="#f8f4ff"/><stop offset=".5" stop-color="#f6edff"/>
+          <stop offset=".52" stop-color="#544677"/><stop offset=".74" stop-color="#30264b"/>
+          <stop offset="1" stop-color="#8472ac"/>
+        </linearGradient>
+        <clipPath id="ink-wipe"><rect id="ink-mask" x="0" width="1280" height="720"/></clipPath>
+        <clipPath id="chrome-wipe"><rect id="chrome-mask" x="0" width="0" height="720"/></clipPath>
+        <clipPath id="chrome-out"><rect id="chrome-remaining" x="0" width="1280" height="720"/></clipPath>
+        <clipPath id="lock-wipe"><rect id="lock-mask" x="1280" width="1280" height="720"/></clipPath>
+      </defs>
+      <rect id="paper" width="1280" height="720" fill="#ffc197"/>
+      <g id="interface">
+        <rect x="80" y="124" width="1120" height="472" fill="url(#grid)"/>
+        <path d="M80 135v-11h11m1098 0h11v11m0 450v11h-11m-1098 0H80v-11" stroke="#5d4b70" fill="none"/>
+        <path d="M80 105h1120" stroke="#514068" stroke-opacity=".35"/>
+        <path d="M80 615h1120" stroke="#514068" stroke-opacity=".35"/>
+        <text x="80" y="85" class="edition" fill="#343042">MIOLONÁRIO</text>
+        <text x="1200" y="85" class="caption" text-anchor="end">ESTUDO DE MOVIMENTO</text>
+        <text x="80" y="647" class="caption">01 / MATÉRIA</text>
+        <text x="1200" y="647" class="caption" text-anchor="end">PRANCHA 01</text>
+        <g id="orbital" data-layout-ignore>
+          <ellipse cx="640" cy="358" rx="503" ry="124" transform="rotate(-11 640 358)" fill="none" stroke="#774f88" stroke-opacity=".56"/>
+          <ellipse cx="640" cy="358" rx="460" ry="114" transform="rotate(13 640 358)" fill="none" stroke="#774f88" stroke-dasharray="2 7"/>
+          <circle cx="1018" cy="244" r="12" fill="#fb653c"/>
+          <circle cx="234" cy="428" r="7" fill="#772e71"/>
+          <path d="M945 493v26m-13-13h26M315 203v20m-10-10h20" stroke="#69478b" stroke-width="2"/>
+        </g>
+      </g>
+      <g id="type-art">
+        <g clip-path="url(#ink-wipe)">
+          <text id="paper-word" class="word" x="640" y="394" textLength="960" lengthAdjust="spacingAndGlyphs" data-layout-allow-overlap>POSSIBILIDADES</text>
+        </g>
+        <g clip-path="url(#chrome-out)">
+          <g id="metal" clip-path="url(#chrome-wipe)">
+            <text id="chrome-word" class="word" x="640" y="394" textLength="960" lengthAdjust="spacingAndGlyphs" data-layout-allow-overlap>POSSIBILIDADES</text>
+          </g>
+        </g>
+        <g id="lock" clip-path="url(#lock-wipe)">
+          <text id="locked-word" class="word" x="640" y="394" textLength="960" lengthAdjust="spacingAndGlyphs">POSSIBILIDADES</text>
+        </g>
+        <g id="selection" aria-hidden="true" data-layout-ignore></g>
+      </g>
+      <g id="tool" aria-hidden="true">
+        <rect width="56" height="48" rx="12" fill="#fff" stroke="#5638cd" stroke-width="1.5"/>
+        <path d="M19 18h18m-15 0 1 16h10l1-16m-10 0v-5h8v5m-6 4v8m4-8v8"
+          fill="none" stroke="#362188" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="click-ring" aria-hidden="true"><circle r="11" fill="none" stroke="#5938df" stroke-width="2"/></g>
+      <g id="pointer" aria-hidden="true">
+        <path d="M0 0 9 34l6-11 12-2Z" fill="#1c143d" stroke="white" stroke-width="2.4" stroke-linejoin="round"/>
+      </g>
+    </svg>
+    <svg id="seed-layer" viewBox="0 0 1280 720" width="1280" height="720" aria-hidden="true">
+      <circle id="seed" cx="640" cy="360" r="4" fill="#672fe5"/>
+    </svg>
+    <audio id="score" src="assets/audio/trilha.wav" data-start="0" data-duration="5" data-track-index="2"></audio>
+    <audio id="sound-design" src="assets/audio/efeitos.wav" data-start="0" data-duration="5" data-track-index="3"></audio>
+  </main>
+  <script type="module" src="shot.mjs"></script>
+</body>
+</html>
