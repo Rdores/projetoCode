@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "description": "Ordem causal do roteiro preservada durante a retirada da geometria; não define coordenadas ou planta.",
+  "causalStateOrder": [
+    "professor teaching; classroom occupied",
+    "isolated scream in corridor -> Lucas and professor turn at different latencies",
+    "professor approaches P207 -> student stumbles into sight",
+    "Clara sees loss of balance -> rises -> C01; professor offers support",
+    "student grabs professor -> impact -> students react -> Clara recoils -> C02",
+    "Dante sees free aisle -> D05 -> immediately D06 while moving",
+    "group exits P207 without cut; threat continues toward door",
+    "group descends two stair flights; each tread has grounded contact",
+    "Dante spots A01/P1 -> opens before crossing; Clara then Lucas enter",
+    "Dante crosses last and closes P1 -> sounds beyond it become occluded",
+    "Lucas sees exterior; Clara attempts call; alert appears after failed attempt",
+    "threat reaches P1 after travel time -> knocks; P2 remains closed and uncertain"
+  ]
+}

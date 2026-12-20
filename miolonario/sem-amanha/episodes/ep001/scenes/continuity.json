@@ -1,37 +1,130 @@
 {
   "schema": 1,
   "episode": "ep001",
-  "status": "production draft; geography and identities not yet visually approved",
+  "status": "geometria reiniciada em 19/12/2026; preservar continuidade narrativa, projetar planta nova",
   "narrativeDay": 1,
   "perspective": "Lucas, first person, eye height approximately 1.65 m",
   "cast": [
-    {"id": "lucas", "source": "engine/wardrobe.mjs", "voice": "Zubenelgenubi", "seen": "POV hands and body only"},
-    {"id": "dante", "source": "engine/wardrobe.mjs", "voice": "Fenrir"},
-    {"id": "clara", "source": "engine/wardrobe.mjs", "voice": "Leda", "nameKnownToLucas": false}
+    {
+      "id": "lucas",
+      "source": "engine/wardrobe.mjs",
+      "voice": "Zubenelgenubi",
+      "seen": "POV hands and body only"
+    },
+    {
+      "id": "dante",
+      "source": "engine/wardrobe.mjs",
+      "voice": "Fenrir"
+    },
+    {
+      "id": "clara",
+      "source": "engine/wardrobe.mjs",
+      "voice": "Leda",
+      "nameKnownToLucas": false
+    }
   ],
   "locationDrafts": [
-    {"id": "ep001-home-room", "kind": "location-draft", "anchors": {"bed": "left", "phone": "bedside table", "door": "right"}},
-    {"id": "ep001-university-entry", "kind": "location-draft", "relation": "entry leads to corridor and classroom"},
-    {"id": "ep001-classroom", "kind": "location-draft", "relation": "exit door opens onto same corridor used in flight"},
-    {"id": "ep001-corridor", "kind": "location-draft", "relation": "classroom to shelter"},
-    {"id": "ep001-shelter", "kind": "location-draft", "anchors": {"mainDoor": "south-west", "serviceDoor": "south-east; other circulation, destination unresolved", "window": "north; view of street and courtyard"}, "relation": "both doors established before choice"}
+    {
+      "id": "ep001-home-room",
+      "kind": "location-draft"
+    },
+    {
+      "id": "ep001-university-entry",
+      "kind": "location-draft",
+      "relation": "entry leads to corridor and classroom"
+    },
+    {
+      "id": "ep001-classroom",
+      "kind": "location-draft",
+      "relation": "exit door opens onto same corridor used in flight"
+    },
+    {
+      "id": "ep001-corridor",
+      "kind": "location-draft",
+      "relation": "classroom to shelter"
+    },
+    {
+      "id": "ep001-shelter",
+      "kind": "location-draft",
+      "relation": "abrigo com porta principal e saída de serviço, janela para pátio; ambas as alternativas estabelecidas antes da escolha"
+    }
   ],
   "shots": [
-    {"id": "s001", "world": "home", "event": "Lucas silences morning alarm, picks up bag and leaves; routine begins"},
-    {"id": "s002", "world": "street", "event": "City occupied by workers and vehicles; ambulance passes"},
-    {"id": "s003", "world": "title", "event": "Official title card after morning introduction"},
-    {"id": "s004", "world": "campus", "event": "Dante waits near entrance, friends meet; Clara passes without introducing herself"},
-    {"id": "s005", "world": "campus", "event": "Lucas and Dante walk and talk"},
-    {"id": "s006", "world": "classroom", "event": "Siren, message, student stumbles into classroom"},
-    {"id": "s007", "world": "classroom", "event": "Student attacks professor; Clara trapped; Dante intervenes, Lucas assists"},
-    {"id": "s008", "world": "corridor", "event": "Three escape together past visible infected"},
-    {"id": "s009", "world": "shelter", "event": "Door closed and breathing after flight"},
-    {"id": "s010", "world": "shelter", "event": "City seen through window with abandoned vehicles"},
-    {"id": "s011", "world": "shelter", "event": "Courtyard infected appear in depth"},
-    {"id": "s012", "world": "shelter", "event": "Clara's calls fail"},
-    {"id": "s013", "world": "shelter", "event": "Fictional visual emergency alert received"},
-    {"id": "s014", "world": "shelter", "event": "Main door under pressure; Clara insists they leave"},
-    {"id": "s015", "world": "shelter", "event": "A/B choice shown, unresolved; cut to black"}
+    {
+      "id": "s001",
+      "world": "home",
+      "event": "Lucas silences morning alarm, picks up bag and leaves; routine begins"
+    },
+    {
+      "id": "s002",
+      "world": "street",
+      "event": "City occupied by workers and vehicles; ambulance passes"
+    },
+    {
+      "id": "s003",
+      "world": "title",
+      "event": "Official title card after morning introduction"
+    },
+    {
+      "id": "s004",
+      "world": "campus",
+      "event": "Dante waits near entrance, friends meet; Clara passes without introducing herself"
+    },
+    {
+      "id": "s005",
+      "world": "campus",
+      "event": "Lucas and Dante walk and talk"
+    },
+    {
+      "id": "s006",
+      "world": "classroom",
+      "event": "Siren, message, student stumbles into classroom"
+    },
+    {
+      "id": "s007",
+      "world": "classroom",
+      "event": "Student attacks professor; Clara trapped; Dante intervenes, Lucas assists"
+    },
+    {
+      "id": "s008",
+      "world": "corridor",
+      "event": "Three escape together past visible infected"
+    },
+    {
+      "id": "s009",
+      "world": "shelter",
+      "event": "Door closed and breathing after flight"
+    },
+    {
+      "id": "s010",
+      "world": "shelter",
+      "event": "City seen through window with abandoned vehicles"
+    },
+    {
+      "id": "s011",
+      "world": "shelter",
+      "event": "Courtyard infected appear in depth"
+    },
+    {
+      "id": "s012",
+      "world": "shelter",
+      "event": "Clara's calls fail"
+    },
+    {
+      "id": "s013",
+      "world": "shelter",
+      "event": "Fictional visual emergency alert received"
+    },
+    {
+      "id": "s014",
+      "world": "shelter",
+      "event": "Main door under pressure; Clara insists they leave"
+    },
+    {
+      "id": "s015",
+      "world": "shelter",
+      "event": "A/B choice shown, unresolved; cut to black"
+    }
   ],
   "choice": {
     "canonical": null,

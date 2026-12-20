@@ -3,6 +3,7 @@ import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {spawnSync} from 'node:child_process';
 const root=resolve('miolonario/sem-amanha/episodes/ep001');
+if(!existsSync(resolve(root,'production/episode-world.mjs'))) throw Error('Cenografia anterior retirada em 19/12/2026. Implemente o novo mundo 3D antes de gerar a composição; não restaure o mapa antigo.');
 const dialogue=JSON.parse(readFileSync(resolve(root,'production/alignment.json'),'utf8'));
 const script=JSON.parse(readFileSync(resolve(root,'audio/falas.json'),'utf8'));
 const lines=Object.fromEntries(dialogue.lines.map(l=>[l.id,l]));
