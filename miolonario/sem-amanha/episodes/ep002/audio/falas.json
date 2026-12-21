@@ -1,0 +1,184 @@
+{
+  "D01": {
+    "source": "dante",
+    "offset": 0.0,
+    "start": 0.48,
+    "duration": 2.386416666666667,
+    "text": "A gente precisa sair daqui. Agora!"
+  },
+  "C01": {
+    "source": "clara",
+    "offset": 0.0,
+    "start": 3.18,
+    "duration": 1.499375,
+    "text": "Tem outra saída ali!"
+  },
+  "C02": {
+    "source": "clara",
+    "offset": 1.9856666666666667,
+    "start": 11,
+    "duration": 2.0835833333333333,
+    "text": "Acho que tem uma escada depois dos banheiros."
+  },
+  "D02": {
+    "source": "dante",
+    "offset": 2.881,
+    "start": 14.1,
+    "duration": 1.2393333333333334,
+    "text": "Acha?!"
+  },
+  "C03": {
+    "source": "clara",
+    "offset": 4.535291666666667,
+    "start": 15.7,
+    "duration": 3.6964166666666665,
+    "text": "Desculpa, eu não costumo fugir de gente morta às segundas-feiras."
+  },
+  "L01": {
+    "source": "lucas",
+    "offset": 0.0,
+    "start": 19.8,
+    "duration": 1.9362083333333333,
+    "text": "Qual é seu nome mesmo?"
+  },
+  "C04": {
+    "source": "clara",
+    "offset": 8.869083333333332,
+    "start": 21.96,
+    "duration": 1.5355833333333333,
+    "text": "Clara. E vocês?"
+  },
+  "L02": {
+    "source": "lucas",
+    "offset": 2.6055416666666664,
+    "start": 23.8,
+    "duration": 3.9804166666666667,
+    "text": "Lucas. Esse desesperado aí é o Dante."
+  },
+  "D03": {
+    "source": "dante",
+    "offset": 4.6437083333333335,
+    "start": 27.6,
+    "duration": 2.44125,
+    "text": "Prazer. Agora dá pra gente continuar vivo?"
+  },
+  "L03": {
+    "source": "lucas",
+    "offset": 7.310250000000001,
+    "start": 50,
+    "duration": 6.484708333333334,
+    "text": "Engraçado... hoje de manhã, minha maior preocupação era chegar atrasado."
+  },
+  "C05": {
+    "source": "clara",
+    "offset": 11.059291666666667,
+    "start": 56.5,
+    "duration": 0.644875,
+    "text": "Lucas?"
+  },
+  "C06": {
+    "source": "clara",
+    "offset": 12.403958333333334,
+    "start": 58.18,
+    "duration": 0.72475,
+    "text": "Você tá bem?"
+  },
+  "L04": {
+    "source": "lucas",
+    "offset": 14.520708333333333,
+    "start": 59.6,
+    "duration": 1.352125,
+    "text": "Tô. Vamos."
+  },
+  "D04": {
+    "source": "dante",
+    "offset": 7.351083333333333,
+    "start": 68.3,
+    "duration": 2.4679166666666665,
+    "text": "Caralho! Finalmente uma notícia boa!"
+  },
+  "D05": {
+    "source": "dante",
+    "offset": 10.406,
+    "start": 78.3,
+    "duration": 2.0694166666666667,
+    "text": "Vamos, seu filho da puta..."
+  },
+  "C07": {
+    "source": "clara",
+    "offset": 13.780333333333333,
+    "start": 87.8,
+    "duration": 0.95275,
+    "text": "Tem alguém aí?"
+  },
+  "K01": {
+    "source": "crianca",
+    "offset": 0.0,
+    "start": 92,
+    "duration": 3.556791666666667,
+    "text": "Mãe... quando você vem me buscar?"
+  },
+  "K02": {
+    "source": "crianca",
+    "offset": 4.825333333333333,
+    "start": 98.1,
+    "duration": 1.1746666666666667,
+    "text": "Mãe?"
+  },
+  "L05": {
+    "source": "lucas",
+    "offset": 16.293166666666668,
+    "start": 100,
+    "duration": 2.5765,
+    "text": "Oi... não sou sua mãe."
+  },
+  "K03": {
+    "source": "crianca",
+    "offset": 6.061375,
+    "start": 103,
+    "duration": 3.472125,
+    "text": "Quem é você? Cadê ela?"
+  },
+  "D06": {
+    "source": "dante",
+    "offset": 12.971916666666667,
+    "start": 113,
+    "duration": 1.9980833333333334,
+    "text": "LUCAS! VEM LOGO!"
+  },
+  "C08": {
+    "source": "clara",
+    "offset": 15.215791666666666,
+    "start": 117.3,
+    "duration": 1.7442083333333334,
+    "text": "Lucas, a gente precisa ir."
+  },
+  "K04": {
+    "source": "crianca",
+    "offset": 10.450041666666666,
+    "start": 120,
+    "duration": 1.1228333333333333,
+    "text": "Moço?"
+  },
+  "L06": {
+    "source": "lucas",
+    "offset": 19.352958333333333,
+    "start": 121.8,
+    "duration": 0.8770416666666667,
+    "text": "Onde você tá?"
+  },
+  "K05": {
+    "source": "crianca",
+    "offset": 11.65,
+    "start": 123.45,
+    "duration": 4.525291666666667,
+    "text": "Eu tô escondido... tem gente gritando aqui fora."
+  },
+  "K06": {
+    "source": "crianca",
+    "offset": 16.8935,
+    "start": 130.1,
+    "duration": 2.9465,
+    "text": "Moço... você pode vir me buscar?"
+  }
+}
