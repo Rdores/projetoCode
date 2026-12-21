@@ -103,8 +103,9 @@ function aim(t, l, a, b) {
     [31.16, 16, 1.24, 54],
     [32.28, 14.21, 1.58, 50],
     [33.7, 16.92, 1.84, 52.62],
-    [35, 16.46, -0.51, 56],
-    [37.96, 17.55, -1.28, 56.85],
+    [35, 15.87, -0.04, 54.46],
+    [36.28, 15.88, -0.86, 55.68],
+    [37.96, 17.55, -1.28, 56.95],
     [39.9, 17.22, -1.8, 56.86],
     [40.5, 17.22, -1.8, 56.86],
     [42, 23, -1.77, 56],
@@ -316,10 +317,27 @@ window.capture = (t) => {
     0.94,
   );
 };
-window.renderEpisode=frame;
+window.renderEpisode = frame;
 frame(window.episodeClock?.t || 0);
-window.done=true;
-import {save,restore} from '../production/last-scene.mjs';
-window.ep002Stage={world,cam,renderer,ctx,frame,d,c,A,B,ending,set,g,lot,inside,left,right};
-window.checkpoint=()=>save(window.ep002Stage);
-window.resume=restore;
+window.done = true;
+import { save, restore } from "../production/last-scene.mjs";
+window.ep002Stage = {
+  world,
+  cam,
+  renderer,
+  ctx,
+  frame,
+  d,
+  c,
+  A,
+  B,
+  ending,
+  set,
+  g,
+  lot,
+  inside,
+  left,
+  right,
+};
+window.checkpoint = () => save(window.ep002Stage);
+window.resume = restore;

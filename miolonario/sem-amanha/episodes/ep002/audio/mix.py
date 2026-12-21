@@ -60,7 +60,13 @@ for t,db,a,n in [(84.46,-28,3.1,2.69),(87,-33,6.69,2.04),(89.22,-27,10,2.79),(12
 put('open',90.19,-23,pan=.084,room=.058);put('ring',95.85,-26,0,1.94,.11,4500,fade=.025);put('vibracao-celular',95.87,-30,dur=1.86)
 bed('zumbis',106.01,-32,13,7.18,.29,4120);put('horn',115.41,-22,.32,.88,-.33,room=.18,fade=.04);bed('zumbis',116.09,-31,22.55,7.09,-.29,4330);bed('gritos-coletivos',121.37,-41,13,9,-.22,3200);bed('zumbis',131.7,-30,3,4.28,.17,4340,.23)
 put('knock',128.03,-25,.041,1.75,.02,2700,440,room=.041)
-allmix=sum(bus.values());scale=min(1,.856/abs(allmix).max());print('peak',abs(allmix).max(),'scale',scale)
+# Dialogue priority: preserve impact transients between lines, duck the beds before each entrance.
+automation=np.ones(N,dtype='float32');rides={}
+for k,a in json.load(open('audio/falas.json')).items():
+ i=round(a['start']*R);j=i+round(a['duration']*R);x=bus['voz'][i:j];bedmix=bus['ambiente'][i:j]+bus['foley'][i:j];snr=20*np.log10(x.std()/max(1e-6,bedmix.std()));attenuation=min(0.,float(snr)-9.25);rides[k]=attenuation
+ l=max(0,i-4800);h=min(N,j+9000);q=np.interp(np.arange(l,h),[l,i,j,h],[1,gain(attenuation),gain(attenuation),1]);automation[l:h]=np.minimum(q,automation[l:h]);
+for b in ('foley','ambiente'):bus[b]*=automation[:,None]
+allmix=sum(bus.values());scale=min(1.34,.849/abs(allmix).max());print('peak',abs(allmix).max(),'scale',scale)
 for k,x in {**bus,'mix':allmix}.items():
  x[round(136*R):]=0;x[round(135.94*R):136*R]*=np.linspace(1,0,1440)[:,None];wavfile.write('audio/'+k+'.wav',R,np.rint(x*scale*32766).astype('<i2'))
-json.dump(dict(rate=R,gain=float(scale),cues=sorted(cues,key=lambda x:x['at'])),open('audio/cues.json','w'),ensure_ascii=False,indent=2)
+json.dump(dict(rate=R,gain=float(scale),duckDb=rides,cues=sorted(cues,key=lambda x:x['at'])),open('audio/cues.json','w'),ensure_ascii=False,indent=2)

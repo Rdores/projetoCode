@@ -1,0 +1,2 @@
+# EP002
+Ao mover o rig para um grupo deslocado, calcular a referência do pé em relação à raiz, não ao mundo. Medir mão e pivô do volante na pose completa, depois da rotação de tronco. Registrar a timeline antes da carga assíncrona dos GLBs e a promessa em buildReady. Para a verificação de pico avaliar estéreo antes de qualquer soma de canais. No Gemini TTS 3.8, usar anotações de atuação em vez de concatenar direções à fala.

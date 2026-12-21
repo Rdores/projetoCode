@@ -102,7 +102,7 @@ export function finish({
   hide();
   const pos = (x, y, z) => V(x, y - 7.2, z);
   function play(t, l, a, b) {
-    const alarm = pulse(t, 115.32, 115.99, 0.14),
+    const alarm = pulse(t, 115.24, 115.99, 0.165),
       crank =
         pulse(t, 73.52, 74.87, 0.13) +
         pulse(t, 76.08, 77.32, 0.13) +
@@ -208,32 +208,39 @@ export function finish({
     ])[0];
     let hand = A.key.localToWorld(V(0, 0.012, -0.14 + 0.028 * crank)),
       horn = A.horn.getWorldPosition(V());
-    d.pose(t, a.x, -3.6 + 0.151 * sit, a.z, yaw, {
-      ...(!sit ? walk(d, a, yaw) : {}),
-      sit,
-      feet: sit
-        ? [
-            pos(16.42, 0.092, 68.04)
-              .lerp(pos(15.59, 0.44, 68.72), r(t, 70.63, 71.7))
-              .add(V(0, 0.4 * sin(pi * r(t, 70.63, 71.7)), 0)),
-            pos(16.12, 0.092, 68.04)
-              .lerp(pos(15.34, 0.44, 68.68), r(t, 69.95, 70.88))
-              .add(V(0, 0.45 * sin(pi * r(t, 69.95, 70.88)), 0)),
-          ]
-        : null,
-      lean: 0.155 * crank + 0.56 * pulse(t, 69.9, 71.1, 0.51) + 0.12 * alarm,
-      nod: 0.29 * crank + 0.093 * sin(t * 6) * speak,
-      look: 0.55 * look + 0.26 * engine + 0.16 * sin(t * 2),
-      talk: speak,
-      gesture: 0.75 * pulse(t, 68.53, 69.15, 0.27),
-      hands:
-        sit > 0.86
+    d.pose(
+      t,
+      a.x,
+      -3.6 + 0.151 * sit,
+      a.z + 0.061 * alarm,
+      yaw - 0.39 * alarm,
+      {
+        ...(!sit ? walk(d, a, yaw) : {}),
+        sit,
+        feet: sit
           ? [
-              pos(15.61, 1.08, 68.58).lerp(horn, alarm),
-              hand.lerp(pos(15.26, 1.05, 68.61), engine),
+              pos(16.42, 0.092, 68.04)
+                .lerp(pos(15.59, 0.44, 68.72), r(t, 70.63, 71.7))
+                .add(V(0, 0.4 * sin(pi * r(t, 70.63, 71.7)), 0)),
+              pos(16.12, 0.092, 68.04)
+                .lerp(pos(15.34, 0.44, 68.68), r(t, 69.95, 70.88))
+                .add(V(0, 0.45 * sin(pi * r(t, 69.95, 70.88)), 0)),
             ]
           : null,
-    });
+        lean: 0.155 * crank + 0.56 * pulse(t, 69.9, 71.1, 0.51) + 0.345 * alarm,
+        nod: 0.29 * crank + 0.093 * sin(t * 6) * speak,
+        look: 0.55 * look + 0.26 * engine + 0.16 * sin(t * 2),
+        talk: speak,
+        gesture: 0.75 * pulse(t, 68.53, 69.15, 0.27),
+        hands:
+          sit > 0.86
+            ? [
+                pos(15.61, 1.08, 68.58).lerp(horn, alarm),
+                hand.lerp(pos(15.26, 1.05, 68.61), engine),
+              ]
+            : null,
+      },
+    );
     d.shadow.visible = sit < 0.14;
     const face = key(t, [
       [65, 0],

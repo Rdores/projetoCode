@@ -216,7 +216,7 @@ export function actor(g, id, woman = false, bad = false) {
   act.play();
   let feet = ["l", "r"].map((side) => {
     let foot = bones["foot_" + side];
-    return [foot, wq(foot), wp(foot).y + 0.009];
+    return [foot, wq(foot), wp(foot).y - wp(root).y + 0.009];
   });
   let prop = id <= 1 ? phone(g) : null;
   function pose(t, x, y, z, yaw, o = {}) {
@@ -259,14 +259,15 @@ export function actor(g, id, woman = false, bad = false) {
     head.rotateX(nod + 0.025 * breath);
     let blink = Math.abs(((t + id * 0.7) % 3.47) - 1.7);
     eyes.forEach((e, i) => {
-      e.children[1].position.x=.003*Math.sin(t*2.17+id);e.children[2].position.x=e.children[1].position.x-.002;
+      e.children[1].position.x = 0.003 * Math.sin(t * 2.17 + id);
+      e.children[2].position.x = e.children[1].position.x - 0.002;
       e.scale.y = cl(blink * 18) + 0.02;
       brows[i].rotation.z =
-        (i ? 1 : -1) * (o.smile ? -.13 : .22) + talk * 0.07;
+        (i ? 1 : -1) * (o.smile ? -0.13 : 0.22) + talk * 0.07;
       brows[i].position.y = 0.118 + 0.007 * talk;
     });
     mouth.scale.y = 0.003 + 0.012 * talk;
-    mouth.scale.x = 0.019 + .009*(o.smile||0) + 0.005 * talk;
+    mouth.scale.x = 0.019 + 0.009 * (o.smile || 0) + 0.005 * talk;
     teeth.visible = talk > 0.18;
     root.updateMatrixWorld(true);
     let local = (x, y, z) => root.localToWorld(V(x, y, z));
