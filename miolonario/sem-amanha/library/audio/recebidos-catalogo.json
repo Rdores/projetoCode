@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "pacote": "sem-amanha-audios-recebidos.zip",
-  "diretorio_padrao": "$HOME/sem-amanha-audios/audios",
+  "diretorio_padrao": "miolonario/sem-amanha/library/audio",
   "variavel": "SEM_AMANHA_AUDIO_DIR",
-  "status": "12 originais preservados em ZIP entregue ao autor. Nenhuma duplicata idêntica. Não presentes no GitHub. Uso condicionado a disponibilidade, verificação de conteúdo e licença.",
+  "status": "12 arquivos presentes na branch main, licenças verificadas segundo o produtor em 20/12/2026; termos específicos e audição técnica não registrados.",
   "items": [
     {
       "arquivo": "gritos-coletivos.opus",
@@ -11,9 +11,12 @@
       "sha256": "ec95ea530c4a697f88ef7e112574321c57439b7c73a2249aa385a8bb6009d228",
       "origem_indicativa": "Efeito Sonoro Gp",
       "cenas": "04/05/06",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/gritos-coletivos.opus",
+      "git_blob_sha": "5e31d3c1bcee0c3a3f2a9b76d0adbc3fa822938f",
+      "bytes": 1276487
     },
     {
       "arquivo": "rua-diurna.opus",
@@ -21,9 +24,12 @@
       "sha256": "2357b9de6650293db437545771fbc1567cd3f1d9ef456f1c2fcc546bd0da0c2f",
       "origem_indicativa": "Efeitos Sonoros",
       "cenas": "02",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/rua-diurna.opus",
+      "git_blob_sha": "a983696738712e2b2405ba347622b11f421d4dbf",
+      "bytes": 725684
     },
     {
       "arquivo": "ambiente-escolar.opus",
@@ -31,9 +37,12 @@
       "sha256": "0e3df661093abaf23bff45189adb994a9c318c690c72d9a492e5bbe1f7874307",
       "origem_indicativa": "Efeitos Sonoros ASMR",
       "cenas": "02/03/04",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/ambiente-escolar.opus",
+      "git_blob_sha": "b4d392d058a3121f63da1b7d421404594a3e0994",
+      "bytes": 2848947
     },
     {
       "arquivo": "sirene-rua.mp3",
@@ -41,9 +50,12 @@
       "sha256": "34c868a0cdad128e1529564451b1b9f5639c38f47636dbdb7f7ba6ea466cb720",
       "origem_indicativa": "ElevenLabs (nome do arquivo)",
       "cenas": "02",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/sirene-rua.mp3",
+      "git_blob_sha": "81ab70fff4fc34a26b082f5b631005644b02f2d1",
+      "bytes": 112894
     },
     {
       "arquivo": "multidao-assustada.mp3",
@@ -51,9 +63,12 @@
       "sha256": "addbf392715952955d5137c33e77d1a6f6ab3eaf9481a86e8c3cb1f1f567d760",
       "origem_indicativa": "ElevenLabs (nome do arquivo)",
       "cenas": "04",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/multidao-assustada.mp3",
+      "git_blob_sha": "2ed6907cd2b3d16dc2c2ceb59b3d2d6776c764d0",
+      "bytes": 80711
     },
     {
       "arquivo": "sirene-distante.mp3",
@@ -61,9 +76,12 @@
       "sha256": "2d07752808a671f4834b826545c2089f8fc400ab9d62512396b8f301f283c069",
       "origem_indicativa": "ElevenLabs (nome do arquivo)",
       "cenas": "04/06",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/sirene-distante.mp3",
+      "git_blob_sha": "6c8b4008c7b95f27ef8327abb43a41360ff9c7e7",
+      "bytes": 33481
     },
     {
       "arquivo": "grito-feminino.m4a",
@@ -71,9 +89,12 @@
       "sha256": "3aa3ad12ffbc5dd6594381fb776265738c7717d612319fd5adc88f9686cf3096",
       "origem_indicativa": "Hit Beat; singular/plural incerto",
       "cenas": "04/05",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/grito-feminino.m4a",
+      "git_blob_sha": "007f4d02d7a7870c1b5c64c0e2e8bd50a7aef772",
+      "bytes": 176188
     },
     {
       "arquivo": "multidao-conversando.opus",
@@ -81,9 +102,12 @@
       "sha256": "ab121fea083c11c3e24872be843fd2fe1084e3f930c0685b5a50c51301e06fac",
       "origem_indicativa": "Sons - Sounds - No Copyright (rótulo não verificado)",
       "cenas": "02/03",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/multidao-conversando.opus",
+      "git_blob_sha": "032565a07c4e98bf7ed677bc7fa20e72a32629e4",
+      "bytes": 168776
     },
     {
       "arquivo": "respiracao-corrida.opus",
@@ -91,9 +115,12 @@
       "sha256": "41670d0aa384186686bcb2f03d6906e3016d73ef1e17c43e21fc710bed6c101b",
       "origem_indicativa": "Sound Library",
       "cenas": "05/06",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/respiracao-corrida.opus",
+      "git_blob_sha": "42ab9d3fcf8293b8d2c7267fc23dd7ff745b32e5",
+      "bytes": 714363
     },
     {
       "arquivo": "zumbis.mp3",
@@ -101,9 +128,12 @@
       "sha256": "75455ea4a15efcf881ac46bab5beddc1ae2647e778c6f3b3d592ee429c408732",
       "origem_indicativa": "artificiallyinspired 629321",
       "cenas": "04/05/06",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/zumbis.mp3",
+      "git_blob_sha": "d4cdcaa0f77ca5ae24d5fccbf6edb5a293e4576a",
+      "bytes": 1325766
     },
     {
       "arquivo": "porta-abrindo.mp3",
@@ -111,9 +141,12 @@
       "sha256": "51f4c7de2d4d31c77ec16357ea7931c7150de8e55b6f9cf31875736d9193e7e3",
       "origem_indicativa": "dragon-studio 454246",
       "cenas": "04/05",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/porta-abrindo.mp3",
+      "git_blob_sha": "7cddfae68ac3333882fefd24a8cb4e29b87cdc6b",
+      "bytes": 80640
     },
     {
       "arquivo": "passos-escada.mp3",
@@ -121,9 +154,12 @@
       "sha256": "88562da23e5accf7ed190f481cf0919911e82e31544177dd392f3c45ae882b03",
       "origem_indicativa": "freesound_community 86304; rótulo subida",
       "cenas": "05",
-      "licenca": "não verificada",
+      "licenca": "verificada pelo produtor; termos específicos não registrados",
       "conteudo": "classificação pelo nome; audição pendente",
-      "binario": "local, não versionado"
+      "binario": "versionado no GitHub",
+      "caminho": "miolonario/sem-amanha/library/audio/passos-escada.mp3",
+      "git_blob_sha": "505498f77cfb5065e036c1937fc9fee0f1a5a3c2",
+      "bytes": 249120
     }
   ]
 }
