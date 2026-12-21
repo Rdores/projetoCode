@@ -243,7 +243,7 @@ export function actor(g, id, woman = false, bad = false) {
     rig.position.y =
       -sit * 0.46 -
       0.014 +
-      0.005 * breath -
+      0.007 * breath -
       0.067 * run -
       (o.stairs ? 0.117 : 0);
     act.weight = run;
@@ -259,13 +259,14 @@ export function actor(g, id, woman = false, bad = false) {
     head.rotateX(nod + 0.025 * breath);
     let blink = Math.abs(((t + id * 0.7) % 3.47) - 1.7);
     eyes.forEach((e, i) => {
+      e.children[1].position.x=.003*Math.sin(t*2.17+id);e.children[2].position.x=e.children[1].position.x-.002;
       e.scale.y = cl(blink * 18) + 0.02;
       brows[i].rotation.z =
-        (i ? 1 : -1) * (t > 66 ? 0.26 : -0.11) + talk * 0.07;
+        (i ? 1 : -1) * (o.smile ? -.13 : .22) + talk * 0.07;
       brows[i].position.y = 0.118 + 0.007 * talk;
     });
     mouth.scale.y = 0.003 + 0.012 * talk;
-    mouth.scale.x = 0.019 + 0.005 * talk;
+    mouth.scale.x = 0.019 + .009*(o.smile||0) + 0.005 * talk;
     teeth.visible = talk > 0.18;
     root.updateMatrixWorld(true);
     let local = (x, y, z) => root.localToWorld(V(x, y, z));

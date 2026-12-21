@@ -1,0 +1,4102 @@
+{
+  "rate": 24000,
+  "gain": 1.0,
+  "cues": [
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/rua-diurna.opus",
+      "at": 0,
+      "inSec": 10,
+      "duration": 32.0,
+      "rate": 1,
+      "rmsTarget": -46,
+      "pan": 0,
+      "band": [
+        58,
+        780
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/zumbis.mp3",
+      "at": 0,
+      "inSec": 11.4,
+      "duration": 8.69,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": -0.31,
+      "band": [
+        58,
+        1540
+      ],
+      "room": 0,
+      "fade": 0.21
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 0,
+      "inSec": 0.06,
+      "duration": 1.14,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.27,
+      "band": [
+        58,
+        1750
+      ],
+      "room": 0.22,
+      "fade": 0.012
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 0,
+      "inSec": 1,
+      "duration": 10.9,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/D01.wav",
+      "at": 0.48,
+      "inSec": 0,
+      "duration": 2.38642,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": -0.085,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 0.89,
+      "inSec": 0,
+      "duration": 0.38,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.2,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.11,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 1.18,
+      "inSec": 0.36,
+      "duration": 1.14,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.27,
+      "band": [
+        58,
+        1750
+      ],
+      "room": 0.22,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 1.31,
+      "inSec": 0,
+      "duration": 0.38,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.2,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.11,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 2.42,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 2.8,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C01.wav",
+      "at": 3.18,
+      "inSec": 0,
+      "duration": 1.49937,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 3.18,
+      "inSec": 9.954999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 3.56,
+      "inSec": 10.354999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 3.92,
+      "inSec": 0.25,
+      "duration": 1.14,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.27,
+      "band": [
+        58,
+        1750
+      ],
+      "room": 0.22,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 3.94,
+      "inSec": 10.815,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 4.16,
+      "inSec": 0,
+      "duration": 0.38,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.2,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.11,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/porta-abrindo.mp3",
+      "at": 4.69,
+      "inSec": 0.27,
+      "duration": 1.65,
+      "rate": 1,
+      "rmsTarget": -25,
+      "pan": 0.16,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.16,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 4.71,
+      "inSec": 0,
+      "duration": 0.38,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.2,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.11,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 4.71,
+      "inSec": 16.645,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 5.047,
+      "inSec": 16.915,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 5.384,
+      "inSec": 18.325,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 5.721,
+      "inSec": 18.715,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 6.058,
+      "inSec": 19.145,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 6.395,
+      "inSec": 19.415,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 6.66,
+      "inSec": 0.03,
+      "duration": 1.14,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.27,
+      "band": [
+        58,
+        1750
+      ],
+      "room": 0.22,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 6.732,
+      "inSec": 19.845,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 7.069,
+      "inSec": 20.165,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 7.406,
+      "inSec": 20.724999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 7.743,
+      "inSec": 21.314999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 8.08,
+      "inSec": 2.015,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/zumbis.mp3",
+      "at": 8.52,
+      "inSec": 21,
+      "duration": 10.0,
+      "rate": 1,
+      "rmsTarget": -40,
+      "pan": -0.36,
+      "band": [
+        58,
+        540
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 8.57,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-fechar.wav",
+      "at": 8.92,
+      "inSec": 0,
+      "duration": 0.68,
+      "rate": 1,
+      "rmsTarget": -24,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.21,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 8.995,
+      "inSec": 0.37,
+      "duration": 0.41,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": 0,
+      "band": [
+        58,
+        810
+      ],
+      "room": 0.28,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 9.07,
+      "inSec": 9.954999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 9.57,
+      "inSec": 10.354999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 9.89,
+      "inSec": 0.04,
+      "duration": 1.14,
+      "rate": 1,
+      "rmsTarget": -43,
+      "pan": -0.27,
+      "band": [
+        58,
+        600
+      ],
+      "room": 0.22,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 10.07,
+      "inSec": 10.815,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 10.47,
+      "inSec": 13,
+      "duration": 6.7,
+      "rate": 1,
+      "rmsTarget": -37,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 10.57,
+      "inSec": 11.204999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C02.wav",
+      "at": 11,
+      "inSec": 0,
+      "duration": 2.08358,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 11.07,
+      "inSec": 11.614999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 12.2,
+      "inSec": 2.465,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 12.81,
+      "inSec": 2.845,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 13.42,
+      "inSec": 3.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 14.03,
+      "inSec": 3.605,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/D02.wav",
+      "at": 14.1,
+      "inSec": 0,
+      "duration": 1.23933,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": -0.085,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C03.wav",
+      "at": 15.7,
+      "inSec": 0,
+      "duration": 3.69642,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/L01.wav",
+      "at": 19.8,
+      "inSec": 0,
+      "duration": 1.93621,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 20.0,
+      "inSec": 7.765,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 20.69,
+      "inSec": 8.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 21.38,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C04.wav",
+      "at": 21.96,
+      "inSec": 0,
+      "duration": 1.53558,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 22.07,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/L02.wav",
+      "at": 23.58,
+      "inSec": 0,
+      "duration": 3.98042,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/D03.wav",
+      "at": 27.6,
+      "inSec": 0,
+      "duration": 2.44125,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": -0.085,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.12,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/grito-feminino.m4a",
+      "at": 30.42,
+      "inSec": 4.25,
+      "duration": 2.5,
+      "rate": 1,
+      "rmsTarget": -22,
+      "pan": 0.13,
+      "band": [
+        58,
+        3360
+      ],
+      "room": 0.29,
+      "fade": 0.055
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/rua-diurna.opus",
+      "at": 30.5,
+      "inSec": 2,
+      "duration": 12.0,
+      "rate": 1,
+      "rmsTarget": -40,
+      "pan": 0.24,
+      "band": [
+        58,
+        1450
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 31.24,
+      "inSec": 18,
+      "duration": 10.0,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 31.25,
+      "inSec": 5.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 31.601,
+      "inSec": 5.545,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 31.952,
+      "inSec": 5.945,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 32.303,
+      "inSec": 6.405,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 32.654,
+      "inSec": 6.815,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 33.005,
+      "inSec": 7.285,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 33.356,
+      "inSec": 7.765,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 33.707,
+      "inSec": 8.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 33.86,
+      "inSec": 2.225,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/gritos-coletivos.opus",
+      "at": 34,
+      "inSec": 6,
+      "duration": 8.0,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.33,
+      "band": [
+        58,
+        2040
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 34.058,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 34.163,
+      "inSec": 2.875,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 34.409,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 34.466,
+      "inSec": 3.525,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 34.76,
+      "inSec": 9.954999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 34.769,
+      "inSec": 4.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.0,
+      "inSec": 7.515,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.072,
+      "inSec": 4.825,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.3,
+      "inSec": 8.165,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.375,
+      "inSec": 5.585,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.6,
+      "inSec": 8.805,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.678,
+      "inSec": 6.225,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.9,
+      "inSec": 9.465,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 35.981,
+      "inSec": 6.915,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 36.2,
+      "inSec": 10.114999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 36.284,
+      "inSec": 7.515,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 36.5,
+      "inSec": 10.735,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 36.587,
+      "inSec": 8.165,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 36.8,
+      "inSec": 11.434999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 36.89,
+      "inSec": 8.805,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/sirene-distante.mp3",
+      "at": 36.9,
+      "inSec": 0,
+      "duration": 2.0,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.4,
+      "band": [
+        58,
+        1860
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 37.1,
+      "inSec": 0.315,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 37.193,
+      "inSec": 9.465,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 37.4,
+      "inSec": 0.9450000000000001,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 37.7,
+      "inSec": 1.635,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 38.0,
+      "inSec": 2.225,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 38.32,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/vibracao-celular.wav",
+      "at": 38.42,
+      "inSec": 0,
+      "duration": 0.63,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.29,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.09,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 38.82,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 39.32,
+      "inSec": 9.954999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/vibracao-celular.wav",
+      "at": 39.48,
+      "inSec": 0,
+      "duration": 0.63,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.29,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.09,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 39.82,
+      "inSec": 10.354999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/rua-diurna.opus",
+      "at": 40,
+      "inSec": 12,
+      "duration": 23.0,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": 0.1,
+      "band": [
+        58,
+        3340
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 40.32,
+      "inSec": 10.815,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/vibracao-celular.wav",
+      "at": 40.48,
+      "inSec": 0,
+      "duration": 0.63,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.29,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.09,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 40.82,
+      "inSec": 11.204999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/sirene-rua.mp3",
+      "at": 41.11,
+      "inSec": 0,
+      "duration": 6.91,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.27,
+      "band": [
+        58,
+        4120
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 41.32,
+      "inSec": 11.614999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 41.82,
+      "inSec": 12.034999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 42,
+      "inSec": 29,
+      "duration": 5.5,
+      "rate": 1,
+      "rmsTarget": -38,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/multidao-assustada.mp3",
+      "at": 42.1,
+      "inSec": 0,
+      "duration": 4.93,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": -0.23,
+      "band": [
+        58,
+        3650
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 42.32,
+      "inSec": 12.415,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 42.82,
+      "inSec": 12.825,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/gritos-coletivos.opus",
+      "at": 45,
+      "inSec": 24,
+      "duration": 11.0,
+      "rate": 1,
+      "rmsTarget": -37,
+      "pan": 0.28,
+      "band": [
+        58,
+        2330
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/toque-tela.wav",
+      "at": 46.23,
+      "inSec": 0,
+      "duration": 0.12,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "ui-falha",
+      "at": 48.37,
+      "inSec": 0,
+      "duration": 0.121,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.011
+    },
+    {
+      "bus": "foley",
+      "asset": "ui-falha",
+      "at": 48.605999999999995,
+      "inSec": 0,
+      "duration": 0.121,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.011
+    },
+    {
+      "bus": "foley",
+      "asset": "ui-falha",
+      "at": 48.842,
+      "inSec": 0,
+      "duration": 0.121,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.011
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/toque-tela.wav",
+      "at": 49.95,
+      "inSec": 0,
+      "duration": 0.12,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/L03.wav",
+      "at": 50,
+      "inSec": 0,
+      "duration": 6.48471,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "ui-falha",
+      "at": 52.1,
+      "inSec": 0,
+      "duration": 0.121,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.011
+    },
+    {
+      "bus": "foley",
+      "asset": "ui-falha",
+      "at": 52.336,
+      "inSec": 0,
+      "duration": 0.121,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.011
+    },
+    {
+      "bus": "foley",
+      "asset": "ui-falha",
+      "at": 52.572,
+      "inSec": 0,
+      "duration": 0.121,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.011
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 56.24,
+      "inSec": 8.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C05.wav",
+      "at": 56.5,
+      "inSec": 0,
+      "duration": 0.64487,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 56.76,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C06.wav",
+      "at": 58.18,
+      "inSec": 0,
+      "duration": 0.72475,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/L04.wav",
+      "at": 59.6,
+      "inSec": 0,
+      "duration": 1.35213,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 60.81,
+      "inSec": 7,
+      "duration": 10.3,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/rua-diurna.opus",
+      "at": 61.19,
+      "inSec": 0,
+      "duration": 44.5,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": -0.1,
+      "band": [
+        58,
+        6100
+      ],
+      "room": 0,
+      "fade": 1.94
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 61.5,
+      "inSec": 10.735,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 61.8,
+      "inSec": 11.434999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.0,
+      "inSec": 1.635,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.1,
+      "inSec": 0.315,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.3,
+      "inSec": 2.225,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/gritos-coletivos.opus",
+      "at": 62.37,
+      "inSec": 56,
+      "duration": 16.0,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.2,
+      "band": [
+        58,
+        4810
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.4,
+      "inSec": 0.9450000000000001,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.6,
+      "inSec": 2.875,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.7,
+      "inSec": 1.635,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 62.9,
+      "inSec": 3.525,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.0,
+      "inSec": 2.225,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.2,
+      "inSec": 4.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.3,
+      "inSec": 2.875,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/sirene-rua.mp3",
+      "at": 63.45,
+      "inSec": 0.05,
+      "duration": 6.86,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": -0.28,
+      "band": [
+        58,
+        4930
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.5,
+      "inSec": 4.825,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.6,
+      "inSec": 3.525,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.8,
+      "inSec": 5.585,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 63.9,
+      "inSec": 4.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 64.1,
+      "inSec": 6.225,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 64.2,
+      "inSec": 4.825,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 64.4,
+      "inSec": 6.915,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 64.5,
+      "inSec": 5.585,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/passos-escada.mp3",
+      "at": 64.7,
+      "inSec": 7.515,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.14,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 65.22,
+      "inSec": 19.145,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 65.61,
+      "inSec": 19.415,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 66.0,
+      "inSec": 19.845,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 66.39,
+      "inSec": 20.165,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 66.78,
+      "inSec": 20.724999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 67.17,
+      "inSec": 21.314999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 67.56,
+      "inSec": 2.015,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 67.95,
+      "inSec": 2.465,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/D04.wav",
+      "at": 68.3,
+      "inSec": 0,
+      "duration": 2.46792,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": -0.085,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 68.34,
+      "inSec": 2.845,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 68.73,
+      "inSec": 3.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 69.12,
+      "inSec": 3.605,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 69.51,
+      "inSec": 3.9850000000000003,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 70.12,
+      "inSec": 14.024999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 70.58,
+      "inSec": 14.444999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/open.mp3",
+      "at": 70.76,
+      "inSec": 0.39,
+      "duration": 0.51,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.13,
+      "band": [
+        58,
+        1440
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 71.04,
+      "inSec": 14.895,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 71.25,
+      "inSec": 4.2,
+      "duration": 0.4,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": -0.24,
+      "band": [
+        58,
+        1210
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 73.46,
+      "inSec": 0,
+      "duration": 0.24,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.17,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cold.mp3",
+      "at": 73.52,
+      "inSec": 0.49,
+      "duration": 1.44,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.18,
+      "band": [
+        58,
+        6200
+      ],
+      "room": 0.064,
+      "fade": 0.04
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 76.02,
+      "inSec": 0,
+      "duration": 0.24,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.17,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cold.mp3",
+      "at": 76.08,
+      "inSec": 2.17,
+      "duration": 1.37,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.18,
+      "band": [
+        58,
+        6200
+      ],
+      "room": 0.064,
+      "fade": 0.04
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/D05.wav",
+      "at": 78.3,
+      "inSec": 0,
+      "duration": 2.06942,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": -0.085,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/porta-trinco.wav",
+      "at": 80.75,
+      "inSec": 0,
+      "duration": 0.24,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": -0.17,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/start.mp3",
+      "at": 80.81,
+      "inSec": 0,
+      "duration": 2.79,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": -0.18,
+      "band": [
+        58,
+        6200
+      ],
+      "room": 0.064,
+      "fade": 0.04
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 82.11,
+      "inSec": 0.0,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.32,
+      "band": [
+        58,
+        2240
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/laugh.mp3",
+      "at": 82.73,
+      "inSec": 0.08,
+      "duration": 1.32,
+      "rate": 1,
+      "rmsTarget": -25,
+      "pan": -0.1,
+      "band": [
+        58,
+        6200
+      ],
+      "room": 0,
+      "fade": 0.12
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cry.mp3",
+      "at": 84.46,
+      "inSec": 3.1,
+      "duration": 2.69,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        384,
+        3270
+      ],
+      "room": 0,
+      "fade": 0.14
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 84.95,
+      "inSec": 27,
+      "duration": 5.5,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 85.1,
+      "inSec": 4.6450000000000005,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 85.46,
+      "inSec": 5.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 85.82,
+      "inSec": 5.545,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 86.18,
+      "inSec": 5.945,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 86.54,
+      "inSec": 6.405,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 86.9,
+      "inSec": 6.815,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cry.mp3",
+      "at": 87,
+      "inSec": 6.69,
+      "duration": 2.04,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        384,
+        3270
+      ],
+      "room": 0,
+      "fade": 0.14
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 87.26,
+      "inSec": 7.285,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 87.62,
+      "inSec": 7.765,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C07.wav",
+      "at": 87.8,
+      "inSec": 0,
+      "duration": 0.95275,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 87.98,
+      "inSec": 8.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 88.11,
+      "inSec": 0.1,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -36,
+      "pan": -0.32,
+      "band": [
+        58,
+        2240
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 88.34,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 88.7,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 89.06,
+      "inSec": 9.954999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cry.mp3",
+      "at": 89.22,
+      "inSec": 10,
+      "duration": 2.79,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        384,
+        3270
+      ],
+      "room": 0,
+      "fade": 0.14
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 89.42,
+      "inSec": 10.354999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 89.78,
+      "inSec": 10.815,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/open.mp3",
+      "at": 90.19,
+      "inSec": 0,
+      "duration": 0.92,
+      "rate": 1,
+      "rmsTarget": -23,
+      "pan": 0.084,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.058,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 90.85,
+      "inSec": 3.9850000000000003,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 91.36,
+      "inSec": 4.345,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 91.87,
+      "inSec": 4.6450000000000005,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/K01.wav",
+      "at": 92,
+      "inSec": 0,
+      "duration": 3.55679,
+      "rate": 1,
+      "rmsTarget": -18.7,
+      "pan": 0.025,
+      "band": [
+        315,
+        3660
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 92.38,
+      "inSec": 5.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 94.11,
+      "inSec": 0.2,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -36,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 94.12,
+      "inSec": 14.024999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 94.78,
+      "inSec": 14.444999999999999,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 95.44,
+      "inSec": 14.895,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -27,
+      "pan": 0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/ring.mp3",
+      "at": 95.85,
+      "inSec": 0,
+      "duration": 1.94,
+      "rate": 1,
+      "rmsTarget": -26,
+      "pan": 0.11,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0,
+      "fade": 0.025
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/vibracao-celular.wav",
+      "at": 95.87,
+      "inSec": 0,
+      "duration": 0.85,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 96.1,
+      "inSec": 16.335,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -29,
+      "pan": -0.18,
+      "band": [
+        58,
+        4500
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "../../library/audio/wav/toque-tela.wav",
+      "at": 97.82,
+      "inSec": 0,
+      "duration": 0.12,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0,
+      "fade": 0.012
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/K02.wav",
+      "at": 98.1,
+      "inSec": 0,
+      "duration": 1.17467,
+      "rate": 1,
+      "rmsTarget": -18.7,
+      "pan": 0.025,
+      "band": [
+        315,
+        3660
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/L05.wav",
+      "at": 100,
+      "inSec": 0,
+      "duration": 2.5765,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 100.11,
+      "inSec": 0.0,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -36,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 102.69,
+      "inSec": 33,
+      "duration": 5.0,
+      "rate": 1,
+      "rmsTarget": -36,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/K03.wav",
+      "at": 103,
+      "inSec": 0,
+      "duration": 3.47213,
+      "rate": 1,
+      "rmsTarget": -18.7,
+      "pan": 0.025,
+      "band": [
+        315,
+        3660
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/rua-diurna.opus",
+      "at": 104,
+      "inSec": 7,
+      "duration": 32.0,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.08,
+      "band": [
+        58,
+        5320
+      ],
+      "room": 0,
+      "fade": 1.22
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/zumbis.mp3",
+      "at": 106.01,
+      "inSec": 13,
+      "duration": 7.18,
+      "rate": 1,
+      "rmsTarget": -32,
+      "pan": 0.29,
+      "band": [
+        58,
+        4120
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 106.11,
+      "inSec": 0.1,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -36,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 107.44,
+      "inSec": 19.845,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 108.25,
+      "inSec": 20.165,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 109,
+      "inSec": 4,
+      "duration": 8.51,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 109.06,
+      "inSec": 20.724999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 109.87,
+      "inSec": 21.314999999999998,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 110.68,
+      "inSec": 2.015,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 111.49,
+      "inSec": 2.465,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 112.11,
+      "inSec": 0.2,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -36,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 112.3,
+      "inSec": 2.845,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/D06.wav",
+      "at": 113,
+      "inSec": 0,
+      "duration": 1.99808,
+      "rate": 1,
+      "rmsTarget": -19.7,
+      "pan": -0.085,
+      "band": [
+        82,
+        6700
+      ],
+      "room": 0.19,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/horn.mp3",
+      "at": 115.41,
+      "inSec": 0.32,
+      "duration": 0.88,
+      "rate": 1,
+      "rmsTarget": -22,
+      "pan": -0.33,
+      "band": [
+        58,
+        10500
+      ],
+      "room": 0.18,
+      "fade": 0.04
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 115.98,
+      "inSec": 7.285,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/zumbis.mp3",
+      "at": 116.09,
+      "inSec": 22.55,
+      "duration": 7.09,
+      "rate": 1,
+      "rmsTarget": -31,
+      "pan": -0.29,
+      "band": [
+        58,
+        4330
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 116.74,
+      "inSec": 7.765,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/C08.wav",
+      "at": 117.3,
+      "inSec": 0,
+      "duration": 1.74421,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0.08,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 117.5,
+      "inSec": 8.245,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 118.11,
+      "inSec": 0.0,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -39,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 118.26,
+      "inSec": 8.625,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 119.02,
+      "inSec": 9.075,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/K04.wav",
+      "at": 120,
+      "inSec": 0,
+      "duration": 1.12283,
+      "rate": 1,
+      "rmsTarget": -18.7,
+      "pan": 0.025,
+      "band": [
+        315,
+        3660
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/gritos-coletivos.opus",
+      "at": 121.37,
+      "inSec": 13,
+      "duration": 9.0,
+      "rate": 1,
+      "rmsTarget": -41,
+      "pan": -0.22,
+      "band": [
+        58,
+        3200
+      ],
+      "room": 0,
+      "fade": 0.6
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/L06.wav",
+      "at": 121.8,
+      "inSec": 0,
+      "duration": 0.87704,
+      "rate": 1,
+      "rmsTarget": -18.3,
+      "pan": 0,
+      "band": [
+        82,
+        10800
+      ],
+      "room": 0.056,
+      "fade": 0.004
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/K05.wav",
+      "at": 123.45,
+      "inSec": 0,
+      "duration": 4.52529,
+      "rate": 1,
+      "rmsTarget": -18.7,
+      "pan": 0.025,
+      "band": [
+        315,
+        3660
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 124.11,
+      "inSec": 0.1,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -39,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/knock.mp3",
+      "at": 128.03,
+      "inSec": 0.041,
+      "duration": 1.75,
+      "rate": 1,
+      "rmsTarget": -25,
+      "pan": 0.02,
+      "band": [
+        440,
+        2700
+      ],
+      "room": 0.041,
+      "fade": 0.012
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cry.mp3",
+      "at": 128.36,
+      "inSec": 3.38,
+      "duration": 1.59,
+      "rate": 1,
+      "rmsTarget": -28,
+      "pan": 0.18,
+      "band": [
+        384,
+        3270
+      ],
+      "room": 0,
+      "fade": 0.14
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/respiracao-corrida.opus",
+      "at": 128.44,
+      "inSec": 20,
+      "duration": 7.55,
+      "rate": 1,
+      "rmsTarget": -37,
+      "pan": 0,
+      "band": [
+        58,
+        2840
+      ],
+      "room": 0,
+      "fade": 0.42
+    },
+    {
+      "bus": "voz",
+      "asset": "audio/cuts/K06.wav",
+      "at": 130.1,
+      "inSec": 0,
+      "duration": 2.9465,
+      "rate": 1,
+      "rmsTarget": -18.7,
+      "pan": 0.025,
+      "band": [
+        315,
+        3660
+      ],
+      "room": 0.036,
+      "fade": 0.004
+    },
+    {
+      "bus": "ambiente",
+      "asset": "audio/foley/idle.mp3",
+      "at": 130.11,
+      "inSec": 0.2,
+      "duration": 6.58,
+      "rate": 1,
+      "rmsTarget": -39,
+      "pan": -0.32,
+      "band": [
+        58,
+        930
+      ],
+      "room": 0,
+      "fade": 0.32
+    },
+    {
+      "bus": "ambiente",
+      "asset": "../../library/audio/zumbis.mp3",
+      "at": 131.7,
+      "inSec": 3,
+      "duration": 4.28,
+      "rate": 1,
+      "rmsTarget": -30,
+      "pan": 0.17,
+      "band": [
+        58,
+        4340
+      ],
+      "room": 0,
+      "fade": 0.23
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 133.23,
+      "inSec": 5.185,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/cry.mp3",
+      "at": 133.31,
+      "inSec": 8.24,
+      "duration": 2.58,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        384,
+        3270
+      ],
+      "room": 0,
+      "fade": 0.14
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 133.99,
+      "inSec": 5.545,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -34,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 134.75,
+      "inSec": 5.945,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -33,
+      "pan": 0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    },
+    {
+      "bus": "foley",
+      "asset": "audio/foley/tiles.mp3",
+      "at": 135.51,
+      "inSec": 6.405,
+      "duration": 0.285,
+      "rate": 1,
+      "rmsTarget": -35,
+      "pan": -0.18,
+      "band": [
+        58,
+        1700
+      ],
+      "room": 0.044,
+      "fade": 0.024
+    }
+  ]
+}

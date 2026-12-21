@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      * {
+        margin: 0;
+      }
+      body {
+        background: #030706;
+      }
+      #ep002 {
+        position: relative;
+        width: 720px;
+        height: 1280px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="ep002"
+      data-composition-id="ep002"
+      data-width="720"
+      data-height="1280"
+      data-duration="147"
+      data-fps="30"
+    >
+      <canvas
+        class="clip"
+        id="plano"
+        width="720"
+        height="1280"
+        data-start="0"
+        data-duration="147"
+        data-track-index="0"
+      ></canvas
+      ><audio
+        id="mix"
+        data-start="0"
+        data-duration="147"
+        data-track-index="1"
+        src="audio/mix.wav"
+      ></audio>
+    </div>
+    <script src="assets/gsap.min.js"></script>
+    <script>
+      window.episodeClock={t:0};
+      const tl=gsap.timeline({paused:true});
+      tl.to(window.episodeClock,{t:147,duration:147,ease:'none',onUpdate:()=>window.renderEpisode?.(window.episodeClock.t)});
+      window.__timelines={ep002:tl};
+      window.__hf ||= {};
+      window.__hf.buildReady ||= {};
+      window.__hf.buildReady.episode = import("./scenes/main.mjs");
+    </script>
+  </body>
+</html>

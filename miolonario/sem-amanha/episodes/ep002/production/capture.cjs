@@ -64,9 +64,25 @@ const chrome =
     await p.waitForFunction(() => window.done);
     let [a, z] = process.argv.slice(2);
     if (!a) return;
+    if(a==='save'||a==='restore'){
+      const png=async()=>Buffer.from((await p.evaluate(()=>document.querySelector('canvas').toDataURL())).split(',')[1],'base64');
+      const dir='production/last-';
+      if(a==='save'){
+        const state=await p.evaluate(()=>window.checkpoint());
+        fs.writeFileSync(dir+'frame.png',await png());
+        fs.writeFileSync(dir+'state.json',JSON.stringify(state,null,0));
+        console.log('Saved',state.poses.length,'objects',state.camera.xyz);
+      }else{
+        const state=JSON.parse(fs.readFileSync(dir+'state.json'));
+        await p.evaluate(s=>{window.capture(93.4);window.capture(1);window.resume(s)},state);
+        const restored=await png();if(!restored.equals(fs.readFileSync(dir+'frame.png'))){fs.writeFileSync('/tmp/opencode/diff.png',restored);throw Error('restore mismatch')}
+        console.log('Cold restore: PNG identical');
+      }
+      return;
+    }
     if (a == "qa") {
       fs.writeFileSync(
-        "qa.json",
+        "production/qa.json",
         JSON.stringify(await p.evaluate(() => window.qa()), null, 2),
       );
       return;
