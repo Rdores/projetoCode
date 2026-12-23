@@ -1,4 +1,6 @@
-# EP003 — aplicação da direção audiovisual (proposta de decupagem)
+# EP003 — referência histórica de direção audiovisual (decupagem preliminar)
+
+**Atualização 23/12/2026:** a produção vigente está em [prompt mestre](../episodes/ep003/prompt.md) e [O banco vazio](../episodes/ep003/roteiro.md). Este documento conserva a proposta anterior para consulta seletiva da abertura, movimentos e ponte sonora. Os tempos, o título anterior e as cenas provisórias não são vinculantes e não devem ser copiados para o novo roteiro.
 
 Decupagem preliminar de "O preço de sobreviver", roteiro em desenvolvimento. Escopo: preservar a opção B escolhida pelo público; mãe próxima, telefone arremessado, fuga, abertura exclusiva de cerca de 48 s, descoberta sobre percepção, peso da escolha e novo conflito. Não fixa novos acontecimentos futuros nem substitui roteiro aprovado. Fontes de técnica em [README.md](README.md). Ver [comportamento](../comportamento/README.md) para relação, escuta e atuação.
 
