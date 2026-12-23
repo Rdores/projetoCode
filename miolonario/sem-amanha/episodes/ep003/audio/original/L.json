@@ -1,0 +1,42 @@
+{
+  "voice": "Zubenelgenubi",
+  "style": "Brazilian Portuguese. Brazilian Portuguese, young adult male, casual, introspective, initially tired and discouraged; natural conversational delivery, no announcer voice. Realistic film acting. First word sharply urgent, then winded, quiet shock, guilt in the last replies. Leave one second of silence between separate dialogue paragraphs.",
+  "take": [
+    {
+      "id": "L01",
+      "text": "Vai!"
+    },
+    {
+      "id": "L02",
+      "text": "Tô."
+    },
+    {
+      "id": "L03",
+      "text": "Eu também."
+    },
+    {
+      "id": "L04",
+      "text": "Tava. Eu mexi a mão... ela não fez nada. Aí o celular bateu e ela virou na hora."
+    },
+    {
+      "id": "L05",
+      "text": "Não."
+    },
+    {
+      "id": "L06",
+      "text": "Não."
+    },
+    {
+      "id": "L07",
+      "text": "Eu devia ter perguntado de novo."
+    },
+    {
+      "id": "L08",
+      "text": "Eu sei."
+    },
+    {
+      "id": "L09",
+      "text": "Quanto de gasolina tem aí?"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "voice": "Fenrir",
+  "style": "Brazilian Portuguese. Brazilian Portuguese, young adult male, energetic, impulsive, emotionally intense, vulnerable underneath; natural conversational delivery. Realistic film acting. Driving. First relieved and shaken, dry humor, later distracted and worried, end urgent but gentle. Leave one second of silence between separate dialogue paragraphs.",
+  "take": [
+    {
+      "id": "D01",
+      "text": "Tá inteiro aí?"
+    },
+    {
+      "id": "D02",
+      "text": "Puta merda, Lucas. Eu achei que ela tinha te pegado."
+    },
+    {
+      "id": "D03",
+      "text": "Como assim, não entendendo?"
+    },
+    {
+      "id": "D04",
+      "text": "Então se a gente não fizer barulho..."
+    },
+    {
+      "id": "D05",
+      "text": "Não tava nos meus planos, não."
+    },
+    {
+      "id": "D06",
+      "text": "E como é que tu ia buscar ele, Lucas? A gente mal saiu de lá."
+    },
+    {
+      "id": "D07",
+      "text": "Tá, mas a gente tá indo pra onde?"
+    },
+    {
+      "id": "D08",
+      "text": "Acendeu agora há pouco."
+    },
+    {
+      "id": "D09",
+      "text": "O ginásio é pra lá. Se a avenida tiver livre..."
+    },
+    {
+      "id": "D10",
+      "text": "Pra esquerda a gente volta pro centro."
+    },
+    {
+      "id": "D11",
+      "text": "Clara, se a gente pegar o centro e não conseguir voltar..."
+    },
+    {
+      "id": "D12",
+      "text": "Lucas. Qual lado?"
+    }
+  ]
+}

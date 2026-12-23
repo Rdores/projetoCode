@@ -1,0 +1,54 @@
+{
+  "voice": "Leda",
+  "style": "Brazilian Portuguese. Brazilian Portuguese, young adult female, lively, adventurous and spontaneous, natural conversational delivery, not childish. Realistic film acting. Start whispering in danger, then think aloud, unsure but quick. Finally anxious for your mother. Leave one second of silence between separate dialogue paragraphs.",
+  "take": [
+    {
+      "id": "C01",
+      "text": "Lucas..."
+    },
+    {
+      "id": "C02",
+      "text": "Ela tava olhando pra você?"
+    },
+    {
+      "id": "C03",
+      "text": "É. Eu vi isso."
+    },
+    {
+      "id": "C04",
+      "text": "Às vezes ela até tava enxergando. Só não tava entendendo o que via."
+    },
+    {
+      "id": "C05",
+      "text": "O olho pode funcionar e o cérebro não reconhecer direito a imagem, ué. Sei lá. O barulho ela percebeu."
+    },
+    {
+      "id": "C06",
+      "text": "Com ela, talvez. Os outros eu não sei. Pelo amor de Deus, não vai testar isso."
+    },
+    {
+      "id": "C07",
+      "text": "Você conseguiu falar com a sua mãe?"
+    },
+    {
+      "id": "C08",
+      "text": "Nem mensagem?"
+    },
+    {
+      "id": "C09",
+      "text": "E aquele menino... ele chegou a falar onde tava?"
+    },
+    {
+      "id": "C10",
+      "text": "Dante, é pra esquerda aqui. A farmácia fica depois da praça."
+    },
+    {
+      "id": "C11",
+      "text": "Eu sei. Minha mãe tá lá."
+    },
+    {
+      "id": "C12",
+      "text": "Só passa lá. A gente vê como tá."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "lines": {
+    "C01": {
+      "source": "C",
+      "offset": 0,
+      "duration": 0.84,
+      "text": "Lucas...",
+      "start": 5.12
+    },
+    "C02": {
+      "source": "C",
+      "offset": 1.98,
+      "duration": 1.47,
+      "text": "Ela tava olhando pra você?",
+      "start": 49.89
+    },
+    "C03": {
+      "source": "C",
+      "offset": 4.91,
+      "duration": 1.98,
+      "text": "É. Eu vi isso.",
+      "start": 61.18
+    },
+    "C04": {
+      "source": "C",
+      "offset": 8,
+      "duration": 4.85,
+      "text": "Às vezes ela até tava enxergando. Só não tava entendendo o que via.",
+      "start": 63.71
+    },
+    "C05": {
+      "source": "C",
+      "offset": 13.8,
+      "duration": 6.81,
+      "text": "O olho pode funcionar e o cérebro não reconhecer direito a imagem, ué. Sei lá. O barulho ela percebeu.",
+      "start": 70.43
+    },
+    "C06": {
+      "source": "C",
+      "offset": 21.54,
+      "duration": 5.5,
+      "text": "Com ela, talvez. Os outros eu não sei. Pelo amor de Deus, não vai testar isso.",
+      "start": 79.15
+    },
+    "C07": {
+      "source": "C",
+      "offset": 27.94,
+      "duration": 1.56,
+      "text": "Você conseguiu falar com a sua mãe?",
+      "start": 91.46
+    },
+    "C08": {
+      "source": "C",
+      "offset": 30.46,
+      "duration": 1.15,
+      "text": "Nem mensagem?",
+      "start": 94.18
+    },
+    "C09": {
+      "source": "C",
+      "offset": 32.5,
+      "duration": 2.18,
+      "text": "E aquele menino... ele chegou a falar onde tava?",
+      "start": 97.48
+    },
+    "C10": {
+      "source": "C",
+      "offset": 35.55,
+      "duration": 2.93,
+      "text": "Dante, é pra esquerda aqui. A farmácia fica depois da praça.",
+      "start": 144.49
+    },
+    "C11": {
+      "source": "C",
+      "offset": 39.06,
+      "duration": 1.82,
+      "text": "Eu sei. Minha mãe tá lá.",
+      "start": 150.59
+    },
+    "C12": {
+      "source": "C",
+      "offset": 41.65,
+      "duration": 1.77,
+      "text": "Só passa lá. A gente vê como tá.",
+      "start": 156.05
+    },
+    "L01": {
+      "source": "L",
+      "offset": 0,
+      "duration": 0.48,
+      "text": "Vai!",
+      "start": 9.45
+    },
+    "L02": {
+      "source": "L",
+      "offset": 1.43,
+      "duration": 1.36,
+      "text": "Tô.",
+      "start": 40.39
+    },
+    "L03": {
+      "source": "L",
+      "offset": 3.3,
+      "duration": 1.91,
+      "text": "Eu também.",
+      "start": 46.38
+    },
+    "L04": {
+      "source": "L",
+      "offset": 7.67,
+      "duration": 9.3,
+      "text": "Tava. Eu mexi a mão... ela não fez nada. Aí o celular bateu e ela virou na hora.",
+      "start": 51.62
+    },
+    "L05": {
+      "source": "L",
+      "offset": 17.73,
+      "duration": 0.64,
+      "text": "Não.",
+      "start": 93.28
+    },
+    "L06": {
+      "source": "L",
+      "offset": 19.04,
+      "duration": 0.57,
+      "text": "Não.",
+      "start": 100.53
+    },
+    "L07": {
+      "source": "L",
+      "offset": 20.2,
+      "duration": 2.12,
+      "text": "Eu devia ter perguntado de novo.",
+      "start": 102.2
+    },
+    "L08": {
+      "source": "L",
+      "offset": 22.61,
+      "duration": 0.86,
+      "text": "Eu sei.",
+      "start": 108.6
+    },
+    "L09": {
+      "source": "L",
+      "offset": 23.7,
+      "duration": 1.52,
+      "text": "Quanto de gasolina tem aí?",
+      "start": 114.07
+    },
+    "D01": {
+      "source": "D",
+      "offset": 0,
+      "duration": 0.94,
+      "text": "Tá inteiro aí?",
+      "start": 38.4
+    },
+    "D02": {
+      "source": "D",
+      "offset": 1.72,
+      "duration": 3.9,
+      "text": "Puta merda, Lucas. Eu achei que ela tinha te pegado.",
+      "start": 42.01
+    },
+    "D03": {
+      "source": "D",
+      "offset": 6.53,
+      "duration": 1.49,
+      "text": "Como assim, não entendendo?",
+      "start": 68.68
+    },
+    "D04": {
+      "source": "D",
+      "offset": 9.28,
+      "duration": 1.53,
+      "text": "Então se a gente não fizer barulho...",
+      "start": 77.5
+    },
+    "D05": {
+      "source": "D",
+      "offset": 10.81,
+      "duration": 1.32,
+      "text": "Não tava nos meus planos, não.",
+      "start": 85.14
+    },
+    "D06": {
+      "source": "D",
+      "offset": 12.13,
+      "duration": 3.41,
+      "text": "E como é que tu ia buscar ele, Lucas? A gente mal saiu de lá.",
+      "start": 104.58
+    },
+    "D07": {
+      "source": "D",
+      "offset": 16.33,
+      "duration": 2.03,
+      "text": "Tá, mas a gente tá indo pra onde?",
+      "start": 111.46
+    },
+    "D08": {
+      "source": "D",
+      "offset": 20.04,
+      "duration": 1.34,
+      "text": "Acendeu agora há pouco.",
+      "start": 115.85
+    },
+    "D09": {
+      "source": "D",
+      "offset": 22.29,
+      "duration": 4.03,
+      "text": "O ginásio é pra lá. Se a avenida tiver livre...",
+      "start": 127.95
+    },
+    "D10": {
+      "source": "D",
+      "offset": 26.63,
+      "duration": 2.36,
+      "text": "Pra esquerda a gente volta pro centro.",
+      "start": 147.68
+    },
+    "D11": {
+      "source": "D",
+      "offset": 29.62,
+      "duration": 2.5,
+      "text": "Clara, se a gente pegar o centro e não conseguir voltar...",
+      "start": 153.34
+    },
+    "D12": {
+      "source": "D",
+      "offset": 33.28,
+      "duration": 1.72,
+      "text": "Lucas. Qual lado?",
+      "start": 166.78
+    },
+    "M01": {
+      "source": "M",
+      "offset": 0,
+      "duration": 9.63,
+      "text": "Clara, meu amor, eu tô na farmácia da praça. A gente trancou a porta. Fica onde você estiver, tá? Não vem pra cá agora.",
+      "start": 133.66
+    },
+    "R01": {
+      "source": "R01",
+      "offset": 0,
+      "duration": 8.3,
+      "text": "...a prefeitura orienta quem conseguir chegar até o ginásio municipal. A entrada continua aberta, mas o acesso pela avenida principal...",
+      "start": 118.79
+    },
+    "R02": {
+      "source": "R02",
+      "offset": 0,
+      "duration": 4.7,
+      "text": "...aqui no Recife também tá acontecendo. Se vocês ainda tão conseguindo ouvir a gente...",
+      "start": 160.42
+    }
+  },
+  "stop": 171.6,
+  "duration": 178.6
+}
