@@ -375,7 +375,7 @@ function network(t) {
     points.push([x, y, z]);
     if (j) {
       let [a, b] = points[j - 1];
-      path([x, y, a, b], "#72c3cb31", 1.7);
+      path([x, y, a, b], "#72c3cb51", 1.9);
     }
     dot(x, y, 13 / z, j % 5 ? cyan : gold);
     if (j % 4 === 0 && x > 0 && x < 585)
@@ -394,12 +394,22 @@ function network(t) {
   }
   if (u < 3.6) {
     let k = sine((u - 2.57) / 1.04);
-    local(360, 570, -0.026, 1 + 1.8 * k, () => {
-      sheet(610, 352);
-      label("CONTA BANCÁRIA", 0, -62, 36);
-      barcode(-186, -16, 372);
-      label("?", 0, 133, 96, red);
-      rect(-305, -176, 610, 352, `rgba(6,30,43,${k})`);
+    fade(1 - k, () =>
+      local(360, 570, -0.026, 1 + 1.8 * k, () => {
+        sheet(610, 352);
+        label("CONTA BANCÁRIA", 0, -62, 36);
+        barcode(-186, -16, 372);
+        label("?", 0, 133, 96, red);
+      }),
+    );
+    fade(k, () => {
+      dot(360, 541, 145 * k, "#0b2532");
+      c.beginPath();
+      c.arc(360, 541, 143 * k, 0, tau);
+      c.strokeStyle = gold;
+      c.lineWidth = 4;
+      c.stroke();
+      label("B", 360, 605, 188 * k, gold);
     });
   } else {
     let v = u - 3.6;
@@ -634,17 +644,22 @@ function draw(t) {
       label("pode estar envolvida.", 360, 922, 40, gold);
     });
   } else if (t < 55) {
-    let h = fast((t - 51.51) / 0.83);
-    path([134, 917, 270, 799, 452, 843, 565, 724], red, 5, h);
-    if (h > 0.96) dot(565, 724, 9, red);
-    let a = h * 530;
-    let [x, y] =
-      a < 180
-        ? [134 + a * 0.754, 917 - a * 0.657]
-        : a < 367
-          ? [270 + (a - 180) * 0.973, 799 + (a - 180) * 0.235]
-          : [452 + (a - 367) * 0.693, 843 - (a - 367) * 0.73];
-    pencil(x, y, (t - 51.24) / 1.4);
+    const h = sine((t - 51.51) / 0.83);
+    const offset = (t - 51.51) * 5;
+    local(222 + offset, 940 - offset, 0.39, 1, () => {
+      if (h > 0) {
+        c.beginPath();
+        c.ellipse(0, 0, 121, 47, 0, 0, tau * h);
+        c.strokeStyle = red;
+        c.lineWidth = 6;
+        c.stroke();
+      }
+      pencil(
+        121 * Math.cos(tau * h),
+        47 * Math.sin(tau * h),
+        (t - 51.24) / 1.4,
+      );
+    });
   } else if (t < 62.2) control(t);
   else if (t < 67.4) {
     rect(0, 780, 720, 230, grad(0, 780, 0, 1010, ["#08182200", "#081822ef"]));

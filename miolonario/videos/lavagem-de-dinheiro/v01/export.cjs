@@ -47,6 +47,8 @@ const puppeteer = require("puppeteer-core");
     const folder = fs.mkdtempSync(
       path.join(process.env.TMPDIR || "/tmp/opencode", "origem-"),
     );
+    const start = Math.round(Number(process.argv[3] || 0) * fps),
+      end = Math.round(Number(process.argv[4] || duration) * fps);
     const ff = spawn(
       "ffmpeg",
       [
@@ -77,13 +79,14 @@ const puppeteer = require("puppeteer-core");
         "aac",
         "-b:a",
         "192k",
+        ...(process.argv[3] ? ["-an"] : []),
         output,
       ],
       { stdio: ["pipe", "inherit", "inherit"] },
     );
     const done = once(ff, "close");
     try {
-      for (let i = 0; i < duration * fps; i++) {
+      for (let i = start; i < end; i++) {
         let shot = shots.find((s) => i >= s.start && i < s.start + s.frames),
           url = null;
         if (shot) {
