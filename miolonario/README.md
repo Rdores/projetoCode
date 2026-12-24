@@ -11,6 +11,9 @@ História, economia, filosofia e geografia. Explicar assuntos complexos com clar
 - Miolonário Reels: vertical 9:16, 720×1280, 30 fps.
 Duração conforme briefing. Shorts e Reels podem compartilhar uma produção quando adequado, sem obrigatoriedade.
 
+## Estratégia editorial e retenção
+Quando o produtor pedir um vídeo usando as técnicas, consultar [base viva de retenção, ganchos e ideias](estrategia/RETENCAO-E-IDEIAS.md) antes de escolher o tema e escrever o roteiro. Aplicar técnicas pertinentes como heurísticas, não fórmulas obrigatórias; registrar novos aprendizados reutilizáveis com fontes e limites. Preservar regras específicas de cada formato e proteger dados privados.
+
 ## Produção
 1. Escolher tema, pesquisar fontes e definir gancho.
 2. Escrever roteiro falável e aprovar direção narrativa.
