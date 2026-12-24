@@ -31,7 +31,31 @@ Exemplo original (vídeo informativo sobre lavagem de dinheiro, sem instruções
 - Render de teste curto quando pertinente; comparar versão limpa e versão com efeitos escolhidos. Conferir áudio, legibilidade, fluidez visual, sensação e alinhamento narrativo. Depois revisar completo conforme guias existentes.
 - Aprender com métricas reais: escolha de assistir, curva, queda em momento específico, duração média; testar uma variável por vez quando possível. Separar dificuldade de compreender, desinteresse e exposição. Nenhum número de cortes ou efeitos garante resultado.
 
-## 5. Referências para estudar e adaptar (não copiar estética ou assets)
+## 5. Catálogo oficial HyperFrames — primeira fonte de soluções visuais
+Diretriz do produtor: o catálogo é uma das maiores ferramentas criativas do estúdio. O agente deve consultá-lo antes de inventar um efeito ou componente genérico. Não limitar a busca a nomes conhecidos, nem confundir o índice local `studio/motion-catalog.json` com o registry oficial. O catálogo upstream descreve centenas de recursos editáveis, incluindo blocos de composição e componentes integráveis; a disponibilidade depende da versão instalada.
+
+### Pesquisa orientada à função do plano
+| Intenção visual | Consultas de referência (não nomes obrigatórios) |
+| --- | --- |
+| Investigação, explicação, evidência | cinematic documentary, document reveal, timeline, animated data chart, map overlay, callout, spotlight |
+| Contexto e profundidade | 3D camera movement, parallax, focus pull, light leak, depth, grain |
+| Conectar cenas e visualizações | match cut, whip pan, masking reveal, editorial transition, zoom blur, wipe |
+| Tipografia e foco | editorial typography, kinetic text, text reveal, caption emphasis |
+| Representar fenômeno | particles, shader, distortion, 3D scene, visualization |
+Exemplos confirmados na documentação upstream: `cinematic-zoom`, `editorial-flash-overlay`, `data-chart`, `bar-chart-race`, `grain-overlay`, `camera-shake`, `blur-in`, `caption-editorial-emphasis`, `before-after-wipe`. São repertório, não prescrições. Confirmar nomes/disponibilidade na versão antes de instalar. Um corte limpo ou uma imagem bem composta pode ser superior a qualquer VFX.
+
+### Fluxo operacional enxuto
+1. Para cada necessidade visual reutilizável relevante, identificar intenção (ex.: revelar a origem de uma evidência, não “colocar efeito”).
+2. Pesquisar `hyperframes_catalog` no OpenCode ou MCP equivalente; fallback: CLI fixada pelo projeto, `catalog --query "..." --json`, verificar flags com help. Refinar por tag/tipo e buscar sinônimos em inglês se necessário. Se saída truncada, estreitar busca; não ler o catálogo inteiro como contexto a cada cena.
+3. Comparar prévias/posters e descrições quando disponíveis. Escolher por estética, função, compatibilidade, legibilidade e custo.
+4. `hyperframes_install` (ou `add` na CLI) somente para nome retornado e verificado. `hyperframes_inspect` para fonte, dependências e contrato. Não instalar por tag ampla indiscriminadamente.
+5. Adaptar à composição: proporção, paleta, luz, tipografia, escala, duração, camadas, easing, timeline. Sem copiar a identidade visual da demo.
+6. Validar um trecho representativo e frames do render em cada transição/efeito importante; quando possível revisar vídeo com áudio em velocidade normal. Check limpo não prova qualidade visual. Corrigir ou substituir soluções feias/rasas.
+7. No plano/manifesto já existente registrar de forma concisa: beat/intenção | busca | item selecionado ou custom | motivo | status de integração. Se a ferramenta falhar, registrar a limitação e usar recursos instalados ou desenho original pertinente, sem parar pela burocracia.
+
+Fontes oficiais: [skill do registry](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md), [CLI](https://github.com/heygen-com/hyperframes/blob/main/docs/packages/cli.mdx), [manifesto](https://github.com/heygen-com/hyperframes/blob/main/registry/registry.json). Consultar documentação da versão em execução antes de usar flags ou recursos novos. Não atualizar versão automaticamente nem prometer que todos os itens upstream estão presentes no pin.
+
+## 6. Referências para estudar e adaptar (não copiar estética ou assets)
 - Diego Hernández, edição persuasiva (ritmo, som, intenção): https://www.youtube.com/watch?v=bn46IZeRHb0
 - Vane Motion, edição documental (câmera, transições, composição, cor): https://www.youtube.com/watch?v=kuX_HBTjTmg
 - This Guy Edits, som e estado emocional: https://www.youtube.com/watch?v=oZ3FkDgUweM
