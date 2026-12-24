@@ -1,0 +1,10 @@
+{
+  "name": "miolonario-origem",
+  "private": true,
+  "scripts": {
+    "check": "node $HOME/.config/opencode/skills/hyperframes/scripts/plugin-cli.mjs --cli-version 0.10.68 check"
+  },
+  "devDependencies": {
+    "puppeteer-core": "24.43.1"
+  }
+}

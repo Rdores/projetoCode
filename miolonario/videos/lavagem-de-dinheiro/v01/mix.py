@@ -1,0 +1,11 @@
+import numpy as np,subprocess as sp, pathlib as p
+rate=48000
+sfx=p.Path('../../../../.agents/skills/media-use/audio/assets/sfx')
+def read(src):return np.frombuffer(sp.check_output(['ffmpeg','-loglevel','error','-i',str(src),'-ar',str(rate),'-ac','1','-f','f32le','-']),dtype='<f4')
+def write(name,y):sp.run(['ffmpeg','-y','-loglevel','error','-f','f32le','-ar',str(rate),'-ac','1','-i','-',name],input=y.astype('<f4').tobytes(),check=True)
+y=np.zeros(128*rate);v=read('assets/voz.wav');print('voice',max(abs(v)),np.mean(v**2)**.5)
+for t,n,db,speed in [(0,'impact-bass-2',-20,.82),(1.94,'glitch-3',-25,.54),(3.22,'key-press',-27,.65),(5.96,'book_flip_1',-13,1),(8.95,'book_place_2',-15,1),(11.46,'metal_click',-21,.68),(13.28,'book_flip_3',-15,1),(17.83,'impact-bass-1',-17,.95),(20.63,'book_flip_1',-13,1.25),(24.14,'cloth_1',-19,1),(26.25,'book_place_2',-19,.83),(27.3,'click-soft',-24,1),(30.05,'book_flip_3',-16,1),(32.87,'creak_3',-28,1.5),(35.32,'book_flip_1',-17,1),(38.55,'click',-22,1),(40.45,'metal_click',-20,.74),(43,'cloth_1',-22,.87),(46.6,'book_place_2',-20,1),(49.16,'book_flip_3',-17,.83),(51.75,'key-press',-20,.84),(54.72,'book_flip_1',-17,1),(57.45,'metal_click',-23,.86),(60.52,'click-soft',-17,1),(61.96,'typing',-20,.88),(65.15,'typing',-23,1.2),(67.23,'key-press',-18,1),(69.89,'book_flip_1',-19,.68),(70.18,'typing',-26,1.6),(72.64,'book_flip_3',-18,1),(76.48,'whoosh-cinematic',-23,.91),(81.46,'glitch-3',-27,1),(84.32,'impact-bass-2',-17,1),(86.31,'click-soft',-23,1),(90.21,'whoosh-short',-25,.88),(93.28,'metal_click',-19,.85),(96.19,'impact-bass-1',-14,.86),(99.91,'book_flip_3',-17,.84),(102.89,'book_place_2',-14,.76),(106.24,'click',-22,1),(110.35,'book_flip_1',-19,1),(113.43,'book_flip_3',-22,1),(117.76,'metal_click',-19,.74),(120.9,'book_close',-14,1),(122.84,'cloth_1',-20,1)]:
+ src=p.Path('assets/foley/'+n+'.ogg');a=read(src if src.exists() else sfx/(n+'.mp3'));a=np.interp(np.arange(0,len(a),speed),np.arange(len(a)),a);i=int(t*rate);y[i:i+len(a)]+=a*10**(db/20)/max(abs(a))
+y[:len(v)]+=v*.86
+write('assets/mix.wav',y)
+sp.run(['ffmpeg','-loglevel','error','-y','-i','assets/mix.wav','-af','volume=5dB,alimiter=limit=0.83:level=false:latency=1','assets/master.wav'],check=True)

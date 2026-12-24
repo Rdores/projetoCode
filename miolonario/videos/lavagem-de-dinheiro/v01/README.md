@@ -1,0 +1,12 @@
+# A origem — Miolonário • corte 01
+
+Projeto independente do `index.html` da raiz. Na pasta `v01`, o `index.html` local monta os planos 3D já gravados, ilustrações Canvas, legendas e mix. O filme pode ser renderizado sem APIs. HyperFrames CLI 0.10.68, `npm run check`, depois `hyperframes render --fps 30 --quality delivery -o ../../../../out/lavagem-de-dinheiro_v01.mp4` pelo launcher do estúdio. Para a validação, use o Python da `.venv` da raiz com `qa.py <arquivo.mp4>`.
+
+## Edição
+
+- Argumento, fontes e textos: `../roteiro-final.md`. Montagem: `SPEC.md`; câmera e personagens: `stage.js`; grafismo e lettering: `arte.js`. Datas são as dos acontecimentos, não as de publicação dos materiais de consulta.
+- `assets/take0.wav` a `take3.wav`: originais Gemini 3.8 Flash TTS, 24 kHz, sem mudança de velocidade. `locucao.py` só solicita tomadas faltantes, com `GEMINI_API_KEY`. `tempo.py` remonta a voz e obtém marcas por tomada com faster-whisper small. `montar.py` aplica a grafia do roteiro e escreve `falas.js` e `index.html`. `mix.py` usa FFmpeg e NumPy para editar Foley e voz e gerar `master.wav` (os intermediários `voz.wav` e `mix.wav` são dispensáveis na distribuição).
+- Para refazer os planos, instale a dependência de desenvolvimento local, indique no ambiente `CHROME` o caminho do chrome-headless-shell e rode `node film.cjs` para quadros de avaliação ou `node film.cjs render` para gerar os clipes faltantes. Modelagem, iluminação e animação originais. O render usa WebGL/SwiftShader, em CPU pode ser demorado. Os MP4 intermediários são mudos. Os movimentos dos olhos, mãos e boca são estilizados, sem correspondência fonética.
+- Tipos Manrope e Space Grotesk com OFL em `assets/fonts`; Three.js r160 MIT incluído, GSAP 3.15.0 conforme cabeçalho. SFX de páginas, tecido e manuseio: Kenney RPG Audio, CC0, https://github.com/Boyquotes/kenney-rpg-audio-for-godot (arquivos OGG). Cliques, digitação, passagem, textura de vibração e impactos: biblioteca do estúdio `.agents/skills/media-use/audio/assets/sfx`, licença Pixabay registrada no `CREDITS.md` desse diretório. A vibração do celular e o mecanismo de impressão são sugestões sonoras feitas com edição destes efeitos. Sem música.
+
+Para ambientes de CPU limitada há também `node export.cjs <novo.mp4>`: acessa a mesma timeline HyperFrames em `index.html`, avança exatamente um quadro por vez e combina os dois canvas com os planos indicados nos elementos `video`, decodificados pelo FFmpeg. Exige `CHROME` e o pacote de desenvolvimento. Não recria a animação em outro motor.
