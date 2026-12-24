@@ -2,6 +2,8 @@
 
 Atualizado: 24/12/2026. Documento vivo, de consulta seletiva. Escopo: ideação, roteiro e retenção de Shorts/Reels. Não é manual de horários, nem promessa de viralização. Técnicas de criadores são heurísticas a testar, não regras do algoritmo. Fontes públicas; não guardar analytics privados, credenciais, planos confidenciais ou spoilers neste repositório público.
 
+Para direção audiovisual, montagem, SFX, VFX e retenção visual/sonora, consultar também [Direção audiovisual e retenção](DIRECAO-AUDIOVISUAL-E-RETENCAO.md).
+
 ## 1. Protocolo de consulta
 Quando o produtor pedir “vamos criar um vídeo usando as técnicas”, ler este documento e o briefing; consultar aprendizados e contexto anterior relevantes, sem carregar toda a árvore. Trabalhar primeiro ideia, promessa, gancho, progressão e desfecho; depois escolher linguagem visual, roteiro falável e direção de produção conforme README. Não confundir pesquisa editorial com ordem rígida de execução: o agente conserva autonomia criativa. Para Sem Amanhã, preservar continuidade e diretrizes próprias; não abrir arquivo narrativo histórico indiscriminadamente.
 
