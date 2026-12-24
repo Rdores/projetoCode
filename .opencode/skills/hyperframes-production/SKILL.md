@@ -65,6 +65,10 @@ For each scene or visual beat:
 
 The local AI may not have internet access. When web access is unavailable, it must use the official registry and local resources, state the limitation, and never claim it performed web research.
 
+## Retention-oriented registry discipline (Miolonário)
+
+The official registry is a creative resource, not a checklist decoration. Before manually coding a named effect, motion graphic, camera move, text animation, chart, map, or transition, search for the beat's visual intent. Use narrow queries/tags, compare compatible alternatives and inspect available previews; if the result is truncated, refine the query instead of assuming the first result is the best. Verify capabilities against the pinned CLI and installed source (upstream main may differ). Reuse prior installed resources when appropriate. Install only exact verified items, inspect sources and adapt aspect ratio, duration, palette, lighting and motion to the scene. Build custom only where candidates are inadequate or the required visual is original. Keep a concise decision record in the production plan (intent, selected item/source, reason, integrated status, or reason for custom work). During QA, compare the integrated shot with the intended visual, not just successful CLI output. Avoid decorative effects and arbitrary zoom/flash/glitch. The goal is a coherent cinematic shot, not maximum usage of registry blocks. See `miolonario/estrategia/DIRECAO-AUDIOVISUAL-E-RETENCAO.md` for search vocabulary and artistic review.
+
 ## Plan before rendering
 
 Create a concise production plan in project data or a plan file:
