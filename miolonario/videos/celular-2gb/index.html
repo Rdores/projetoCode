@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=720,height=1280">
+<title>Tá difícil · Miolonário</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Space;src:url(assets/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:block}
+:root{color-scheme:dark;--ink:#141d21;--paper:#f7eedb;--mint:#a6e8d5;--amber:#f4ba80}
+*{box-sizing:border-box}
+body{margin:0;background:#182124;color:var(--paper);font-family:Space,Arial,sans-serif}
+#celular-2gb{width:720px;height:1280px;position:relative;overflow:hidden;isolation:isolate;background:#202b2b}
+.clip,.fill,.shot{position:absolute;inset:0}
+.shot{overflow:hidden}
+.desk{background:
+ radial-gradient(ellipse at 14% 25%,#b782544f,transparent 53%),
+ radial-gradient(ellipse at 80% 65%,#233c3c,transparent 68%),
+ linear-gradient(145deg,#3b352b 0%,#222c2b 46%,#131d21 94%)}
+.desk::after{content:"";position:absolute;inset:-180px;background:repeating-linear-gradient(3deg,transparent 0 11px,#f7ce9911 12px,transparent 13px 26px);opacity:.42;transform:rotate(-17deg)}
+.board{background:linear-gradient(155deg,#1b292d 4%,#203738 48%,#142126 93%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(90deg,#b6f2df14 1px,transparent 1px),linear-gradient(#b6f2df14 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(transparent 4%,#000a 43%,#0005 70%,transparent 85%)}
+.tag,.index,.micro{font:700 21px/1.2 Space,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.tag{position:absolute;left:86px;top:197px;color:#d5eee3;display:flex;align-items:center;gap:12px}
+.tag::before{content:"";width:24px;height:2px;background:var(--mint)}
+.tag.warm{color:#ffdcac;background:#202721;padding:8px 12px;border-radius:7px;font-size:20px}.tag.warm::before{background:var(--amber)}
+.tag.dark{color:#355149}.tag.dark::before{background:#426359}
+.note{position:absolute;left:86px;top:772px;font-size:24px;color:#e8e0d2;line-height:1.2}
+.index{color:#bbded4}
+.caption-host{z-index:30;pointer-events:none}
+.caption{position:absolute;left:81px;top:753px;width:455px;display:flex;justify-content:center;align-items:center;text-align:center}
+.caption > div{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:.40em;min-height:62px;padding:8px 17px 10px;background:#121a1e;border:1px solid #385052;border-radius:12px;white-space:nowrap;font-size:37px;line-height:1;letter-spacing:-.032em;font-weight:700;color:#fff8eb}
+.caption span{display:inline-block;transform-origin:50% 67%}
+.camera{position:absolute;inset:0;perspective:970px;perspective-origin:50% 42%}
+.phone-rig{width:338px;height:640px;position:absolute;left:191px;top:225px;transform-style:preserve-3d}
+.phone-face,.phone-back,.phone-ring{position:absolute;inset:0;border-radius:52px}
+.phone-face{transform:translateZ(14px);border:2px solid #a3aaa2;background:linear-gradient(145deg,#76786c,#181d1b 30%,#3d4d4b 69%,#8b7d64);padding:10px}
+.phone-back{transform:translateZ(-16px);background:#223735;border:2px solid #927962}
+.phone-ring{border:5px solid #4b5650;background:#34413e;box-shadow:inset 0 0 0 2px #a39b87}
+.phone-ring:nth-child(2){transform:translateZ(-10px)}
+.phone-ring:nth-child(3){transform:translateZ(-4px)}
+.phone-ring:nth-child(4){transform:translateZ(2px)}
+.phone-ring:nth-child(5){transform:translateZ(8px)}
+.phone-side{position:absolute;width:29px;height:105px;right:-13px;top:132px;transform:rotateY(90deg);background:linear-gradient(90deg,#202824,#a0a095,#42504b);border-radius:5px}
+.phone-shadow{position:absolute;left:155px;top:726px;width:405px;height:225px;border-radius:50%;background:radial-gradient(ellipse,#070d0ee6,transparent 65%);transform:rotate(-13deg)}
+.glass{position:relative;width:100%;height:100%;border-radius:41px;overflow:hidden;background:#131e22;border:1px solid #11191a;isolation:isolate}
+.glass::after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;background:linear-gradient(129deg,#dcfce61e 4%,transparent 44%,transparent 70%,#f5d8ac20)}
+.lens{position:absolute;top:13px;left:calc(50% - 13px);width:26px;height:15px;background:#102023;border-radius:20px;z-index:8;border:1px solid #698a83}
+.screen-content{position:absolute;inset:0}
+.screen-content video{width:100%;height:100%;object-fit:cover}
+.screen-content video.portrait{object-position:center 46%}
+#bancada .screen-content{background:#16435e}
+#galeria-1 .screen-content{background:#204953}
+#galeria-2 .screen-content{background:#a9d7d0}
+#bancada .screen-content video,#galeria-1 .screen-content video,#galeria-2 .screen-content video{object-fit:contain;object-position:center 45%}
+.screen-label{position:absolute;z-index:7;left:22px;right:22px;bottom:27px;display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid #b7e9d890;color:#e1f8ed;font-size:21px;font-weight:700}
+.screen-label i,.dot{display:inline-block;border-radius:50%;background:var(--mint);width:9px;height:9px;margin-right:7px}
+#galeria-2 .screen-label{color:#132e31;border-color:#284a4a}
+#galeria-2 .screen-label i{background:#2b6559}
+.device-ui{position:absolute;inset:35px 18px 23px;background:linear-gradient(150deg,#203d3d,#14272d);border:1px solid #5f8a81;border-radius:22px;padding:24px 18px;color:#dff4eb}
+.device-track{position:absolute;left:22px;right:22px;bottom:43px;height:3px;background:linear-gradient(90deg,#a6e8d5 35%,#355c59 35%);border-radius:4px}
+.playmark{position:absolute;left:50%;top:48%;width:82px;height:82px;transform:translate(-50%,-50%);border:1px solid #c8f7ea;border-radius:50%;display:grid;place-items:center;color:#dbf8f0;background:#152d32b0}
+.playmark svg{width:31px;margin-left:5px}
+.desk-props{position:absolute;inset:0;pointer-events:none}
+.memo{position:absolute;left:-63px;top:325px;width:230px;height:250px;transform:rotate(-22deg);background:linear-gradient(125deg,#bd8c63,#644937);box-shadow:4px 11px 20px #0006;border-radius:7px}
+.memo::before{content:"";position:absolute;inset:24px;background:repeating-linear-gradient(#33282459 0 1px,transparent 1px 19px)}
+.cable{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.mat{position:absolute;left:515px;top:205px;width:300px;height:762px;transform:rotate(20deg);background:linear-gradient(130deg,#243735,#233130);border-left:1px solid #9b9b6b67;box-shadow:-20px 20px 50px #0a171786}
+.hardware-copy{position:absolute;left:86px;top:314px;text-shadow:0 8px 26px #0a1515}
+.hardware-copy b{display:block;font-size:134px;line-height:.84;letter-spacing:-.085em;color:var(--mint)}
+.hardware-copy .small{font-size:37px;line-height:1.12;font-weight:700;letter-spacing:-.035em}
+.hardware-copy .rule{display:block;width:124px;height:2px;background:#a6e8d5;margin:19px 0 14px}
+.paper{position:absolute;left:94px;top:328px;width:470px;min-height:302px;transform:rotate(-7deg);background:repeating-linear-gradient(transparent 0 23px,#693c2014 24px),#edc494;color:#2f2d29;padding:38px 40px;box-shadow:7px 23px 35px #121815a0;border-radius:3px}
+.paper small{display:block;letter-spacing:.12em;font-weight:700;font-size:21px;color:#544334}
+.paper b{display:block;font-size:94px;line-height:.81;margin-top:26px;letter-spacing:-.095em}
+.tape{position:absolute;top:-16px;left:184px;width:144px;height:38px;background:#bcd9babc;transform:rotate(10deg);clip-path:polygon(1% 0,99% 4%,97% 96%,2% 100%,5% 74%,1% 59%,4% 41%)}
+.exploded{position:absolute;inset:0;perspective:1030px}
+.layer{position:absolute;left:102px;top:295px;width:467px;height:354px;display:grid;align-content:center;padding:32px 29px;border-radius:18px;box-shadow:0 22px 45px #07161c90;transform-origin:center;background:#223b3d;border:1px solid #8ac1b7;color:#eafff9;overflow:hidden}
+.layer b{font-size:57px;letter-spacing:-.07em;line-height:.96}
+.layer .index{margin-bottom:16px}
+.layer.mask{background:repeating-linear-gradient(45deg,#322620 0 16px,#3c2d24 16px 32px);border-color:#c08c63}
+.layer.final{background:linear-gradient(145deg,#315b58,#233c43);border-color:#acdbcc}
+.layer-icons{position:absolute;right:24px;bottom:22px;width:100px;height:100px;color:#bce7d984}
+.flow{position:absolute;top:261px;left:95px;width:490px;height:479px;display:grid;gap:12px;align-content:center}
+.flow-line{position:absolute;left:25px;top:63px;width:2px;height:335px;background:#a6e8d5;transform-origin:center top}
+.node{position:relative;padding:11px 18px 11px 64px;min-height:71px;display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,#142d32 28%,#264245d0);border:1px solid #638b85;border-radius:9px;font-size:32px;font-weight:700;letter-spacing:-.035em}
+.node svg{position:absolute;left:13px;width:25px;height:27px;color:var(--mint)}
+.flow-light{box-shadow:inset 3px 0 #c4f5e2,0 0 18px #70d4b42b}
+.editor{position:absolute;left:86px;top:294px;width:542px;overflow:hidden;border:1px solid #6c8e89;border-radius:16px;box-shadow:0 32px 57px #0a1b21ac;background:#17282c}
+.editor-head{padding:15px 21px;color:#e5f1e9;background:#2c4747;font-size:23px;font-weight:700;border-bottom:1px solid #587875}
+.editor-body{padding:23px 16px 22px;color:#e5efe3}
+.code-line{display:flex;align-items:center;gap:13px;min-height:40px;font:19px/1.25 ui-monospace,monospace;white-space:pre;letter-spacing:-.06em}
+.code-line em{color:#a1c2b7;font-style:normal;min-width:28px;text-align:right}
+.code-line mark{background:#42766d;color:#fff3db;border-radius:4px;padding:4px}
+.caret{height:26px;width:2px;background:#e5bd83;margin-left:5px}
+.splice{--split:0%;position:absolute;left:112px;top:275px;width:442px;height:465px;overflow:hidden;border:2px solid #92b9af;border-radius:17px;box-shadow:0 22px 52px #081719aa;background:#1b3438}
+.splice img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+.splice img,.projection:has(#take-skin-b) video{object-fit:contain;background:#f1dfcc}
+.splice .after{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.split-line{position:absolute;z-index:2;left:var(--split);top:0;bottom:0;width:2px;background:#f1d0a0;box-shadow:0 0 10px #112f2b}
+.split-line b{position:absolute;top:48%;left:-24px;border:1px solid #2c3e3b;border-radius:50%;width:49px;height:49px;display:grid;place-items:center;color:#182c2c;background:#f1d0a0;font-size:25px}
+.version{position:absolute;z-index:3;bottom:12px;color:#fff7df;background:#17282c;border-radius:6px;padding:7px 10px;font-size:19px;font-weight:700}
+.version.v2{left:12px}.version.v1{right:36px}
+.flicker-cover{position:absolute;inset:0;background:#0d181b;pointer-events:none}
+.projection{position:absolute;left:76px;top:221px;width:515px;height:540px;z-index:2;isolation:isolate;overflow:hidden;background:#1d3838;border-radius:24px;border:1px solid #a9c4b2;box-shadow:0 30px 83px #0b1a1c}
+.projection video{width:100%;height:100%;object-fit:cover}
+.film-title{position:absolute;z-index:4;left:25px;bottom:20px;padding:9px 14px;color:#fff6e5;background:#172b30;border-radius:6px;font-size:22px;font-weight:700}
+.projection.hero{left:44px;top:94px;width:632px;height:892px;border-radius:26px}
+.projection.hero .film-title{left:41px;bottom:auto;top:103px}
+.quiet-field{position:absolute;inset:0;background:radial-gradient(ellipse at 51% 41%,#3a5f5a,#131e22 65%);pointer-events:none}
+.quiet-field svg{position:absolute;inset:0;width:100%;height:100%}
+.cta-back{background:radial-gradient(ellipse at 46% 38%,#3e6b61,#1d3538 44%,#172327 78%)}
+.cta{position:absolute;left:87px;top:326px;width:505px}
+.cta .sign{font-size:23px;font-weight:700;letter-spacing:.16em;color:#c1edde;display:flex;gap:14px;align-items:center}
+.cta .sign svg{width:49px;height:33px}
+.cta h1{margin:19px 0 23px;font-size:112px;line-height:.83;letter-spacing:-.093em}
+.cta h1 span{display:block}
+.cta .underline{height:3px;width:328px;background:var(--amber);transform-origin:left}
+.end-frame{position:absolute;left:77px;top:283px;width:515px;height:467px;background:#142731;border:1px solid #6b9e96;overflow:hidden;border-radius:16px;box-shadow:0 24px 80px #0a171db0}
+.end-frame video{width:100%;height:100%;object-fit:cover}
+.guides{position:absolute;inset:22px;border:1px solid #c8f5dc7d;pointer-events:none;background:linear-gradient(#c8f5dc60,#c8f5dc60) 50% 0/1px 100% no-repeat,linear-gradient(90deg,#c8f5dc60,#c8f5dc60) 0 50%/100% 1px no-repeat}
+.guides::after{content:"+";color:#effde8;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:27px monospace}
+.halo{position:absolute;width:730px;height:730px;left:-25px;top:220px;border:1px solid #a0e4cf36;border-radius:50%;box-shadow:0 0 0 34px #9fe4d10b,0 0 0 79px #9fe4d10a,0 0 0 144px #9fe4d106}
+</style>
+</head>
+<body>
+<main id="celular-2gb" data-composition-id="celular-2gb" data-width="720" data-height="1280" data-fps="30" data-duration="57.28">
+<section id="abertura" class="shot" data-shot-in="0" data-shot-out="0.76" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="projection hero"><video id="take-orbita-a" class="clip portrait" src="assets/orbita.mp4" data-start="0" data-duration="0.76" data-media-start="0.22" data-track-index="2" muted playsinline preload="auto"></video></div></section>
+<section id="bancada" class="shot" data-shot-in="0.76" data-shot-out="3.68" data-layout-allow-overlap data-layout-allow-overflow><div class="fill desk"></div><div class="desk-props"><div class="mat"></div><div class="memo"></div>
+<svg class="cable" viewBox="0 0 720 1280" fill="none" aria-hidden="true">
+<path d="M389 800C399 938 568 985 650 897s29-166 81-219" stroke="#090e10" stroke-width="18"/>
+<path d="M389 798C399 936 568 983 650 895s29-166 81-219" stroke="#454e47" stroke-width="10"/>
+<path d="M392 812C416 942 564 979 649 892" stroke="#87816a" stroke-width="2"/>
+</svg></div><div class="phone-shadow"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><video id="take-orbita-b" class="clip portrait" src="assets/orbita-detalhe.mp4" data-start="0.76" data-duration="2.92" data-media-start="0.98" data-track-index="2" muted playsinline preload="auto"></video></div><div class="lens"></div>
+<div class="screen-label"><span><i></i>ISAAC NEWTON</span></div>
+</div></div></div></div><div class="tag warm">Bastidores · reconstituição</div></section>
+<section id="galeria-1" class="shot" data-shot-in="3.68" data-shot-out="5.28" data-layout-allow-overlap data-layout-allow-overflow><div class="fill desk"></div><div class="desk-props"><div class="mat"></div><div class="memo"></div>
+<svg class="cable" viewBox="0 0 720 1280" fill="none" aria-hidden="true">
+<path d="M389 800C399 938 568 985 650 897s29-166 81-219" stroke="#090e10" stroke-width="18"/>
+<path d="M389 798C399 936 568 983 650 895s29-166 81-219" stroke="#454e47" stroke-width="10"/>
+<path d="M392 812C416 942 564 979 649 892" stroke="#87816a" stroke-width="2"/>
+</svg></div><div class="phone-shadow"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><video id="take-riqueza-a" class="clip portrait" src="assets/riqueza.mp4" data-start="3.68" data-duration="1.6" data-media-start="0.9" data-track-index="2" muted playsinline preload="auto"></video></div><div class="lens"></div>
+<div class="screen-label"><span><i></i>RIQUEZA MUNDIAL</span></div>
+</div></div></div></div><div class="tag warm">Bastidores · reconstituição</div></section>
+<section id="galeria-2" class="shot" data-shot-in="5.28" data-shot-out="7.2" data-layout-allow-overlap data-layout-allow-overflow><div class="fill desk"></div><div class="desk-props"><div class="mat"></div><div class="memo"></div>
+<svg class="cable" viewBox="0 0 720 1280" fill="none" aria-hidden="true">
+<path d="M389 800C399 938 568 985 650 897s29-166 81-219" stroke="#090e10" stroke-width="18"/>
+<path d="M389 798C399 936 568 983 650 895s29-166 81-219" stroke="#454e47" stroke-width="10"/>
+<path d="M392 812C416 942 564 979 649 892" stroke="#87816a" stroke-width="2"/>
+</svg></div><div class="phone-shadow"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><video id="take-skin-a" class="clip portrait" src="assets/skincare.mp4" data-start="5.28" data-duration="1.92" data-media-start="0.15" data-track-index="2" muted playsinline preload="auto"></video></div><div class="lens"></div>
+<div class="screen-label"><span><i></i>CIÊNCIA DO SKINCARE</span></div>
+</div></div></div></div><div class="tag warm">Bastidores · reconstituição</div></section>
+<section id="hardware" class="shot" data-shot-in="7.2" data-shot-out="12.63" data-layout-allow-overlap data-layout-allow-overflow><div class="fill desk"></div><div class="desk-props"><div class="mat"></div><div class="memo"></div>
+<svg class="cable" viewBox="0 0 720 1280" fill="none" aria-hidden="true">
+<path d="M389 800C399 938 568 985 650 897s29-166 81-219" stroke="#090e10" stroke-width="18"/>
+<path d="M389 798C399 936 568 983 650 895s29-166 81-219" stroke="#454e47" stroke-width="10"/>
+<path d="M392 812C416 942 564 979 649 892" stroke="#87816a" stroke-width="2"/>
+</svg></div><div class="phone-shadow"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><div class="device-ui" aria-hidden="true"><span class="playmark"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M11 6l15 10-15 10z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="device-track"></span></div></div><div class="lens"></div>
+
+</div></div></div></div><div class="tag warm">Bastidores · reconstituição</div><div class="hardware-copy"><b>2 GB</b><div class="small">de RAM</div><span class="rule"></span><div class="small custo">Ferramentas<br>gratuitas</div></div></section>
+<section id="objecao" class="shot" data-shot-in="12.63" data-shot-out="17.2" data-layout-allow-overlap data-layout-allow-overflow><div class="fill desk"></div><div class="desk-props"><div class="mat"></div><div class="memo"></div>
+<svg class="cable" viewBox="0 0 720 1280" fill="none" aria-hidden="true">
+<path d="M389 800C399 938 568 985 650 897s29-166 81-219" stroke="#090e10" stroke-width="18"/>
+<path d="M389 798C399 936 568 983 650 895s29-166 81-219" stroke="#454e47" stroke-width="10"/>
+<path d="M392 812C416 942 564 979 649 892" stroke="#87816a" stroke-width="2"/>
+</svg></div><div class="phone-shadow"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><div class="device-ui" aria-hidden="true"><span class="playmark"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M11 6l15 10-15 10z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="device-track"></span></div></div><div class="lens"></div>
+
+</div></div></div></div><div class="tag warm">A objeção</div><div class="paper"><span class="tape"></span><small>A OBJEÇÃO</small><b>UM<br>PROMPT?</b></div></section>
+<section id="camadas" class="shot" data-shot-in="17.2" data-shot-out="20.94" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="exploded">
+<div class="layer mask"><span class="index">Montagem</span><b>Ritmo<br>e cortes</b><svg class="layer-icons" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m11 8-8 8 8 8m10-16 8 8-8 8m-3-19-4 22" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="layer"><span class="index">Movimento</span><b>Câmera<br>e luz</b><svg class="layer-icons" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m3 11 13-7 13 7-13 7zM3 17l13 7 13-7M3 23l13 7 13-7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="layer final"><span class="index">Composição</span><b>Arte<br>e código</b><svg class="layer-icons" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 5h26v22H3zm10 6 8 5-8 5z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div><div class="tag ">Por dentro da composição</div></section>
+<section id="metodo" class="shot" data-shot-in="20.94" data-shot-out="26.26" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><div class="device-ui" aria-hidden="true"><span class="playmark"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M11 6l15 10-15 10z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="device-track"></span></div></div><div class="lens"></div>
+
+</div></div></div></div><div class="flow"><div class="flow-line"></div><div class="node"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M10 2h12a2 2 0 0 1 2 2v24a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm4 23h4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Celular</div><div class="node"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M8 24a5 5 0 1 1 1-10 7 7 0 0 1 13-2 6 6 0 1 1 2 12H8z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Ambiente remoto</div><div class="node"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m11 8-8 8 8 8m10-16 8 8-8 8m-3-19-4 22" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Código</div><div class="node"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m3 11 13-7 13 7-13 7zM3 17l13 7 13-7M3 23l13 7 13-7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Composição</div><div class="node"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 5h26v22H3zm10 6 8 5-8 5z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Render</div></div><div class="tag ">O fluxo de trabalho</div></section>
+<section id="edicao" class="shot" data-shot-in="26.26" data-shot-out="28.54" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="editor"><div class="editor-head"><i class="dot"></i> ciencia-do-skincare / shot.mjs</div><div class="editor-body"><div class="code-line"><em>2</em><span>import {makeWorld} from './world.mjs';</span></div><div class="code-line"><em></em><span>⋮</span></div><div class="code-line"><em>17</em><span>const clock={time:0};</span></div><div class="code-line"><em>18</em><span>function paint(){</span></div><div class="code-line"><em>19</em><mark>  const t=clock.time;</mark><i class="caret"></i></div><div class="code-line"><em></em><span>  ⋮</span></div></div></div><div class="tag ">Trecho real · código</div></section>
+<section id="comparacao" class="shot" data-shot-in="28.54" data-shot-out="31.46" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="tag ">Duas versões do mesmo plano</div><div class="splice">
+    <img src="assets/micela-a.jpg" alt="Plano do render V01"><img src="assets/micela-b.jpg" class="after" alt="Mesmo plano do render V02">
+    <div class="split-line"><b>↔</b></div><span class="v1 version">V01</span><span class="v2 version">V02</span></div></section>
+<section id="payoff" class="shot" data-shot-in="31.46" data-shot-out="33.89" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="projection"><video id="take-skin-b" class="clip portrait" src="assets/micela.mp4" data-start="31.46" data-duration="2.43" data-media-start="0.2" data-track-index="2" muted playsinline preload="auto"></video><div class="film-title">Render · Skincare V02</div></div></section>
+<section id="respiro" class="shot" data-shot-in="33.89" data-shot-out="39.91" data-layout-allow-overlap data-layout-allow-overflow><div class="quiet-field"><svg viewBox="0 0 720 1280" fill="none" aria-hidden="true"><circle cx="335" cy="522" r="288" stroke="#9ed1c74a"/><circle cx="335" cy="522" r="237" stroke="#9ed1c73f" stroke-dasharray="3 10"/></svg></div><div class="fill desk"></div><div class="desk-props"><div class="mat"></div><div class="memo"></div>
+<svg class="cable" viewBox="0 0 720 1280" fill="none" aria-hidden="true">
+<path d="M389 800C399 938 568 985 650 897s29-166 81-219" stroke="#090e10" stroke-width="18"/>
+<path d="M389 798C399 936 568 983 650 895s29-166 81-219" stroke="#454e47" stroke-width="10"/>
+<path d="M392 812C416 942 564 979 649 892" stroke="#87816a" stroke-width="2"/>
+</svg></div><div class="phone-shadow"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><div class="device-ui" aria-hidden="true"><span class="playmark"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M11 6l15 10-15 10z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="device-track"></span></div></div><div class="lens"></div>
+
+</div></div></div></div><div class="flicker-cover"></div></section>
+<section id="volta-1" class="shot" data-shot-in="39.91" data-shot-out="42.11" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="projection"><video id="take-riqueza-b" class="clip portrait" src="assets/riqueza.mp4" data-start="39.91" data-duration="2.2" data-media-start="0" data-track-index="2" muted playsinline preload="auto"></video></div></section>
+<section id="volta-2" class="shot" data-shot-in="42.11" data-shot-out="45.32" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="projection"><video id="take-orbita-c" class="clip portrait" src="assets/orbita.mp4" data-start="42.11" data-duration="3.21" data-media-start="2" data-track-index="2" muted playsinline preload="auto"></video><div class="film-title">Render · Isaac Newton</div></div></section>
+<section id="pedido" class="shot" data-shot-in="45.32" data-shot-out="48.89" data-layout-allow-overlap data-layout-allow-overflow><div class="fill cta-back"></div><div class="halo"></div><div class="camera"><div class="phone-rig">
+<div class="phone-back"></div><div class="phone-ring"></div><div class="phone-ring"></div>
+<div class="phone-ring"></div><div class="phone-ring"></div><div class="phone-side"></div>
+<div class="phone-face"><div class="glass"><div class="screen-content"><div class="device-ui" aria-hidden="true"><span class="playmark"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M11 6l15 10-15 10z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="device-track"></span></div></div><div class="lens"></div>
+
+</div></div></div></div><div class="cta"><div class="sign"><svg class="" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 5h26v22H3zm10 6 8 5-8 5z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>MIOLONÁRIO</div>
+    <h1><span>Me segue</span><span>aí.</span></h1><div class="underline"></div></div></section>
+<section id="retomada" class="shot" data-shot-in="48.89" data-shot-out="54.08" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="projection hero"><video id="take-pomar" class="clip portrait" src="assets/pomar.mp4" data-start="48.89" data-duration="5.19" data-media-start="0.1" data-track-index="2" muted playsinline preload="auto"></video></div></section>
+<section id="comeco" class="shot" data-shot-in="54.08" data-shot-out="57.28" data-layout-allow-overlap data-layout-allow-overflow><div class="fill board"></div><div class="grid"></div><div class="halo"></div><div class="end-frame">
+    <video id="take-orbita-d" class="clip portrait" src="assets/orbita-detalhe.mp4" data-start="54.08" data-duration="3.2" data-media-start="2.4" data-track-index="2" muted playsinline preload="auto"></video><div class="guides" data-layout-allow-on-face></div></div><div class="tag ">Composição em andamento</div></section>
+<div id="legendas" class="fill caption-host" data-track-kind="captions" data-layout-allow-overlap>
+<div id="cap-1" class="caption" data-caption-start="0" data-caption-end="0.7" data-layout-allow-overlap><div><span data-in="0" data-out="0.28">Cara,</span> <span data-in="0.4" data-out="0.52">mas</span> <span data-in="0.68" data-out="0.7350000000000001">vou</span></div></div>
+<div id="cap-2" class="caption" data-caption-start="0.7" data-caption-end="2.1" data-layout-allow-overlap><div><span data-in="0.7" data-out="0.82">te</span> <span data-in="0.82" data-out="1.08">falar…</span> <span data-in="1.36" data-out="2.1">tá</span></div></div>
+<div id="cap-3" class="caption" data-caption-start="2.1" data-caption-end="2.7" data-layout-allow-overlap><div><span data-in="2.1" data-out="2.36">difícil,</span> <span data-in="2.62" data-out="2.7">viu?</span></div></div>
+<div id="cap-4" class="caption" data-caption-start="3.68" data-caption-end="4.56" data-layout-allow-overlap><div><span data-in="3.68" data-out="3.88">Todos</span> <span data-in="3.88" data-out="4.26">esses</span> <span data-in="4.26" data-out="4.56">vídeos</span></div></div>
+<div id="cap-5" class="caption" data-caption-start="4.56" data-caption-end="5.12" data-layout-allow-overlap><div><span data-in="4.56" data-out="4.74">que</span> <span data-in="4.74" data-out="4.94">vocês</span> <span data-in="4.94" data-out="5.12">estão</span></div></div>
+<div id="cap-6" class="caption" data-caption-start="5.12" data-caption-end="5.96" data-layout-allow-overlap><div><span data-in="5.12" data-out="5.3">vendo</span> <span data-in="5.3" data-out="5.54">aqui</span> <span data-in="5.54" data-out="5.96">foram</span></div></div>
+<div id="cap-7" class="caption" data-caption-start="5.96" data-caption-end="6.98" data-layout-allow-overlap><div><span data-in="5.96" data-out="6.32">feitos</span> <span data-in="6.32" data-out="6.66">usando</span> <span data-in="6.66" data-out="6.98">apenas</span></div></div>
+<div id="cap-8" class="caption" data-caption-start="6.98" data-caption-end="7.96" data-layout-allow-overlap><div><span data-in="6.98" data-out="7.38">um</span> <span data-in="7.38" data-out="7.72">celular</span> <span data-in="7.72" data-out="7.96">de</span></div></div>
+<div id="cap-9" class="caption" data-caption-start="7.96" data-caption-end="8.82" data-layout-allow-overlap><div><span data-in="7.96" data-out="8.38">2</span> <span data-in="8.38" data-out="8.62">GB</span> <span data-in="8.62" data-out="8.82">de</span></div></div>
+<div id="cap-10" class="caption" data-caption-start="8.82" data-caption-end="9.74" data-layout-allow-overlap><div><span data-in="8.82" data-out="8.98">RAM</span> <span data-in="8.98" data-out="9.6">e</span> <span data-in="9.6" data-out="9.74">sem</span></div></div>
+<div id="cap-11" class="caption" data-caption-start="9.74" data-caption-end="11.24" data-layout-allow-overlap><div><span data-in="9.74" data-out="10.08">gastar</span> <span data-in="10.08" data-out="10.56">um</span> <span data-in="10.56" data-out="11.24">centavo</span></div></div>
+<div id="cap-12" class="caption" data-caption-start="11.24" data-caption-end="12.04" data-layout-allow-overlap><div><span data-in="11.24" data-out="11.42">com</span> <span data-in="11.42" data-out="12.04">ferramentas.</span></div></div>
+<div id="cap-13" class="caption" data-caption-start="12.68" data-caption-end="13.16" data-layout-allow-overlap><div><span data-in="12.68" data-out="12.94">E</span> <span data-in="12.94" data-out="13.06">antes</span> <span data-in="13.06" data-out="13.16">que</span></div></div>
+<div id="cap-14" class="caption" data-caption-start="13.16" data-caption-end="14.24" data-layout-allow-overlap><div><span data-in="13.16" data-out="13.28">alguém</span> <span data-in="13.28" data-out="13.58">fale:</span> <span data-in="14.12" data-out="14.24">“Ah,</span></div></div>
+<div id="cap-15" class="caption" data-caption-start="14.42" data-caption-end="14.84" data-layout-allow-overlap><div><span data-in="14.42" data-out="14.56">mas</span> <span data-in="14.56" data-out="14.66">é</span> <span data-in="14.66" data-out="14.84">só</span></div></div>
+<div id="cap-16" class="caption" data-caption-start="14.84" data-caption-end="15.58" data-layout-allow-overlap><div><span data-in="14.84" data-out="15.06">jogar</span> <span data-in="15.06" data-out="15.2">um</span> <span data-in="15.2" data-out="15.58">prompt</span></div></div>
+<div id="cap-17" class="caption" data-caption-start="15.58" data-caption-end="16.24" data-layout-allow-overlap><div><span data-in="15.58" data-out="15.8">na</span> <span data-in="15.8" data-out="16.24">inteligência</span></div></div>
+<div id="cap-18" class="caption" data-caption-start="16.24" data-caption-end="16.82" data-layout-allow-overlap><div><span data-in="16.24" data-out="16.82">artificial.”</span></div></div>
+<div id="cap-19" class="caption" data-caption-start="17.28" data-caption-end="19.24" data-layout-allow-overlap><div><span data-in="17.28" data-out="18.48">Mano,</span> <span data-in="18.72" data-out="18.82">quem</span> <span data-in="18.82" data-out="19.24">dera</span></div></div>
+<div id="cap-20" class="caption" data-caption-start="19.24" data-caption-end="19.84" data-layout-allow-overlap><div><span data-in="19.24" data-out="19.38">fosse</span> <span data-in="19.38" data-out="19.62">tão</span> <span data-in="19.62" data-out="19.84">fácil</span></div></div>
+<div id="cap-21" class="caption" data-caption-start="19.84" data-caption-end="20.14" data-layout-allow-overlap><div><span data-in="19.84" data-out="20.14">assim.</span></div></div>
+<div id="cap-22" class="caption" data-caption-start="21.12" data-caption-end="21.52" data-layout-allow-overlap><div><span data-in="21.12" data-out="21.22">Eu</span> <span data-in="21.22" data-out="21.38">tive</span> <span data-in="21.38" data-out="21.52">que</span></div></div>
+<div id="cap-23" class="caption" data-caption-start="21.52" data-caption-end="22.74" data-layout-allow-overlap><div><span data-in="21.52" data-out="22.12">desenvolver</span> <span data-in="22.12" data-out="22.28">meu</span> <span data-in="22.28" data-out="22.74">próprio</span></div></div>
+<div id="cap-24" class="caption" data-caption-start="22.74" data-caption-end="23.76" data-layout-allow-overlap><div><span data-in="22.74" data-out="23.2">método</span> <span data-in="23.2" data-out="23.38">de</span> <span data-in="23.38" data-out="23.76">produção</span></div></div>
+<div id="cap-25" class="caption" data-caption-start="23.92" data-caption-end="24.74" data-layout-allow-overlap><div><span data-in="23.92" data-out="24.12">porque</span> <span data-in="24.12" data-out="24.56">nem</span> <span data-in="24.56" data-out="24.74">um</span></div></div>
+<div id="cap-26" class="caption" data-caption-start="24.74" data-caption-end="25.94" data-layout-allow-overlap><div><span data-in="24.74" data-out="25.34">computador</span> <span data-in="25.34" data-out="25.82">funcionando</span> <span data-in="25.82" data-out="25.94">eu</span></div></div>
+<div id="cap-27" class="caption" data-caption-start="25.94" data-caption-end="26.08" data-layout-allow-overlap><div><span data-in="25.94" data-out="26.08">tenho.</span></div></div>
+<div id="cap-28" class="caption" data-caption-start="26.44" data-caption-end="28.48" data-layout-allow-overlap><div><span data-in="26.44" data-out="27.02">São</span> <span data-in="27.02" data-out="27.68">horas</span> <span data-in="27.68" data-out="28.48">programando,</span></div></div>
+<div id="cap-29" class="caption" data-caption-start="28.62" data-caption-end="29.44" data-layout-allow-overlap><div><span data-in="28.62" data-out="28.96">corrigindo</span> <span data-in="28.96" data-out="29.44">erros,</span></div></div>
+<div id="cap-30" class="caption" data-caption-start="29.76" data-caption-end="31.3" data-layout-allow-overlap><div><span data-in="29.76" data-out="30.2">refazendo</span> <span data-in="30.2" data-out="30.72">animações</span> <span data-in="30.72" data-out="31.3">e</span></div></div>
+<div id="cap-31" class="caption" data-caption-start="31.3" data-caption-end="32.34" data-layout-allow-overlap><div><span data-in="31.3" data-out="31.58">tentando</span> <span data-in="31.58" data-out="31.92">melhorar</span> <span data-in="31.92" data-out="32.34">cada</span></div></div>
+<div id="cap-32" class="caption" data-caption-start="32.34" data-caption-end="32.94" data-layout-allow-overlap><div><span data-in="32.34" data-out="32.94">detalhe.</span></div></div>
+<div id="cap-33" class="caption" data-caption-start="34.24" data-caption-end="35.04" data-layout-allow-overlap><div><span data-in="34.24" data-out="34.48">E,</span> <span data-in="34.48" data-out="34.72">muitas</span> <span data-in="34.72" data-out="35.04">vezes,</span></div></div>
+<div id="cap-34" class="caption" data-caption-start="35.32" data-caption-end="35.98" data-layout-allow-overlap><div><span data-in="35.32" data-out="35.5">todo</span> <span data-in="35.5" data-out="35.72">esse</span> <span data-in="35.72" data-out="35.98">trabalho</span></div></div>
+<div id="cap-35" class="caption" data-caption-start="35.98" data-caption-end="37.36" data-layout-allow-overlap><div><span data-in="35.98" data-out="36.46">resulta</span> <span data-in="36.46" data-out="36.56">em</span> <span data-in="36.56" data-out="37.36">poucas</span></div></div>
+<div id="cap-36" class="caption" data-caption-start="37.36" data-caption-end="38.68" data-layout-allow-overlap><div><span data-in="37.36" data-out="38.12">visualizações</span> <span data-in="38.12" data-out="38.28">e</span> <span data-in="38.28" data-out="38.68">nenhum</span></div></div>
+<div id="cap-37" class="caption" data-caption-start="38.68" data-caption-end="39.06" data-layout-allow-overlap><div><span data-in="38.68" data-out="39.06">seguidor.</span></div></div>
+<div id="cap-38" class="caption" data-caption-start="40.1" data-caption-end="40.9" data-layout-allow-overlap><div><span data-in="40.1" data-out="40.32">Mas</span> <span data-in="40.32" data-out="40.44">eu</span> <span data-in="40.44" data-out="40.9">acredito</span></div></div>
+<div id="cap-39" class="caption" data-caption-start="40.9" data-caption-end="41.58" data-layout-allow-overlap><div><span data-in="40.9" data-out="41.22">muito</span> <span data-in="41.22" data-out="41.48">no</span> <span data-in="41.48" data-out="41.58">que</span></div></div>
+<div id="cap-40" class="caption" data-caption-start="41.58" data-caption-end="42.94" data-layout-allow-overlap><div><span data-in="41.58" data-out="41.68">tô</span> <span data-in="41.68" data-out="42.18">construindo</span> <span data-in="42.18" data-out="42.94">e</span></div></div>
+<div id="cap-41" class="caption" data-caption-start="42.94" data-caption-end="43.52" data-layout-allow-overlap><div><span data-in="42.94" data-out="43.18">sei</span> <span data-in="43.18" data-out="43.32">que</span> <span data-in="43.32" data-out="43.52">ainda</span></div></div>
+<div id="cap-42" class="caption" data-caption-start="43.52" data-caption-end="44.78" data-layout-allow-overlap><div><span data-in="43.52" data-out="43.74">posso</span> <span data-in="43.74" data-out="44.18">melhorar</span> <span data-in="44.18" data-out="44.78">muito.</span></div></div>
+<div id="cap-43" class="caption" data-caption-start="45.62" data-caption-end="46.72" data-layout-allow-overlap><div><span data-in="45.62" data-out="45.86">Então,</span> <span data-in="45.98" data-out="46.16">mano,</span> <span data-in="46.54" data-out="46.72">me</span></div></div>
+<div id="cap-44" class="caption" data-caption-start="46.72" data-caption-end="46.92" data-layout-allow-overlap><div><span data-in="46.72" data-out="46.92">ajuda.</span></div></div>
+<div id="cap-45" class="caption" data-caption-start="47.7" data-caption-end="48.32" data-layout-allow-overlap><div><span data-in="47.7" data-out="47.86">Me</span> <span data-in="47.86" data-out="48.04">segue</span> <span data-in="48.04" data-out="48.32">aí.</span></div></div>
+<div id="cap-46" class="caption" data-caption-start="49.08" data-caption-end="49.82" data-layout-allow-overlap><div><span data-in="49.08" data-out="49.34">Quero</span> <span data-in="49.34" data-out="49.62">mostrar</span> <span data-in="49.62" data-out="49.82">que</span></div></div>
+<div id="cap-47" class="caption" data-caption-start="49.82" data-caption-end="50.2" data-layout-allow-overlap><div><span data-in="49.82" data-out="49.88">dá</span> <span data-in="49.88" data-out="50">pra</span> <span data-in="50" data-out="50.2">fazer</span></div></div>
+<div id="cap-48" class="caption" data-caption-start="50.2" data-caption-end="51.88" data-layout-allow-overlap><div><span data-in="50.2" data-out="50.5">coisas</span> <span data-in="50.5" data-out="51.2">incríveis</span> <span data-in="51.2" data-out="51.88">mesmo</span></div></div>
+<div id="cap-49" class="caption" data-caption-start="51.88" data-caption-end="52.44" data-layout-allow-overlap><div><span data-in="51.88" data-out="52.16">quando</span> <span data-in="52.16" data-out="52.32">você</span> <span data-in="52.32" data-out="52.44">não</span></div></div>
+<div id="cap-50" class="caption" data-caption-start="52.44" data-caption-end="52.98" data-layout-allow-overlap><div><span data-in="52.44" data-out="52.62">tem</span> <span data-in="52.62" data-out="52.74">os</span> <span data-in="52.74" data-out="52.98">melhores</span></div></div>
+<div id="cap-51" class="caption" data-caption-start="52.98" data-caption-end="53.42" data-layout-allow-overlap><div><span data-in="52.98" data-out="53.42">recursos.</span></div></div>
+<div id="cap-52" class="caption" data-caption-start="54.28" data-caption-end="54.9" data-layout-allow-overlap><div><span data-in="54.28" data-out="54.56">E</span> <span data-in="54.56" data-out="54.7">isso</span> <span data-in="54.7" data-out="54.9">aqui</span></div></div>
+<div id="cap-53" class="caption" data-caption-start="54.9" data-caption-end="56.12" data-layout-allow-overlap><div><span data-in="54.9" data-out="55.86">é</span> <span data-in="55.86" data-out="56.04">só</span> <span data-in="56.04" data-out="56.12">o</span></div></div>
+<div id="cap-54" class="caption" data-caption-start="56.12" data-caption-end="56.34" data-layout-allow-overlap><div><span data-in="56.12" data-out="56.34">começo.</span></div></div>
+</div>
+<audio id="voz" class="clip" src="assets/voz.wav" data-track-index="5" data-start="0" data-duration="56.78" data-volume="0.88"></audio>
+<audio id="trilha" class="clip" src="assets/som.wav" data-track-index="6" data-start="0" data-duration="57.28" data-volume="1"></audio>
+</main>
+<script>window.cues={"hook":0,"reveal":0.76,"gallery":3.68,"gallery2":5.28,"hardware":7.2,"prompt":12.63,"peel":17.2,"method":20.94,"edit":26.26,"compare":28.54,"payoff":31.46,"quiet":33.89,"belief":39.91,"belief2":42.11,"appeal":45.32,"resume":48.89,"end":54.08,"follow":47.86,"ram":7.96,"free":9.74,"firstPrompt":14.12};</script>
+<script src="motion.js"></script>
+</body>
+</html>

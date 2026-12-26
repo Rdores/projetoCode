@@ -1,0 +1,8 @@
+{
+  "name": "miolonario-celular-2gb",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node \"$HOME/.config/opencode/skills/hyperframes/scripts/plugin-cli.mjs\" --cli-version 0.10.75 check"
+  }
+}
