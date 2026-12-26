@@ -1,19 +1,42 @@
-# Vocês me levantaram
+# Vocês me levantaram — roteiro e direção audiovisual definitiva
 
-## Narração proposta
+**Projeto:** Miolonário | **Formato:** vertical 720×1280, 30 fps | **Produção:** HyperFrames.
+**Duração:** estimada 45–60 s, ajustada à duração das falas reais. Sem vinheta. O gancho visual e verbal começam no primeiro frame.
 
-Eu tava quase desistindo. Até que alguém apareceu.
+## Narração e diálogos
+NARRADOR: "Eu tava quase desistindo."
+NARRADOR: "Até que alguém apareceu."
+SEGUIDORES: interpretar os comentários reais de comentarios.json, conferindo cada texto com o print original. Nunca completar trechos cortados. Usar vozes sintéticas distintas, não imitar as vozes reais dos seguidores. Reações de emoji são expressas por atuação, sem inventar fala.
+NARRADOR: "Hoje, somos 74 pessoas. Parece pouco na tela de um celular. Mas olha isso..."
+NARRADOR: "Eu tava contando seguidores. Esqueci que tava contando pessoas. Obrigado."
 
-[Comentários reais entram durante a ação.]
+A contagem é a da lista de 74 seguidores únicos coletada em 26/12/2026, não uma contagem atualizada automaticamente. Se o autor fornecer nova lista, atualizar narração, contador e elenco juntos. Interpretar com sinceridade, intensidade contida, pausas motivadas; não culpabilizar espectadores.
 
-Hoje, somos 74 pessoas. Parece pouco na tela de um celular. Mas olha isso...
+## Direção de arte e continuidade
+Usar o modelo original do Miolonário localizado no repositório. Preferir personagem 2D articulado em espaço com profundidade (2.5D) ou rig 3D compatível, preservando identidade. Não substituir por boneco genérico. Criar variações fictícias de roupas, acessórios, postura e cor para os seguidores, sem inferir aparência real. Construir um único chão tridimensional persistente, sombras de contato, luz ambiente fria inicialmente, luz de contorno quente crescente, profundidade e oclusão. Sem fundos aleatórios nem slides. Câmeras compartilham coordenadas e respeitam o eixo de ação. Cada posição final alimenta o próximo plano. Articular cabeça, tronco, braço, antebraço, mão, coxa, joelho, pé; usar antecipação, follow-through, transferência de peso, contatos e passos plantados.
 
-Eu tava contando seguidores. Esqueci que tava contando pessoas.
+## Decupagem por take (tempos provisórios; sincronizar após gerar áudio)
+1. **0–3 s — queda.** Abrir em movimento: plano médio lateral 3/4, câmera baixa, Miolonário perde equilíbrio; joelho toca o chão, mão amortece, cabeça baixa, pequeno rebote. Câmera acompanha descida com atraso sutil. SFX impacto abafado, atrito, tecido. Música original intimista, ambiente escuro com luz localizada. Sem texto introdutório. Fala: “Eu tava quase desistindo.”
+2. **3–6 s — presença.** J-cut de passos antes do personagem entrar. Sombra percorre chão; mão entra em primeiro plano. Miolonário ergue cabeça, olha para mão. Rack focus da mão ao seguidor, arco lateral curto mantendo espaço. Fala: “Até que alguém apareceu.”
+3. **6–15 s — primeiro apoio.** @samu.faz.tech aproxima-se, planta os pés, estende braço e segura mão. Nick acompanha cabeça com projeção estável. Interpreta o comentário real com voz sintética natural própria do personagem, sem clonagem. Cortar para detalhe de mãos em contato e retornar ao plano conjunto, mantendo sincronismo e peso: seguidor inclina tronco, puxa; Miolonário tenta levantar. O recorte original entra durante a fala conforme a regra de transições abaixo. Áudio: passos, tecido, atrito, música discreta sob diálogo.
+4. **15–25 s — segundo apoio.** @lucas.x7_zz entra pelo outro lado, fala seu comentário, sustenta braço/ombro. Câmera orbita cerca de 30 graus, sem cruzar eixo abruptamente. Miolonário estende pernas e recupera equilíbrio, com apoio físico coerente. Comentário entra em transição motivada pela ação, não pop estático. Luz secundária começa a revelar espaço. Ajustar tempo real da fala.
+5. **25–32 s — outros apoios.** @arthurmourazx00 chega e interpreta somente o trecho verificável do comentário. Se corte abrupto, usar somente frase completa disponível e manter recorte original. @joaquim_masi aparece com reação corporal entusiasmada e o recorte de emoji. Os demais chegam em ritmos diferentes. Miolonário finalmente de pé, sustenta próprio peso e olha ao redor; passos prelap, música ganha camada harmônica. Permanecer no mesmo cenário.
+6. **32–37 s — número.** “Hoje, somos 74 pessoas. Parece pouco na tela de um celular.” Corte motivado pelo olhar/pelo gesto de levantar o celular. Plano sobre ombro: número pequeno na tela. Foco muda do celular para pessoas já existentes ao fundo. Sem inventar UI ou dados adicionais; não apresentar interface falsa como captura real.
+7. **37–44 s — revelação.** “Mas olha isso...” Miolonário baixa celular; câmera recua e sobe em trajetória suave (dolly-out/crane), parallax e sombras evidenciam escala. Os 74 seguidores estão distribuídos irregularmente no espaço desde antes da revelação; não materializar por opacidade. Atores de fundo têm idle e orientação variados. Mostrar grupo real em escala; destacar nicks próximos com legibilidade e reduzir colisões no plano geral. Crescimento musical original sincronizado ao clímax.
+8. **44–fim — identidades.** “Eu tava contando seguidores.” Um contador numérico domina por instantes; câmera avança para a primeira identidade. Na palavra “pessoas” da frase “Esqueci que tava contando pessoas”, transformar o contador em um mosaico denso COLORIDO, conforme mosaico-final.md. Fazer match cut/morph visual do número para a primeira ficha e revelar o resto por movimento contínuo da câmera e expansão do grid. Múltiplas linhas horizontais e colunas; fundo grafite, cartões azul petróleo, verde, vinho e âmbar dessaturados, bordas finas mais claras, foto circular e nick, nome e biografia abaixo quando autorizados e apropriados. Layout CSS grid/flex-wrap, não lista de uma ou duas colunas; dimensões maiores que o viewport, movimento fluido e determinístico. Não inventar bios. Revisar privacidade, não expor idade, contatos, localização ou dados sensíveis; usar avatar genérico e nick/consentimento quando adequado, especialmente menores e contas privadas. Fotos podem expirar: usar fallback de iniciais, não imagens aleatórias. O quadro começa com fichas legíveis próximas e recua para revelar o conjunto, sem corte seco nem cartões sobrepostos de forma ilegível. Contador corresponde ao total real; não duplicar pessoas. “Obrigado” sobre composição final viva, breve respiro, resolução musical. Sem CTA genérico e sem vinheta.
 
-## Direção audiovisual
+## Transições dos comentários — obrigatório
+O boneco fala, o print comprova, a atuação transmite a emoção. Conferir os recortes com o PNG original enviado pelo autor, preservando nick, avatar e texto. Extrair individualmente com Pillow ou ferramenta equivalente; não fabricar comentários.
+A entrada nasce do movimento: antecipação vocal/gestual, deslocamento de câmera ou direção do olhar; recorte desliza de uma região próxima ao personagem para área livre, com máscara/reveal progressivo, escala curta (ex. 0,94→1), parallax e easing de desaceleração em ~300–500 ms. Não é pop instantâneo nem slide estático. Acompanhar a fala com destaque discreto do trecho, sem alterar o print. Manter recorte visível tempo suficiente para leitura e sair com movimento motivado pela entrada do próximo personagem (L-cut de voz quando necessário). Nunca cobrir rostos, mãos, legendas ou área de UI das redes. Não usar whoosh automático em toda entrada; se necessário, som discreto coerente com a ação. Personagens continuam atuando e câmera continua viva enquanto comentário está em cena.
 
-Usar o personagem original do Miolonário e o repertório HyperFrames existente. Começar diretamente com a queda do personagem. Seguidores representados por personagens estilizados aproximam-se e ajudam a levantá-lo. Mostrar os nicks e os recortes dos comentários a partir do print original enviado pelo autor, sem reconstruir ou completar textos cortados. A câmera recua e revela a multidão. Cada personagem deve corresponder a um seguidor real da lista, sem duplicações. Usar variações visuais fictícias, sem inferir características pessoais. Sincronizar ações, cortes, trilha e SFX. Evitar locução documental e efeitos gratuitos.
+## Áudio e montagem
+Gerar narração e diálogos primeiro com Gemini 3.8 Flash TTS conforme GEMINI-TTS.md. Usar vozes diferentes, naturais e coerentes; medir cada trecho e transcrever para sincronizar. Música original instrumental ou faixa licenciada já disponível: intimista → esperança → expansão → resolução. Não exagerar tristeza. SFX diegéticos de queda, passos em distâncias distintas, tecido, mãos, respiração e ambiente; ducking sob falas. Usar J-cut/L-cut para continuidade. Legendas conforme padrão do AGENTS.md, área segura, blocos curtos sincronizados.
 
-## Pendências
-
-Localizar o print original já enviado pelo autor na pasta do projeto. Adicionar a lista de seguidores e atualizar a contagem antes do render definitivo. Não inventar seguidores ou comentários. Validar legibilidade, enquadramento vertical e continuidade das animações antes de exportar.
+## Assets e implementação
+- comentarios.json e prints originais adicionados pelo autor. Localizar o PNG real e conferir antes de cortar.
+- followers.json (arquivo local que o autor deve disponibilizar ao OpenCode): 74 únicos, 42 bios, 74 URLs de foto. Não está no Git público; não substituir por dados inventados. Não publicar o dataset bruto nem dados pessoais desnecessários.
+- mosaico-final.md: direção aprovada colorida.
+- Ler AGENTS.md, GEMINI-TTS.md, .opencode/skills/hyperframes-production/SKILL.md, catálogo studio/motion-catalog.json e consultar registry oficial com hyperframes_catalog. Instalar e inspecionar componentes úteis antes de criar do zero. Localizar personagem original e rigs existentes. Não alegar integração sem testar.
+- Implementar timeline determinística, CSS inline, window.__timelines, data-duration igual áudio total + 0,5 s de respiro conforme padrão do repo. 720×1280, 30 fps. Render com qualidade suficiente para preservar texto e detalhes; verificar bitrate, sem inventar parâmetros não suportados.
+- Validar contato físico, passos plantados, olhos/direção de cabeça conforme rig, ausência de clipping, continuidade, legibilidade dos comentários e mosaico, correspondência de contagem e ausência de duplicatas, áudio sem clipping, nenhum frame preto acidental. Inspecionar snapshots de todos os takes e vídeo completo; corrigir e repetir npm run check. Render final em out/voces-me-levantaram_v01.mp4.
+- Entregar MP4 validado, commit e link direto. Não publicar dados brutos de seguidores no Git público.
