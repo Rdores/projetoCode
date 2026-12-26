@@ -34,7 +34,7 @@ Gerar narração e diálogos primeiro com Gemini 3.8 Flash TTS conforme GEMINI-T
 
 ## Assets e implementação
 - comentarios.json e prints originais adicionados pelo autor. Localizar o PNG real e conferir antes de cortar.
-- followers.json (arquivo local que o autor deve disponibilizar ao OpenCode): 74 únicos, 42 bios, 74 URLs de foto. Não está no Git público; não substituir por dados inventados. Não publicar o dataset bruto nem dados pessoais desnecessários.
+- followers.json (na pasta deste vídeo): 74 únicos, 42 bios, 74 URLs de foto. Contém somente os campos necessários ao mosaico, com contatos e datas pessoais omitidos; não substituir por dados inventados. Não publicar o dataset bruto nem dados pessoais desnecessários.
 - mosaico-final.md: direção aprovada colorida.
 - Ler AGENTS.md, GEMINI-TTS.md, .opencode/skills/hyperframes-production/SKILL.md, catálogo studio/motion-catalog.json e consultar registry oficial com hyperframes_catalog. Instalar e inspecionar componentes úteis antes de criar do zero. Localizar personagem original e rigs existentes. Não alegar integração sem testar.
 - Implementar timeline determinística, CSS inline, window.__timelines, data-duration igual áudio total + 0,5 s de respiro conforme padrão do repo. 720×1280, 30 fps. Render com qualidade suficiente para preservar texto e detalhes; verificar bitrate, sem inventar parâmetros não suportados.
